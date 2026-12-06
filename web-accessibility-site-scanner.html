@@ -37,8 +37,6 @@
 
   .card{background:linear-gradient(180deg,rgba(7,24,16,.78),rgba(2,10,6,.86)); -webkit-backdrop-filter:blur(3px); backdrop-filter:blur(3px); border:1px solid rgba(61,255,168,.16); border-radius:18px; padding:1.1rem 1.2rem; box-shadow:inset 0 1px 0 rgba(184,255,224,.22), inset 0 -2px 4px rgba(0,0,0,.55), inset 1px 0 0 rgba(184,255,224,.08), inset -1px 0 0 rgba(0,0,0,.35), 0 16px 30px -14px rgba(0,0,0,.8), 0 4px 10px rgba(0,0,0,.5); transition:box-shadow .25s ease, border-color .25s ease}
 
-  .card.glow-on{border-color:rgba(61,255,168,.22); box-shadow:inset 0 3px 12px rgba(0,0,0,.7), inset 0 -1px 0 rgba(184,255,224,.10), inset 2px 0 7px rgba(0,0,0,.4), inset -2px 0 7px rgba(0,0,0,.4), 0 2px 6px rgba(0,0,0,.45)}
-
   .card:focus-within{border-color:rgba(61,255,168,.65); box-shadow:0 16px 30px -16px rgba(61,255,168,.30), 0 6px 14px -8px rgba(0,0,0,.55), 0 0 26px -6px rgba(61,255,168,.38), inset 0 0 12px rgba(61,255,168,.10)}
 
   .card.wide{grid-column:1/-1}
@@ -182,7 +180,7 @@
   .rail nav a:hover::before, .rail nav a:focus-visible::before{transform:scaleX(1); transition:transform .5s ease-out}
   .rail nav a:hover{color:#3dffa8; text-shadow:0 0 8px rgba(61,255,168,.5), 0 0 16px rgba(61,255,168,.25)}
   .shortbox{margin-top:2rem; border:1px solid rgba(255,196,77,.4); border-radius:12px; padding:.5rem .9rem}
-  .shortbox h2{font-family:"Lexend",sans-serif; font-size:.8rem; letter-spacing:.14em; color:#ffc44d; margin:.1rem 0 .35rem}
+  .shortbox p.shortbox-title{font-family:"Lexend",sans-serif; font-size:.8rem; font-weight:700; letter-spacing:.14em; color:#ffc44d; margin:.1rem 0 .35rem}
   .shortbox p{margin:0; font-size:.95rem}
   /* article column: reading measure capped near 65ch for prose */
   .col{padding-top:1.6rem; min-width:0; max-width:62rem; margin-inline:auto}
@@ -339,7 +337,7 @@
         <a href="#faq">FAQ</a>
       </nav>
       <div class="shortbox">
-        <h2>THE SHORT VERSION</h2>
+        <p class="shortbox-title">THE SHORT VERSION</p>
         <p>It tells you whether disabled customers can actually use your website, in ten seconds, for free.</p>
       </div>
       </div>
@@ -630,6 +628,8 @@
     if (errTimer) { clearTimeout(errTimer); errTimer = null; }
     btn.classList.remove('error');
     status.textContent = "";
+    errBox.textContent = "";
+    errBox.hidden = true;
     if (!btn.classList.contains('scanning') && !btn.classList.contains('done')) btnLabel.textContent = "SCAN NOW";
     var fe = form.querySelectorAll('.field-error');
     for (var i = 0; i < fe.length; i++) fe[i].classList.remove('field-error');
@@ -639,6 +639,8 @@
     btn.classList.add('error');
     btnLabel.textContent = label;
     status.textContent = plain;
+    errBox.textContent = plain;
+    errBox.hidden = false;
     (fields || []).forEach(function(el){ if (el) el.classList.add('field-error'); });
     errTimer = setTimeout(clearBtnErr, 6000);
   }
@@ -721,11 +723,6 @@
 <script>
 
   (function(){
-    // SPITE card behavior: tap/click toggles the glow state
-    Array.prototype.forEach.call(document.querySelectorAll('.card'), function(card){
-      card.addEventListener('click', function(){ card.classList.toggle('glow-on'); });
-    });
-
     // Top rain effect: the mirror image of the page-base flame. The same
     // binary glyphs are born on the top edge of the page and rain DOWN,
     // dense and bright at the top, thinning as they fall. Same speeds,
