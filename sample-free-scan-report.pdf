@@ -18,13 +18,13 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 4825 >>
+<< /Length 4852 >>
 stream
 0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
 0.008 0.035 0.026 rg 0.0 704.0 612.0 88.0 re f
 0.240 1.000 0.660 rg 61.0 746.0 m 61.0 751.0 57.0 755.0 52.0 755.0 c 47.0 755.0 43.0 751.0 43.0 746.0 c 43.0 741.0 47.0 737.0 52.0 737.0 c 57.0 737.0 61.0 741.0 61.0 746.0 c f
-BT /F2 19 Tf 0.930 0.980 0.950 rg 72.0 739.0 Td (CIRCUIT RESEARCH) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 72.0 720.0 Td (Web Accessibility Site Scanner  -  SAMPLE \(fictional site\)) Tj ET
+BT /F2 19 Tf 0.930 0.980 0.950 rg 72.0 739.0 Td (marigoldandrye.example.com) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 72.0 720.0 Td (Web Accessibility Site Scanner · Circuit Research - SAMPLE \(fictional site\)) Tj ET
 BT /F2 11 Tf 0.250 0.820 0.950 rg 452.0 739.0 Td (SCAN REPORT) Tj ET
 BT /F1 10.5 Tf 0.740 0.840 0.790 rg 438.0 720.0 Td (December 5, 2026) Tj ET
 BT /F2 16 Tf 0.930 0.980 0.950 rg 48.0 664.0 Td (Your website accessibility score:) Tj ET
@@ -198,14 +198,14 @@ xref
 0000000280 00000 n 
 0000000358 00000 n 
 0000000504 00000 n 
-0000005381 00000 n 
-0000005527 00000 n 
-0000010619 00000 n 
-0000010767 00000 n 
-0000015200 00000 n 
-0000015348 00000 n 
+0000005408 00000 n 
+0000005554 00000 n 
+0000010646 00000 n 
+0000010794 00000 n 
+0000015227 00000 n 
+0000015375 00000 n 
 trailer
 << /Size 14 /Root 1 0 R >>
 startxref
-16630
+16657
 %%EOF

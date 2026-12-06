@@ -1,1169 +1,300 @@
 %PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R] /Count 14 >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<<
+/BaseFont /ZapfDingbats /Name /F3 /Subtype /Type1 /Type /Font
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+<<
+/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+>>
 endobj
 6 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+<<
+/Contents 21 0 R /MediaBox [ 0 0 612 792 ] /Parent 20 0 R /Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca .85
+>>
+>> /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 7 0 obj
-<< /Length 3797 >>
-stream
-0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
-0.008 0.035 0.026 rg 0.0 704.0 612.0 88.0 re f
-0.240 1.000 0.660 rg 61.0 746.0 m 61.0 751.0 57.0 755.0 52.0 755.0 c 47.0 755.0 43.0 751.0 43.0 746.0 c 43.0 741.0 47.0 737.0 52.0 737.0 c 57.0 737.0 61.0 741.0 61.0 746.0 c f
-BT /F2 19 Tf 0.930 0.980 0.950 rg 72.0 739.0 Td (CIRCUIT RESEARCH) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 72.0 720.0 Td (Web Accessibility Site Scanner) Tj ET
-BT /F2 11 Tf 0.250 0.820 0.950 rg 418.0 739.0 Td (RAPID AUDIT) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 406.0 720.0 Td (December 5, 2026) Tj ET
-BT /F2 64 Tf 1.000 0.520 0.440 rg 0.914 -0.407 0.407 0.914 118 205 Tm (SAMPLE) Tj ET
-BT /F2 22 Tf 0.930 0.980 0.950 rg 48.0 664.0 Td (Rapid Audit + Recode Report) Tj ET
-BT /F2 11 Tf 1.000 0.770 0.300 rg 48.0 638.0 Td (SAMPLE: built on a fictional business so you can see the full product before you buy it.) Tj ET
-BT /F1 11 Tf 0.930 0.980 0.950 rg 48.0 608.0 Td (Prepared for: Marigold & Rye Bakery \(a fictional sample business\)) Tj ET
-BT /F1 11 Tf 0.930 0.980 0.950 rg 48.0 592.0 Td (Site audited: marigoldandrye.example.com - 5 pages, hand-verified) Tj ET
-BT /F1 11 Tf 0.930 0.980 0.950 rg 48.0 576.0 Td (Prepared by: Circuit Research) Tj ET
-BT /F2 16 Tf 0.930 0.980 0.950 rg 48.0 546.0 Td (Your website accessibility score:) Tj ET
-BT /F2 56 Tf 0.588 0.943 0.297 rg 48.0 478.0 Td (61) Tj ET
-BT /F2 20 Tf 0.740 0.840 0.790 rg 140.0 478.0 Td (/ 100) Tj ET
-1.000 0.770 0.300 rg 239.0 480.0 m 325.0 480.0 l 332.2 480.0 338.0 485.8 338.0 493.0 c 338.0 493.0 l 338.0 500.2 332.2 506.0 325.0 506.0 c 239.0 506.0 l 231.8 506.0 226.0 500.2 226.0 493.0 c 226.0 493.0 l 226.0 485.8 231.8 480.0 239.0 480.0 c f
-BT /F2 12.5 Tf 0.020 0.150 0.180 rg 241.0 488.0 Td (Vulnerable) Tj ET
-BT /F3 10 Tf 0.740 0.840 0.790 rg 354.0 507.0 Td (Many checks failed. A large share of) Tj ET
-BT /F3 10 Tf 0.740 0.840 0.790 rg 354.0 494.0 Td (visitors with disabilities will hit) Tj ET
-BT /F3 10 Tf 0.740 0.840 0.790 rg 354.0 481.0 Td (barriers here.) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 450.0 Td (87 unique objects were scanned across 5 pages, then every page was checked by hand.) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 435.0 Td (The automated scan found 58 issues. The hand check found 4 more. The ledger in this report carries 62 fix lines.) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 420.0 Td (Pages: your homepage \(39\), /menu \(64\), /order \(72\), /our-story \(64\), /contact \(69\).) Tj ET
-BT /F2 11.5 Tf 0.240 1.000 0.660 rg 48.0 394.0 Td (HOW TO USE THIS REPORT) Tj ET
-0.240 1.000 0.660 rg 48.0 388.0 516.0 1.4 re f
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 367.0 Td (Start with the score math, so you can see exactly where the 61 comes from. Then the category) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 352.0 Td (breakdown, which is the shape of the problem. Then the ledger: every failure found on these five) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 337.0 Td (pages, pinpointed, with the fix written out for each one. Hand the ledger to whoever maintains) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 322.0 Td (your site, or work through it yourself. It is yours either way.) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 307.0 Td (Lines marked R are failures the automated scan found and the hand check confirmed. Lines marked H) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 292.0 Td (were found by the hand check alone, in the places a scan cannot look. The H lines are in the) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 277.0 Td (ledger but not in the score math, because the score only counts what the automated checks measure.) Tj ET
-BT /F1 8.5 Tf 0.550 0.650 0.600 rg 48 28 Td (Circuit Research - Rapid Audit + Recode Report (SAMPLE) - marigoldandrye.example.com - page 1 of 14) Tj ET
-endstream
+<<
+/Contents 22 0 R /MediaBox [ 0 0 612 792 ] /Parent 20 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 8 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+<<
+/Contents 23 0 R /MediaBox [ 0 0 612 792 ] /Parent 20 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 9 0 obj
-<< /Length 6797 >>
-stream
-0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
-BT /F2 11.5 Tf 0.240 1.000 0.660 rg 48.0 736.0 Td (EXECUTIVE SUMMARY) Tj ET
-0.240 1.000 0.660 rg 48.0 730.0 516.0 1.4 re f
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 709.0 Td (marigoldandrye.example.com scored 61 out of 100 \(Vulnerable\). The scan checked 5 pages and found) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 694.0 Td (58 issues across 8 of the 8 areas it tests. The biggest problem area is Text alternatives: 14) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 679.0 Td (issues, 24% of everything found. For example: an image with no alt text \(storefront.jpg\); alt text) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 664.0 Td (that just says 'IMG_2041.jpg' \(IMG_2041.jpg\).) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 642.0 Td (Labels & Forms is next, with 12 issues, including an unlabeled input field \(name: q\). Your) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 627.0 Td (strongest page is /order at 72 out of 100, and your homepage needs the most work at 39.) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 605.0 Td (Barriers like these rarely produce complaints. They produce exits: visitors who quietly leave and) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 590.0 Td (buy somewhere else. An automated scan also covers only part of the picture. What a machine cannot) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 575.0 Td (judge, like keyboard flow and screen-reader behavior, takes a human pass, and that is what the) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 560.0 Td (full audit adds.) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 538.0 Td (The hand check confirmed every scan finding on these five pages and added four more, all in places) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 523.0 Td (a machine cannot judge: keyboard focus you cannot see, text contrast too low to read comfortably,) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 508.0 Td (a form error that is announced to nobody, and a price table that will not reflow at high zoom. The) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 493.0 Td (pattern underneath most of the 62 lines is templates, not carelessness: the missing skip link, the) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 478.0 Td (missing labels, and the duplicated title all live in shared code, so a handful of repairs clear) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 463.0 Td (lines on every page at once.) Tj ET
-BT /F2 11.5 Tf 0.240 1.000 0.660 rg 48.0 448.0 Td (SCORE MATH) Tj ET
-0.240 1.000 0.660 rg 48.0 442.0 516.0 1.4 re f
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 421.0 Td (Points are earned item by item. Each check looks at a set of items on the five pages \(every image,) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 406.0 Td (every form field, every link\). A check earns the share of its points that passed: find problems on) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 391.0 Td (a quarter of the items, earn three quarters of the points. Checks that found nothing to examine on) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 376.0 Td (a page sit that page out instead of failing it.) Tj ET
-BT /F2 10.5 Tf 0.240 1.000 0.660 rg 48.0 357.0 Td (Check) Tj ET
-BT /F2 10.5 Tf 0.240 1.000 0.660 rg 266.0 357.0 Td (Items) Tj ET
-BT /F2 10.5 Tf 0.240 1.000 0.660 rg 316.0 357.0 Td (Issues) Tj ET
-BT /F2 10.5 Tf 0.240 1.000 0.660 rg 378.0 357.0 Td (Points earned) Tj ET
-0.100 0.240 0.180 rg 48.0 351.0 516.0 1.0 re f
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 335.0 Td (Text alternatives) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 266.0 335.0 Td (22) Tj ET
-BT /F1 10.5 Tf 1.000 0.620 0.260 rg 316.0 335.0 Td (14) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 378.0 335.0 Td (7.41 of 15.00) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 319.0 Td (Headings & Structure) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 266.0 319.0 Td (22) Tj ET
-BT /F1 10.5 Tf 1.000 0.620 0.260 rg 316.0 319.0 Td (9) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 378.0 319.0 Td (6.11 of 10.00) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 303.0 Td (Labels & Forms) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 266.0 303.0 Td (18) Tj ET
-BT /F1 10.5 Tf 1.000 0.620 0.260 rg 316.0 303.0 Td (12) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 378.0 303.0 Td (2.55 of 9.00) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 287.0 Td (Links) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 266.0 287.0 Td (37) Tj ET
-BT /F1 10.5 Tf 1.000 0.620 0.260 rg 316.0 287.0 Td (5) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 378.0 287.0 Td (8.84 of 10.00) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 271.0 Td (Page basics) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 266.0 271.0 Td (40) Tj ET
-BT /F1 10.5 Tf 1.000 0.620 0.260 rg 316.0 271.0 Td (6) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 378.0 271.0 Td (8.50 of 10.00) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 255.0 Td (Navigation & Landmarks) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 266.0 255.0 Td (27) Tj ET
-BT /F1 10.5 Tf 1.000 0.620 0.260 rg 316.0 255.0 Td (8) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 378.0 255.0 Td (7.14 of 10.00) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 239.0 Td (Media) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 266.0 239.0 Td (1) Tj ET
-BT /F1 10.5 Tf 1.000 0.620 0.260 rg 316.0 239.0 Td (2) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 378.0 239.0 Td (0.00 of 2.00) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 223.0 Td (Tap targets) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 266.0 223.0 Td (2) Tj ET
-BT /F1 10.5 Tf 1.000 0.620 0.260 rg 316.0 223.0 Td (2) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 378.0 223.0 Td (0.00 of 1.00) Tj ET
-0.100 0.240 0.180 rg 48.0 205.0 516.0 1.0 re f
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 189.0 Td (Total) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 378.0 189.0 Td (40.55 of 67.00 = 61 out of 100) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 165.0 Td (Per page: homepage 39, /menu 64, /order 72, /our-story 64, /contact 69. The homepage is the) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 150.0 Td (weakest page on the site, and it is the one most visitors meet first. The order page scores) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 135.0 Td (highest of the five and still carries the densest cluster of form problems, because its failures) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 120.0 Td (concentrate in one heavy check \(Labels & Forms, worth 3 points a page\).) Tj ET
-BT /F2 11.5 Tf 0.240 1.000 0.660 rg 48.0 105.0 Td (CATEGORY BREAKDOWN) Tj ET
-0.240 1.000 0.660 rg 48.0 99.0 516.0 1.4 re f
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 78.0 Td (Text alternatives) Tj ET
-BT /F1 11 Tf 1.000 0.420 0.340 rg 512.5 78.0 Td (14 issues) Tj ET
-BT /F1 8.5 Tf 0.550 0.650 0.600 rg 48 28 Td (Circuit Research - Rapid Audit + Recode Report (SAMPLE) - marigoldandrye.example.com - page 2 of 14) Tj ET
-endstream
+<<
+/Contents 24 0 R /MediaBox [ 0 0 612 792 ] /Parent 20 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 10 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+<<
+/Contents 25 0 R /MediaBox [ 0 0 612 792 ] /Parent 20 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 11 0 obj
-<< /Length 3575 >>
-stream
-0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 736.0 Td (Headings & Structure) Tj ET
-BT /F1 11 Tf 1.000 0.420 0.340 rg 518.0 736.0 Td (9 issues) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 717.0 Td (Labels & Forms) Tj ET
-BT /F1 11 Tf 1.000 0.420 0.340 rg 512.5 717.0 Td (12 issues) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 698.0 Td (Links) Tj ET
-BT /F1 11 Tf 1.000 0.420 0.340 rg 518.0 698.0 Td (5 issues) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 679.0 Td (Page basics) Tj ET
-BT /F1 11 Tf 1.000 0.420 0.340 rg 518.0 679.0 Td (6 issues) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 660.0 Td (Navigation & Landmarks) Tj ET
-BT /F1 11 Tf 1.000 0.420 0.340 rg 518.0 660.0 Td (8 issues) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 641.0 Td (Media) Tj ET
-BT /F1 11 Tf 0.240 1.000 0.660 rg 518.0 641.0 Td (2 issues) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 622.0 Td (Tap targets) Tj ET
-BT /F1 11 Tf 0.240 1.000 0.660 rg 518.0 622.0 Td (2 issues) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 595.0 Td (What each area means for a real visitor is spelled out line by line in the ledger. The short) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 580.0 Td (version: Text alternatives is the biggest pile \(14 lines\), Labels & Forms is the most expensive) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 565.0 Td (one \(12 lines, concentrated on the order form, the page that takes money\), and Navigation &) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 550.0 Td (Landmarks is the most repetitive \(8 lines, mostly one missing skip link in the shared template,) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 535.0 Td (five times over\).) Tj ET
-BT /F2 11.5 Tf 0.240 1.000 0.660 rg 48.0 520.0 Td (WHAT WOULD MOVE YOUR SCORE) Tj ET
-0.240 1.000 0.660 rg 48.0 514.0 516.0 1.4 re f
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 493.0 Td (You have 58 barriers from the scan in this ledger. Fix just the biggest pile, Text alternatives,) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 478.0 Td (nothing else, and this score goes from 61 to 72 out of 100. That is the cheapest jump on this) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 463.0 Td (page: one habit \(write the sentence the picture would say\) and a single pass over 22 images.) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 448.0 Td (Fix every scan finding in the ledger and the automated score reaches 100 out of 100. The four) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 433.0 Td (hand-check lines sit outside that math. They are not smaller for it: an invisible focus outline) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 418.0 Td (turns away keyboard visitors just as completely at a score of 100.) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 403.0 Td (Some rooms still have nobody in them with the lights on. This audit covers five pages. The rest of) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 388.0 Td (the site, and the inside of the catering PDF, are unchecked, not cleared. Unknowns are not) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 373.0 Td (failures, but a barrier nobody has found yet still turns customers away.) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 358.0 Td (The order matters. Barriers first, because you know they are real. Unknowns second, because) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 343.0 Td (finding out is fast. Everything else is already carrying its weight.) Tj ET
-BT /F1 8.5 Tf 0.550 0.650 0.600 rg 48 28 Td (Circuit Research - Rapid Audit + Recode Report (SAMPLE) - marigoldandrye.example.com - page 3 of 14) Tj ET
-endstream
+<<
+/Contents 26 0 R /MediaBox [ 0 0 612 792 ] /Parent 20 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 12 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+<<
+/Contents 27 0 R /MediaBox [ 0 0 612 792 ] /Parent 20 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 13 0 obj
-<< /Length 4401 >>
-stream
-0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
-BT /F2 11.5 Tf 0.240 1.000 0.660 rg 48.0 736.0 Td (THE FIX LEDGER) Tj ET
-0.240 1.000 0.660 rg 48.0 730.0 516.0 1.4 re f
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 709.0 Td (Every failure found on the five audited pages, pinpointed, with its fix. WCAG references use WCAG) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 694.0 Td (2.2 numbering. Code snippets are starting points written for this site's markup; your developer) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 679.0 Td (can adapt them freely, because this report is yours to take anywhere.) Tj ET
-BT /F2 13 Tf 0.250 0.820 0.950 rg 48.0 650.0 Td (Homepage \(/\)) Tj ET
-0.100 0.240 0.180 rg 48.0 642.0 516.0 1.0 re f
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 622.0 Td (R-01  Text alternatives  \(WCAG 1.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 606.0 Td (Image: storefront.jpg \(hero, top of page\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 591.0 Td (The image has no alt attribute at all. A screen reader announces the file name, or nothing, where) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 576.0 Td (your storefront should be described.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 561.0 Td (Fix: Give the image a text alternative that says what the picture says:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 546.0 Td (<img src="/images/storefront.jpg" alt="The Marigold &amp; Rye storefront on Blue Lakes Blvd, awning out, door propped open">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 520.0 Td (R-02  Text alternatives  \(WCAG 1.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 504.0 Td (Image: IMG_2041.jpg \(specials section\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 489.0 Td (The alt text is the camera file name, 'IMG_2041.jpg'. It tells a screen-reader visitor nothing.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 474.0 Td (Fix: Replace the file name with a description of the photo:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 459.0 Td (<img src="/images/IMG_2041.jpg" alt="A tray of cardamom morning buns, still steaming">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 433.0 Td (R-03  Text alternatives  \(WCAG 1.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 417.0 Td (Image: croissants.jpg) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 402.0 Td (No alt attribute. The photo is invisible to anyone who cannot see it.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 387.0 Td (Fix: Add alt text:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 372.0 Td (<img src="/images/croissants.jpg" alt="Croissants lined up on a cooling rack">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 346.0 Td (R-04  Text alternatives  \(WCAG 1.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 330.0 Td (Image: muffins.jpg) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 315.0 Td (No alt attribute.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 300.0 Td (Fix: Add alt text:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 285.0 Td (<img src="/images/muffins.jpg" alt="Blueberry muffins in a paper-lined tray">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 259.0 Td (R-05  Text alternatives  \(WCAG 1.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 243.0 Td (Image: patio.jpg) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 228.0 Td (No alt attribute.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 213.0 Td (Fix: Add alt text:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 198.0 Td (<img src="/images/patio.jpg" alt="Two small tables on the patio outside the bakery door">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 172.0 Td (R-06  Headings & Structure  \(WCAG 1.3.1 / 2.4.6\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 156.0 Td (Heading: 'Today's specials' is an h3 directly under the h1) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 141.0 Td (The heading level jumps from h1 to h3. Screen-reader users navigate by headings; a skipped level) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 126.0 Td (reads like a missing chapter.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 111.0 Td (Fix: Make it an h2, and get the bigger look from a CSS class, not from the heading level:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 96.0 Td (<h2 class="section-title">Today's specials</h2>) Tj ET
-BT /F1 8.5 Tf 0.550 0.650 0.600 rg 48 28 Td (Circuit Research - Rapid Audit + Recode Report (SAMPLE) - marigoldandrye.example.com - page 4 of 14) Tj ET
-endstream
+<<
+/Contents 28 0 R /MediaBox [ 0 0 612 792 ] /Parent 20 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 14 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+<<
+/Contents 29 0 R /MediaBox [ 0 0 612 792 ] /Parent 20 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 15 0 obj
-<< /Length 4588 >>
-stream
-0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 736.0 Td (R-07  Headings & Structure  \(WCAG 1.3.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 720.0 Td (An empty h2 heading, just before 'We mill our rye...') Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 705.0 Td (An empty heading announces a section that is not there. It is a leftover from an edit.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 690.0 Td (Fix: Delete the empty heading tag entirely. Nothing replaces it.) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 663.0 Td (R-08  Headings & Structure  \(WCAG 1.3.1 / 2.4.6\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 647.0 Td (Heading: 'Mill tours on request' is an h5 after an h2) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 632.0 Td (Another skipped level \(h2 to h5\). Same broken map, second place.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 617.0 Td (Fix: Make it an h3, one level under the h2 it belongs to:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 602.0 Td (<h3>Mill tours on request</h3>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 576.0 Td (R-09  Labels & Forms  \(WCAG 1.3.1 / 4.1.2\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 560.0 Td (Search field \(name: q, in the search form\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 545.0 Td (The field has a placeholder but no label a machine can find. Placeholders disappear when you type,) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 530.0 Td (and screen readers cannot rely on them.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 515.0 Td (Fix: Add a label tied to the field. It can be visually hidden if the design needs the space:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 500.0 Td (<label class="visually-hidden" for="site-search">Search</label>) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 486.0 Td (<input type="search" id="site-search" name="q" placeholder="Search the bakery">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 460.0 Td (R-10  Links  \(WCAG 2.4.4\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 444.0 Td (Link text: 'click here', pointing to /order) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 429.0 Td (Out of context, 'click here' says nothing. Screen-reader users often pull up a list of links on) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 414.0 Td (the page, and this one reads as a shrug.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 399.0 Td (Fix: Change the link text to say where it goes: 'Order ahead for pickup'.) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 372.0 Td (R-11  Links  \(WCAG 2.4.4\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 356.0 Td (A link to /order with no text at all) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 341.0 Td (An empty link is a tab stop with no name. Keyboard and screen-reader visitors land on it and hear) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 326.0 Td (nothing. It looks like a leftover from an edit.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 311.0 Td (Fix: Delete the empty anchor. If it was meant to be a button, give it words.) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 284.0 Td (R-12  Links  \(WCAG 2.4.4\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 268.0 Td (Link text 'Order ahead' points to two different addresses \(/order and /catering\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 253.0 Td (Same words, two destinations. A visitor who picks the wrong one cannot tell from the text which) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 238.0 Td (they got.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 223.0 Td (Fix: Rename the catering one so the two are distinct: 'Order ahead' for pickup, 'Order catering') Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 208.0 Td (for catering.) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 181.0 Td (R-13  Page basics  \(WCAG 4.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 165.0 Td (The id 'special' is used twice \(specials box and soup box\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 150.0 Td (Ids are meant to be unique. Assistive tools and scripts that look up 'special' find the first one) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 135.0 Td (and stop, so the second box is mislabelled territory.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 120.0 Td (Fix: Rename the second one and update anything that points at it:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 105.0 Td (<div id="soup">...</div>) Tj ET
-BT /F1 8.5 Tf 0.550 0.650 0.600 rg 48 28 Td (Circuit Research - Rapid Audit + Recode Report (SAMPLE) - marigoldandrye.example.com - page 5 of 14) Tj ET
-endstream
+<<
+/Contents 30 0 R /MediaBox [ 0 0 612 792 ] /Parent 20 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 16 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 17 0 R >>
+<<
+/Contents 31 0 R /MediaBox [ 0 0 612 792 ] /Parent 20 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 17 0 obj
-<< /Length 4507 >>
-stream
-0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 736.0 Td (R-14  Page basics  \(WCAG 2.4.2\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 720.0 Td (Page title is identical to the Menu page title) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 705.0 Td (Two pages, one title. The title is the first thing a screen reader announces and what a browser) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 690.0 Td (tab shows; visitors cannot tell the pages apart.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 675.0 Td (Fix: Give this page its own title \(and the Menu page its own, see R-29\):) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 660.0 Td (<title>Marigold &amp; Rye Bakery - Fresh Bread and Pastries in Twin Falls</title>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 634.0 Td (R-15  Navigation & Landmarks  \(WCAG 2.4.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 618.0 Td (No skip link) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 603.0 Td (There is no way for a keyboard visitor to jump past the menu. They tab through every nav link on) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 588.0 Td (every page, every time.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 573.0 Td (Fix: Add a skip link as the first thing in the body, styled to appear when it receives keyboard) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 558.0 Td (focus. It lives in the shared header template, so this one repair covers every page.) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 543.0 Td (<a class="skip-link" href="#content">Skip to main content</a>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 517.0 Td (R-16  Media  \(WCAG 1.2.2\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 501.0 Td (Video: oven.mp4 has no captions track) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 486.0 Td (The oven video has no captions a scan can find. If anything is said or sounds in it, deaf visitors) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 471.0 Td (get none of it.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 456.0 Td (Fix: Add a captions file and a track element. Even a mostly quiet video needs captions describing) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 441.0 Td (the sounds that matter:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 426.0 Td (<track kind="captions" src="/video/oven-captions.vtt" srclang="en" label="English">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 400.0 Td (R-17  Media  \(WCAG 2.2.2\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 384.0 Td (Video: oven.mp4 autoplays with no controls) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 369.0 Td (The video starts on its own and offers no pause button. Moving content a visitor cannot stop is a) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 354.0 Td (barrier, full stop.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 339.0 Td (Fix: Remove autoplay and add controls, or keep it muted and add a visible pause button. The simple) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 324.0 Td (version:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 309.0 Td (<video controls muted loop src="/video/oven.mp4">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 283.0 Td (R-18  Tap targets  \(WCAG 2.5.8\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 267.0 Td (Instagram link, styled 18px by 18px) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 252.0 Td (The tap target is 18px tall. The minimum a scan can pass is 24px, and 44px is the comfortable size) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 237.0 Td (for thumbs.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 222.0 Td (Fix: Size the social links up. 44px is the target to aim for:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 207.0 Td (<a href="https://instagram.com/marigoldandrye" style="width:44px;height:44px">Instagram</a>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 181.0 Td (R-19  Tap targets  \(WCAG 2.5.8\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 165.0 Td (Facebook link, styled 18px by 18px) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 150.0 Td (Same problem as the Instagram link: 18px tall, easy to miss with a thumb, impossible for some) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 135.0 Td (visitors.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 120.0 Td (Fix: Apply the same fix as R-18: 44px square, or a CSS class both social links share.) Tj ET
-BT /F1 8.5 Tf 0.550 0.650 0.600 rg 48 28 Td (Circuit Research - Rapid Audit + Recode Report (SAMPLE) - marigoldandrye.example.com - page 6 of 14) Tj ET
-endstream
+<<
+/Contents 32 0 R /MediaBox [ 0 0 612 792 ] /Parent 20 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 18 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 19 0 R >>
+<<
+/PageMode /UseNone /Pages 20 0 R /Type /Catalog
+>>
 endobj
 19 0 obj
-<< /Length 3320 >>
-stream
-0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
-BT /F2 13 Tf 0.250 0.820 0.950 rg 48.0 728.0 Td (Menu \(/menu\)) Tj ET
-0.100 0.240 0.180 rg 48.0 720.0 516.0 1.0 re f
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 700.0 Td (R-20  Text alternatives  \(WCAG 1.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 684.0 Td (Image: rye-loaf.jpg) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 669.0 Td (No alt attribute.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 654.0 Td (Fix: Add alt text:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 639.0 Td (<img src="/images/rye-loaf.jpg" alt="A dark seedy rye loaf, sliced to show the crumb">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 613.0 Td (R-21  Text alternatives  \(WCAG 1.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 597.0 Td (Image: focaccia.jpg) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 582.0 Td (No alt attribute.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 567.0 Td (Fix: Add alt text:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 552.0 Td (<img src="/images/focaccia.jpg" alt="Rosemary focaccia with flaky salt, still in its baking tray">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 526.0 Td (R-22  Text alternatives  \(WCAG 1.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 510.0 Td (Image: buns.jpg) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 495.0 Td (No alt attribute.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 480.0 Td (Fix: Add alt text:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 465.0 Td (<img src="/images/buns.jpg" alt="Cardamom morning buns in a row on a tray">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 439.0 Td (R-23  Text alternatives  \(WCAG 1.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 423.0 Td (Image: cookies.jpg) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 408.0 Td (No alt attribute.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 393.0 Td (Fix: Add alt text:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 378.0 Td (<img src="/images/cookies.jpg" alt="Brown butter cookies cooling on a rack">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 352.0 Td (R-24  Text alternatives  \(WCAG 1.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 336.0 Td (Image: pie.jpg, alt text says 'photo') Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 321.0 Td (The alt text is the word 'photo'. It announces that a picture exists and nothing about what is in) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 306.0 Td (it.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 291.0 Td (Fix: Replace it with a description:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 276.0 Td (<img src="/images/pie.jpg" alt="A plum galette with a sugared, folded crust">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 250.0 Td (R-25  Headings & Structure  \(WCAG 1.3.1 / 2.4.6\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 234.0 Td (Heading: 'Gluten-free, on Fridays' is an h4 after an h2) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 219.0 Td (Skipped level \(h2 to h4\). Same broken map as the homepage.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 204.0 Td (Fix: Make it an h3:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 189.0 Td (<h3>Gluten-free, on Fridays</h3>) Tj ET
-BT /F1 8.5 Tf 0.550 0.650 0.600 rg 48 28 Td (Circuit Research - Rapid Audit + Recode Report (SAMPLE) - marigoldandrye.example.com - page 7 of 14) Tj ET
-endstream
+<<
+/Author (Circuit Research) /CreationDate (D:20261206105935+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261206105935+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Rapid Audit + Recode Report \(SAMPLE\) - Marigold & Rye Bakery) /Trapped /False
+>>
 endobj
 20 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 21 0 R >>
+<<
+/Count 12 /Kids [ 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 
+  16 0 R 17 0 R ] /Type /Pages
+>>
 endobj
 21 0 obj
-<< /Length 4235 >>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2856
+>>
 stream
-0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 736.0 Td (R-26  Headings & Structure  \(WCAG 1.3.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 720.0 Td (The price table has no header cells) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 705.0 Td (The bread prices are a data table built only from plain cells. A screen reader cannot tie a price) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 690.0 Td (to its bread, because nothing says which column is which.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 675.0 Td (Fix: Give the table a header row and row headers:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 660.0 Td (<tr><th scope="col">Bread</th><th scope="col">Price</th></tr>) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 646.0 Td (<tr><th scope="row">Country sourdough</th><td>$9</td></tr>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 620.0 Td (R-27  Headings & Structure  \(WCAG 1.3.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 604.0 Td (List item 'Tomato galette' sits outside any list) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 589.0 Td (The specials board items are loose list items with no list around them. Assistive tools cannot) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 574.0 Td (announce 'list, two items', because there is no list.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 559.0 Td (Fix: Wrap the specials in a real list \(this fix and R-28 are the same repair\):) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 544.0 Td (<ul><li>Tomato galette</li><li>Brown butter cookies</li></ul>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 518.0 Td (R-28  Headings & Structure  \(WCAG 1.3.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 502.0 Td (List item 'Brown butter cookies' sits outside any list) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 487.0 Td (Second half of the same problem as R-27.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 472.0 Td (Fix: Same fix as R-27: wrap both specials in a <ul>.) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 445.0 Td (R-29  Page basics  \(WCAG 2.4.2\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 429.0 Td (Page title is identical to the homepage title) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 414.0 Td (Same problem as R-14, from the other side: this page introduces itself with the homepage's name.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 399.0 Td (Fix: Give the Menu page its own title:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 384.0 Td (<title>Menu - Marigold &amp; Rye Bakery</title>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 358.0 Td (R-30  Navigation & Landmarks  \(WCAG 2.4.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 342.0 Td (No skip link) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 327.0 Td (Same as R-15: no way past the menu for keyboard visitors.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 312.0 Td (Fix: Add a skip link as the first thing in the body, styled to appear when it receives keyboard) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 297.0 Td (focus. It lives in the shared header template, so this one repair covers every page.) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 282.0 Td (<a class="skip-link" href="#content">Skip to main content</a>) Tj ET
-BT /F2 13 Tf 0.250 0.820 0.950 rg 48.0 248.0 Td (Order Ahead \(/order\)) Tj ET
-0.100 0.240 0.180 rg 48.0 240.0 516.0 1.0 re f
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 220.0 Td (R-31  Headings & Structure  \(WCAG 1.3.1 / 2.4.6\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 204.0 Td (The page has no h1. Its first heading is an h2 \('Place an order'\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 189.0 Td (The most important page on the site, the order form, has no top-level heading. Screen-reader users) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 174.0 Td (land on it without a title for the page's content.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 159.0 Td (Fix: Promote 'Place an order' to the h1, and make 'Good to know' an h2:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 144.0 Td (<h1>Place an order</h1>) Tj ET
-BT /F1 8.5 Tf 0.550 0.650 0.600 rg 48 28 Td (Circuit Research - Rapid Audit + Recode Report (SAMPLE) - marigoldandrye.example.com - page 8 of 14) Tj ET
-endstream
+GatU4gMYb:&q0LUe4XuGXMjUWnNJrHcbt_Yak4aH#;EAq;/N:LMNiCkXM<Xkh'=SqP3gjed#D=:?+4mT8;D#o*;u9XLd$j`_f$#F/raejnL^BQ?g)<RFFRiS:.UZkHMHtS.VD8^hA&@88mEhlh7SN-*CIUMnDT+m<+Pl0/ri#u3-GrWP(&enO\6q2qphfnG">pP_Pe[a@T`,I<qg$Gq5(B2<ZPmQ?%NKSl3*F-g56'3F_g'l[PiNofed$^i9KsogR#6V)W0!<4U_8jf/dUc)qchcH%0AjCH/PVLol_Xqfk)Kj?0bYj&irW50aI:ghaG$<a`IEikcc3'F&NAI=d"$$^`Mu9UiQ&dk"U`NtC7j-+n:aXdi$ZV"H*1'I#]eT7hA%C]/m>.+PE?VBVXuCMCm\YukVd8rLZHA$um*..M?+Xa6*K+M"as_i!@SP0Jd[O:sZL;d!+8U,#`Pkt9KhY#:DFZD;7pN9F>CVN%V?;H?\[l24[.2H/QX?brnT7Vi>Slbo+P`OI[pU/"FMh2O,cOW>^O'@s_h:Ab6_AMYu8^R]kKe*ipSa)>sHKJbt(bX$0+`$^tq`<8@06ZN3[c:dAYX>o^.ZJOb/[X8ScQC-Y+ibHgUVj.79$/h!MD2CGF8;Dt1iHf=<)s_g]'MC<[dq4KqrtF?eMlFYHZ7,%P3T(RaaIJ'4MBZHt`GrWB*k5LT/_!O/d\s7E+t#Z8.]l^5M[UCPQ(q<W.VN*EKHd*^8uh(4LF12X=VfI5X_Att$?-3m9U[i<g,`n#EkN]8.$0dle69QgUK\T4<m%6ejcj/p$!jo?U4:PO>1,o\-d+AQ%lV,%1qn8`YE'4I*$e+FeS"'Z3Qqme_24H+'AALh)PK!R@OA-!c*9BWOJTNcEdH*@f`)iDqT)C^-Z@$hT,[0tru_SRYQ+RPr)GR"XlQ;+&UVMs<Jht^fkV0<K:dC<ZSAsqA$?#/5WdBBJMkd`2[HgbTsN>`W:=3?#Z0:@Fcm3I+(21`=1&,Z-T9-):#o"0</V(*\<Od;R].TZ3W-6u5m]>c#'IWpH="\i&Vn0m_U-n!+d\W>50Mo?CE(ZM&&n^M_.Up=ps(o(/h?;L[>L3Ub)H0ag+V2_PgZ(N]Vk\kS]mubbhaTu*_2lq/K4/0U;rBTk;;Oo&uHVR:feDV[Pt2Q'W$H.rQ96lo+1h:1:0HXnu4K_XRGNbDA7/aIl76[WeZ*BjE1AS7)#O?0%7FiDM60ne=oma6ogH1blLcnDWj@e+%9>[9%?'o#?+V/N>3ab"U$snPUE1VQ%\L/QLZ=Vmq?Om8m_YS2fSeHBdSk=ajkeAq^8ko3\5qI!&[On;aA#IctRh"6]]>\4tpjF'j?I:6q%cS-HCa5`qS@uXcr*/G<BNTY)@u6ASWgD=W5e,&<j,o7TL;0$l`XaCY*u<J>UO7OuL:3_'#;L$?aRp*,UoR;P=Vq)a3oJbIA!%p;mbmMWd(+-etOkRMQ@2j*ElXP3_-OI9=S'_8"@Ks,(j>j5;&#c/5B<<@GBMP=/U8[/bGk!=B=kmHgi#YA^BWY^+_.hZhNFkH@*`r0>!'S^I6(q%[2,IJ\=N5%K21"BJ0a%dlS_=Sqj4Z'W57[n-r7CgWCgeOq3+&p6eV`BW'`;cg@lqAHSbK[Tf-_a$@,DGO@O$.:k=du#l\KgUVL+/!@db$q'F/(`BOeE;c(1F]01Rhi&PfN6R;Y0o>1eXSN69?eLT#D3t?D,ZKEeWUbh9KWd5XtJs*McBJP*b5N&V95-Yb(5T31DUo!]ps]u@(`4bSeT^"X\)UF32pS+*mdFb(fo^Ja_/W>P6"W!E4TF-&/hFe].t\U'>]d7Gu^)QfMWL0%,TN\[?B4&7HaW>D!U,HfijMkJ^Cn>CQ#n\c?KP'._-g:eCIn=W1BmUXPA=f!-"^UKm_l'G!1EFM*Cjj3M-c8).ha0/R9Pf0SY<1&E-;jm_L<S%:Fc=C<DFncEPH(dSunl2`mUXh*uF:=S'O5l"7=tA1F$?DHni8<*K^qR$[!1hMO_UNttVmc)rDa$mq!canGCPch4N_k2.J:Zi?QoqL*bjk8@QR^UQ8:r9L"]Tkf?Hb5kAtG=i?cn9tj,0`1009H!(''-J$B+R&K4%KXi>!\e352T)t5l3co><6kQA;g$>Bmbf1.m@^-S4LM9U[ZsS:%#X>1*4--\a&kOVW6e_6\Z!=EkTQ<nN,%-0qsU2$!s/saKU[Fn6qo"AIJM*SB$kN*IcL#+9I@0oc(-:<0DH(qoZ0a\]8ZsFjgB6CS6[6:lY3WdqRgZQBdM=FrGmAWqgVo+G?F@$k>8Z0CbEHMVOTV(akaZP`*Lf8:(OPcS:2%`R8pa7L&6dcA"(:I_jaoZ>qB!IB"1E#\.G)UcZgC,%&RUm<"_-sf7R<Z&A*9A#(<gWeVKA[*61rWIJ2DJNbClL7SO>7XZR[-E[do@rY>YoBo9kn00(#W^tg"c4*h9.]`#1Za)5S8e=CEf:PjZ+9::PFP1q.9&hUtbn'cl9<&JF_Bh"[1FPeLg%5j=N/WBY#2![>%'uF?^/^f<LFII,l!Kj'CVo8b-Uq(NfXh<ts.]o*Skm(:e!6M+:H.aqHD$)sCC/=[>n)SdmL_>foMNtWJ8kUW)&MV6cS&i-b:dp4,=PW.I0Q.`2@k"EmfQJL0V)Ht05EX@>(e@>uLF5[6G'52bEo)tg=2sB.4gLV/9Li*nY43NBL%Yr+lfU7+:EH@k/f[4ple5ei`*I@HTr66QBiB.a'anET)B&tAiO'@JoXZH,1Ou`_,L8f4q1S32f0b!&#/"imdGj>G+hou(7H693p9*T5N!@nS]kI:fHi"ZgNTe0A59SfFUq8gFi5%oR)Te"/\[u9-*W6LXU3)h~>endstream
 endobj
 22 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 23 0 R >>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2157
+>>
+stream
+GauHMgN)%,&:O:Slr-DGAVB!4RH]?f3_<95k%LX@)8Es4A20rP"b>sL?f)#Pb+^0)<8_p^1as!kZc(O&!/D7Nr1iD(4pQ<iJJW5Q:`h#_THOVMEX&G*U[L^kUG3<5%e*hmJ@IY?bu6@j9emdnL["E*0A)Js2PUiC/3pQ<kp-CpifRdJ;1tVnj<,][9]d,Ce(4jGC#EK^GY+,r$Bn[2E?Q5$C;psP&m/Eub<"eiW!;PLZ754]fN8-+Kd_!PMHs9<G/#W0$Mu5nE`t?0J5*B@C'O\pc()R[`aQ]JihD0=?/UPq21#OkD_QHsrb:_E,8E%61rgd5Tdjh1[24_H(DTkRNfF"-$!qU#nZI7R3mUGJbPDS,Fh,k[?&s?W't`Ol[#SXC#<F?#MlP"K0K,7)hh0l,<94REZ3E<VQiciUi+%iX^@;W(T.VY]U#6;Z$42!sR:mUXC>_$Ugu3$TEW,S?%NO`KOPVWp`2/;;DR24Rfc&>*A3\!J'$"2jLR);^$`mI:48SgMe+kG?317G6lUmD'e,iJ+__'_l^BSi[[LL/86sb]4$GLBsM:/I]Z7cp0m%I5qI;[22@G#"Yj1s5*r[!^<QZqRci0<=ZaCdWML8nsjV&j4QP+/]'>mq12ql-Gi1Ek^dA9fWepiC7C>/e:a&Td<_X.m:;iof;=JWgj?4!KYY'+u'P_SWm!6@ZhIjMad!K+YO'%H`?:KYdC/',^@Y=Kc+lY@D&]gBHbG8(f2=[85_gG+usD@PS][#A-#u0dZW+2TOa^:aYU@WB-[@=0km#OL8&X(#&YOQ'JdSWn.0`d"p,cZF\^1Vh<WNOR,4()!j\OrS>P'ieT/IP4+/9kr*XN6K$<&g,#iHe7'6tIoX_]4n1\MFVd\.a\k6qm0_[[lef<iAqn]^ML8*>2h97&;51CC;J`RX]RFW83H[b#&e`P6lC`L2*;=>gJHq;fG_Wum'mNr/CtVted-J%""!4F#@.)h_LmH^#s+(?Td^(,r=Krp-8^4O[=Hnuamo];^eLRf3n"f^b@;.\0<g2hRS#%D#BFC;kOQsDI,N="CgobeQ7;^O$qCY#@Z4>X`&k;>oemaW(n-aVD@[X9ni;;2e#1U$[J6aPT3$]3)C)/^3Trp?C-J&R37rD#!-.b53g`Ub`pWT]eOkMb(I!?oN4/=7FT(E"dT+H0R1`9Vj@&\p&G*$iD9VP&kS#u;9l`uFN[,b&FcZ&FK#bOil]n$WU"8HtimA4N=5aja-p<keJNusgfRI<K)B>"G^A?sGR;sK%a@l3h41[9YI,;^H:W"\A!T94=OT8D`/F[*1$nd<u?\D-f_c>Y^+BB#%i9qH7AF?m,mU%YEZLK!LA]!5M7LSnnN180amn=jH?R<5al)cJe69Jqr.#O2gIdL!9FKk^ZHPPu_(W:)KqO!\ZDMMWjdp1L69b0LKufrb82TOsPeFA&?g:O3;=h%]ieg;B^`XP0;6RkfglSBXM:fFEr"eh)bm[oj6TG&8'DH:347QtibH(9P!,=at,0q=f,]4!GBG_F\F@ohCUbXV!QB\i,=70D4g,$_=lZpY/0MketdVbp]6sKebk"aKDXUVh8^bT#Pa_CD#>O<;U:DcWh<,mj62H3B&^#OH&5<SC^Dm;7pX3JUJ/<?S9=&</nDoGOhV3/6<Bq<fp`l.':@3bLnb><]o__o@h5E0IhK$Yf]j`/#el8Hb?=<(_QeF`7p950]u]WZkQD@5jOk=.e?,KBtb2KHemTC[b@`\qKkQSKIH;#&c8+apFCJ?oj`9TPc_Z7Ute^n*Q'2Lfhui8enW$BWR5`<b1B6>AOM"7n;O]C]2n72f\"l:=6f$e,Ld-R:A2)1lc$3DqS(kOPah'V"7>jBih7k%l]]HTgJ@!^_lNCXP<XQso[h-sNmX*0Y%g2G+u5gs4flM<M-k5'PJ)?CS>E2TG&?,@W5hhMQSsKSfb!L0El7;MR!rUr#]/S4%CXsB,$Hf+/9#-CD<$>3nIS7KOj`'4"%5q?TR2\PCmM712MB5sOib!7ej./1["r(LoW1VnIB7k,86b[,l+UH)Gs]1I$\RV0i+[[1Y=k!2Z/VBsadL4_ke]>aPQdR.$Z,eWDs0uoGZnLo`.IjYjMU/edu.kk&Lf04R]8Vr`#U6%j40m`,]@W3Zu^h;AoN7eA`2cZQhiI[~>endstream
 endobj
 23 0 obj
-<< /Length 4333 >>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2407
+>>
 stream
-0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 736.0 Td (R-32  Labels & Forms  \(WCAG 1.3.1 / 3.3.2\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 720.0 Td (Field: 'Your name' \(input #name\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 705.0 Td (Placeholder only, no label. When the visitor starts typing, the placeholder vanishes and so does) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 690.0 Td (the only clue about the field.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 675.0 Td (Fix: Add a label tied to the field:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 660.0 Td (<label for="name">Your name</label>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 634.0 Td (R-33  Labels & Forms  \(WCAG 1.3.1 / 3.3.2\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 618.0 Td (Field: 'Email address' \(input #email\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 603.0 Td (Placeholder only, no label. This is the field the confirmation depends on.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 588.0 Td (Fix: Add a label tied to the field:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 573.0 Td (<label for="email">Email address</label>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 547.0 Td (R-34  Labels & Forms  \(WCAG 1.3.1 / 3.3.2\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 531.0 Td (Field: 'Phone number' \(input #phone\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 516.0 Td (Placeholder only, no label. Your confirmation call depends on this number being right.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 501.0 Td (Fix: Add a label tied to the field:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 486.0 Td (<label for="phone">Phone number</label>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 460.0 Td (R-35  Labels & Forms  \(WCAG 1.3.1 / 3.3.2\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 444.0 Td (Field: 'Anything we should know?' \(textarea #notes\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 429.0 Td (Placeholder only, no label. Same problem, fourth field.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 414.0 Td (Fix: Add a label tied to the field:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 399.0 Td (<label for="notes">Anything we should know?</label>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 373.0 Td (R-36  Labels & Forms  \(WCAG 4.1.2\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 357.0 Td (The gift-card button \(button #giftcard\) has no name) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 342.0 Td (The button contains only an icon image with empty alt text. A screen reader announces 'button' and) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 327.0 Td (nothing else; a voice-control user cannot say its name to press it.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 312.0 Td (Fix: Give it a name. Visible text is best; at minimum an aria-label:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 297.0 Td (<button type="button" id="giftcard" aria-label="Add a gift card">...</button>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 271.0 Td (R-37  Labels & Forms  \(WCAG 1.3.5\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 255.0 Td (Field #name asks for a name with no autocomplete hint) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 240.0 Td (Browsers can fill a name in automatically, but only if the field says that is what it is. Visitors) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 225.0 Td (with memory or motor difficulties type it out by hand instead.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 210.0 Td (Fix: Add the hint:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 195.0 Td (<input type="text" id="name" name="name" autocomplete="name">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 169.0 Td (R-38  Labels & Forms  \(WCAG 1.3.5\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 153.0 Td (Field #email asks for an email with no autocomplete hint) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 138.0 Td (Same problem as R-38, on the email field.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 123.0 Td (Fix: Add the hint:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 108.0 Td (<input type="email" id="email" name="email" autocomplete="email">) Tj ET
-BT /F1 8.5 Tf 0.550 0.650 0.600 rg 48 28 Td (Circuit Research - Rapid Audit + Recode Report (SAMPLE) - marigoldandrye.example.com - page 9 of 14) Tj ET
-endstream
+Gau1/D/\/u'$&o,;[i4@<Ebk=.I+a`lN*#U4#o8pUF;HE0Q:-V.qrLVbM-<+f!k*tQIM,YWc!6=+^:\^h:\4Rr+F"]L%pN&n$F3`4f78_Ln^9V;i6_\U%(!GN">o3&;3oQK!=.OY@Kn1G#8%5qRC`g&sJG7rVk_"mYojWHO9?M6S+.2=>sE%Q(.t?)Aa+\G]gc.aB,5Q$k`o%GR[EP"*M?%Kd/%p3=-o6'iL9^VV7-IINk[OAX1/'A][t.cXfSWG*K%*dU_&/<@,2d,^_P7-D3*MgUT5&m\I*[Q_u[+p[/cU^XDn(lA44e;[TGjUucapfnl0BUifY9>gc=o9)Qj*k1(V\Mi#Y0]qe;<MY.(*`ng4"P,6,YUeC_igcTaNW@h+P3[:0=ef3qp:2Mb#pl*1cs'1DK`#JKfM-H?H@'M$H/BWp#&pJ'p>Oh&QQr7OM0XnYp(g0G.pc's9fNPN9P]+[1hS;H\X3)=5>?131[k#eX3Ll_(P=:bSi^91*@SRZB7`1'AYCb;N+Q_Xm%)gB*_lN`+Y9s4&QQT%B-0Y(@Zs@pDSE%e;`Ftk]l?ml(2Pr,L5$u'upE0BU6,.mD4JGX7+%@&n9hXK="Z-Qq>2[#BDf%YKC)J\'(FJpHe#.+#km^EhMsTH8CNh^OT\mc&8V#*i\u*#g:O>Ht#\+RaUoDa1j8N#B9dgS('ucO)T"`b]mmB2J4jC?.nKF/9%jSG(<Gl9l!;T'#WfatN/_aS.&NNPk)s<B=R:40^!sDi4d^^&,n+a:C.akG99^8TIBeCaT!Omb[No?8h4Y<n)JA4BSV67h`$XMp5=TPTeeUeXVSCt@\@MHkY$ES1?U=L9,Rnu5[hAnd97-ngu6^CG+VQ.kmTf^spNC,"Kg?F31]Ci76"bUmT`s45NB'S*c?Y+D6>LM96UO8ZM&!!9d.VgmAbKg'=93+Fj/D3?Tpq1.!Ei7u4@:>\e]R3me?G]>Y]FFfR$aHL3\X[>AZB^*sp!+U/@3JOiGNgC6!?6sj/?S;dUX4uBNC#CVT+ZiXFa,/=T6(*PC(6lE:??bb25Qo.CtZh&TS7FX-7WagG;sul%Ki>tcJ[!4H*WEa<LtT\#K&O]E'E;ImDCd>3o\'(hNK.tL(X4Vc/kX[7:#`qb09#fV7C-i%-VbX>NuCh]a`UnW#XG70./V=[S?SjL@'9KJkKC/h3ZQtkA:9VO9.+""c'Cg^F:,;"(pL_YLbP(N-3cEVP:M^QB3"CLX33[*3k&Oh_NbT'WGp?i/2dA(VZCHlN4ZUN7^Z/Ij&h`"RAu'Yk0Ar&1f)^@P9Q0^]-8M^#-AlKPQtSA??]`]qEPm^X2YmS#_Ip?DG)aT`<gDclFI67K0%VGW2h1BpiYH"conn)f"DQ5(p#'Puc77K[2"JLL@.M"8[%eG(i1WV-shA`.@U5iZR+9<u2O2G!P4/^tVaeBH\:CXV8]o=T&_c//0.Wm_u*'-*ZGlF=HE@lKTJ8S"U85RHk3-Z?D+!<5*5blRf#(6=r-[q3B=:E0l<']SP[4`#TE]D7Q%o"FG.R%f216+("D+lX66UPs$#Ee_:1$Zk\A*835Xgh/nZq?L?R_2gB^s1`V!jqpA7XI9YN9N"9>2i9(WPMW1Oq)#^T;+,/MIa*>@lcF^sFHUna)1:hSDf4kM*&0$V[<EC`:ln27[<[_=i]rI?d:OoJ)N.M1)?XIiPcP_TK:afJ*11*jN^s8`noamhSIEJ[:.1.mo5d,$D^cRb-:q&0<qgIld-5%_9#;q&bmrMHU13e\Op9k@,FQM9<ouR@ukhXlK,oqCEo#Ncb><NR*4l'o6TY%LL2gW0Qj27&#_c9#jgrH`9iYDs_(-(UWe$%V*"^6A=rqPK_Bs<VA"8[TYrp^-sn@^MjVW#R^1g8%=s$DZNkI&52_@t)Xr!pjo(*t01R;Qb=ThH\3Q-mql-lAhV(QAn(g3_1qn'PBtHf;;O.=P;M`Gt[c>[$78]D#D,NPd#VZNjuVW^Q7_0[FlYno2<fHr_7Ia>\^ZZJ['ij6a8LF$T3hYoLrD9agAfm&3X`eHF]?d/LBXHiJl.(eK[Km0'Z%^F<-Vc-OO.Zu)^@c*c#I;^"2I4;GHRb_0hW[Wug]R+dmC)B,,>'UY0nD4#E%F!Z]^e#-=r7=g@miB%rAc?D*i*oGddnK%:o)=&(,e7`Eq5d0)Hs65+,2pJB60r)E">jrVbSqkG,>]\f\7i_mjh;:^lacl;d%i@IQZ?==W7kYq_/a2T5XbH4kIF8'6-_oB+hZ>Tnc5Anmdb?,m[h>m*#=/k)p%d/7Lg;cP4V@s=qu=F5_aWMa/MQ7l)tFS&kK9SX#-3lnR!@%>*RRDW.\edaDuG2>;XPc"9g<jNq/l?0kN`K]gC^oO^8,/V1.rM+HbhLNJC,$;qGsZ_-dHu&1j&4+E<X9Q~>endstream
 endobj
 24 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 25 0 R >>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2215
+>>
+stream
+Gatn'gN)%,&;KZP'K`niaK7l%W.S;u`^u@P;l<3'c/cl'&.)3i.=qah.sh*\K%/0tA!\*p/=Ro8h8Ql'0'IkE5G%fo0*'j&i8VETSe%#&GbGefj9FI8c5t:Of,K8#%KcPC%RHq(\K*QCB89t='SkAfB4(."YF[NW@H[qU/WCh3\FBhh&Il]j]ZnU/`WB67_=R#n&Zsa"mCRUqIlG.u_c>!@GiBY0]3jH%rs>9L5PO@(0_kp:T?4r'cdm80p"I:pS.U4)j6(2>;7/I]m*ad\ofk!0atI1#c=S9PcF5!OIjE\KbSVY'V;Y1unq1r/B)22\q^#JpM-\M:(bQaD)gTtCHa<s;%4uGZ%B^;[a;N>;NZXr`I_?WGrQS*n'oNd5MQ]&WJpc/d42,p[NiUHpXQ3<_e7p!?&32Em=M\!%'0/k(.(8D?'E6j%o$GD>n7jdp!DLuMQpKA>a(euh>Z^n8>l7X0^(M5UjjW7qn[sTfZBV!u/Bbi5Bnfh8F"hZA70mF<Zq.^?11^t9R7a8S01)SZm";@d3oQ[:;?^c-bW]8ISH8Z-=X*E9_bY5a<#M/<-#H"Fi-92A^(WP[Ar<>!$RkScs1+?$)4,=2qu/u1CdihecioI6b;B/&63GD>*^Cn`O%m'71/GEc_479YoMs-<)1UW`Hn-"eL7+24\o/jSh;Hr!M\YE#?f;9\UXWO_aOubJRDHR>Xf'U^@]J`!;&#D[e[./$6REj6hHC2eBuP>B$;A6)gnV):mN7Q0&B72Vn)7=L.5qu<,#-IM9Zi.5Ba/MEmNBfBeih*NWNM]-3&P;B'V$:]k'gm\<Cc)h$(:OI0H&cc^3aDFWuL^W(N]T[BbL53e&6$c-Gpq'8TT32UK6X,G9(lE%S5iNd(R_U0+*>bqWiRr+mRdsPg:W.Ke`MJO\?H4=Xm5umPp5$U$^JN!1)fRb[]-OUqGD#"G@Xb2Bi?6;-OKRXT9O1?&%jmN-mtO.bJ_*7$tss#RB`1i")E!;^pqE.u'n9F+`2.XW4E0AklDB0/?#rrQmCq#WH0/[GYY=.X;K:k]HClOgm(NL941-5F,QD?%IucbtuP4M*YYt6#`KJpQX.&W6tRS"*\R4ntY7JcXFYIhF;#f.>\CC\"GbZY'X&\%!q+WYDq?e'0\Q5jdDo=0sX[QK$icbdMM8,gsP%%aB\39R0uL)E"*"gE#lh*_pAsrn"j4O6Vp/:-N.OQK:j6`GFYXW%Ptr-"IIGsX%R^(;8Z,_VsE)Nh>Ol9pskRL7XASoS'-aK)d?+f0?D3XWmWFf2;f#j)q_tSgG\!]G*'_`68O:b.9Ok-jcqC5X9r:!=`#)^W#>k7;is>.g=/:BU64r\Dbmn1F_dn6TQ>mqENrA[!/6g\S8rie]#5X(`DIle)D,Rp\V+a\k)aYE%?(a0J_i=5JU;toW%>)UJ@07mb-hds-T21Gn:%d[qe\WQ`.!Trq-K./rqI0ZIpO6k_u[8!ej'eg^;W@5??I;N]+A:kC7Mchr_"/XIrqcEnV8]&.X3T$M#:\Fd8Y/'k"PJUE\;1LA6Q/tPM)ZDB-Md)C*r/Z*Y_L[WMZ[IiBf"dfhWGr3<LfL1otn3(hg@`D$a3cX?&j4G_q\9h^!DCU=tn:jc%Q0p<88"F!aQGgr:5>/JqK+DrjC5<LGbB["!\fle=GCe#Jt\efgf]TW9>)b#YlKEa?ZSP788%Sqlk@$B.b`d%)7\HE:BHDUa7en't*W_fjSh\dm*lRADTYP'J!'7diUJD2W2%[>cZ-`'G>FCn@P@Fl72PRS'H?*HePog&Qe0-&b6p13s/0Z0atH4f@"cLq667Y0EC(oo648BO;aN29%2.k>J"!1GX<6:bOfO/R;:1'5OD+Gn3gCA1:_l:j'+4OadKY0,V.5aF??Bm]beeapYk54j%S?l7fcMgfT]e[`C'I2@$Q+js((l-&LVbg\5MAM$1ddbckqR,-X#2*O-&eY8W@:StNQ61=lcOWGAF]_gIe/TrZn[<7n!M;6!h0_\)@^&`-^)S;XD]XAC.1&KCVL$+o;`3-Ou&X4BI?FWofn6c$Vl$@RoY1W?Xch5XLokPcfMlUTMB)LXq2/<3JYQ$Ycgg*Q;t<'0#!If2H[a&cfmnO(pKre<Q'^(i+M0aDTAh.-0;Q5(TplOn7TI_cu.9K7J9;B[XJ]BbNMDr0GJpT_8.,/oG#%+%k@IqOZ`j%bOPe[IC?iQ'C,q)bapftXSFC;g~>endstream
 endobj
 25 0 obj
-<< /Length 4171 >>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2422
+>>
 stream
-0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 736.0 Td (R-39  Labels & Forms  \(WCAG 1.3.5\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 720.0 Td (Field #phone asks for a phone number with no autocomplete hint) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 705.0 Td (Same problem as R-38, on the phone field.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 690.0 Td (Fix: Add the hint:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 675.0 Td (<input type="tel" id="phone" name="phone" autocomplete="tel">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 649.0 Td (R-40  Labels & Forms  \(WCAG 4.1.2\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 633.0 Td (The 'See the menu again' link carries aria-hidden='true') Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 618.0 Td (The link is hidden from screen readers but still reachable by keyboard. A keyboard visitor tabs) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 603.0 Td (onto something their screen reader never announces. That is worse than either fully visible or) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 588.0 Td (fully gone.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 573.0 Td (Fix: Remove the attribute. The link is either for everybody or it should not be there:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 558.0 Td (<a href="/menu">See the menu again</a>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 532.0 Td (R-41  Page basics  \(WCAG 1.4.4\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 516.0 Td (Viewport settings turn zoom off \(user-scalable=no\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 501.0 Td (This page tells phones not to let visitors pinch-zoom. Low-vision visitors who need to enlarge the) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 486.0 Td (order form simply cannot.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 471.0 Td (Fix: Remove user-scalable=no and let the default stand:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 456.0 Td (<meta name="viewport" content="width=device-width, initial-scale=1">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 430.0 Td (R-42  Navigation & Landmarks  \(WCAG 2.4.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 414.0 Td (No skip link) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 399.0 Td (Same as R-15, and it bites hardest here: the keyboard visitor tabs the whole menu before reaching) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 384.0 Td (the form.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 369.0 Td (Fix: Add a skip link as the first thing in the body, styled to appear when it receives keyboard) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 354.0 Td (focus. It lives in the shared header template, so this one repair covers every page.) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 339.0 Td (<a class="skip-link" href="#content">Skip to main content</a>) Tj ET
-BT /F2 13 Tf 0.250 0.820 0.950 rg 48.0 305.0 Td (Our Story \(/our-story\)) Tj ET
-0.100 0.240 0.180 rg 48.0 297.0 516.0 1.0 re f
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 277.0 Td (R-43  Text alternatives  \(WCAG 1.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 261.0 Td (Image: team.jpg, alt text says 'photo') Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 246.0 Td (The word 'photo' is the whole description of your team picture.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 231.0 Td (Fix: Replace it with a description:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 216.0 Td (<img src="/images/team.jpg" alt="The nine-person Marigold &amp; Rye team standing outside the shop">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 190.0 Td (R-44  Text alternatives  \(WCAG 1.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 174.0 Td (Image: flour.jpg) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 159.0 Td (No alt attribute.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 144.0 Td (Fix: Add alt text:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 129.0 Td (<img src="/images/flour.jpg" alt="Sacks of rye flour stacked beside the mill">) Tj ET
-BT /F1 8.5 Tf 0.550 0.650 0.600 rg 48 28 Td (Circuit Research - Rapid Audit + Recode Report (SAMPLE) - marigoldandrye.example.com - page 10 of 14) Tj ET
-endstream
+Gatm<gMZ%2&q/)-'YM5uR8"AgQ>`29!pN2KTRlMs:D1mcjFrn5M]GAgP>i1`fC(.\^*Sf')$b_0KqcMci]1#:(fCloU&RjpU(92)p,Sp&U73$SE=gUD=8I#[o^aKpKgQ2n_`kfo&XiGll(8l'mV!5qOYlsskRYlGgNO-:)F](eQCjc,\]G\\!C)HQ_UZe2UVNlAKqVjr^h\+s:;]8D(NW/H@9$e$[ensCQbQB;KL'j0HqZI`kiN\im>n0G%O]G"7kk0WHq'<4X+lgGcn#TLH[NM1qBhE%;S%j^aAt&n,3MTsQ>.pKEXsX^0W2TsBrW7HPUTa@=8^D30muVF$&#+9U3,HQ9dS>dqH;!l0!/.)WI'JANQ:SQd[RC6N2iBoQO-0meoudK4uHlJYaC'*1M*X4?-6c)VlLIJiGVkeBT031Ye*^i(K6abCq__q3GfPJhAD9mYK&>G0nc1Lj#LDe;A=0#S>E3-PmYQu$^[i5hRHd(<Pil`.<iMX[c+HqD9J;qi.8hnr<e`t)@&X<.#8(H+DRT?h1,<'G>iXF9toi\VKJ?$s"lr+cpVJ+o*ePV-bO!?^dmbUBRC'fi`utKJiJQm@6f&S"8o/o\Qgn9<%:P=&s4u3GrNL[ZDMA"kN5)-J*i*M@6YS?dqJE72-cUk(Bg[0=X%d?<14O&6s8fd9VeQi4YSJk9oXV+dZ>,@Z5KfpV0cbk`0M$b!cJ7Pr?C).&sY.g0>IgV_ZBb+-ZK@bHnZ8]WuoL8l.`@SBt=dU3s.%!P-.QTamJV)U^tK6J95_T(;dfmUZOU5l(<(*ORtio8[G'gqJ;tPkQ>a[&-$i^SP]Zj.^@%hqCM3mDNj,6gL"u4[#5uX@=O&bNI-;t]d52;$0:>*T\m`%RL?$8$"(E`k!GHI/Z-0Y.gGs)Qu^mgHMq8/l6ALBrEYW#;\eDo]OU^U&,fDTK36Jo)aO3o/uDg>F9u?Pe;q2>J.Ks8/fA6fag:J]GF?kO4<o-tHW5n"k3]`bHI_U[2n'Z8-gam2$Fuc0]u-"dVncl417)'KMs"%EDKoipdfk9j(;:&g:pcD&JDs*$arq9@&p1GF#gIHhgOR#2&Gd>\j`8t>PRI^RV9J*5n@toBe<IBA,4(hVN3%[fP\<J'dQ0jEit>/)_au4(ab@.$0*ofOLSdG,OgBtk5>VY,''aYf\`O/A.YU-tg)8X5'5o!r4RVY\=ZdZG:kOMD?`=Z2:5)"+>4maLDb.#-3>G$d`0GoP-`W4k-gY4Y'NIhpn;Kt-`N0<uN(?(ar"RKbe"9@oC*Q?R'ja!'<3s"-!*61OhU?)+;G[R/l>rS<-^74X>?@B+FBAMKdkfe8&#\:Cd2;Ss9nq?Zgrd0qar=>,g0i!,,)Ng[5&isn(#$6H5sK,gX.'*S;PnX9MH$nNS2O8=;WIRr1qZ4,KS+[->I+*hpF'2$O#q1.7;$=FLTF'"3bR<#1Z%KIjfRIt3Ia+,jnthtb78g.HdVXgc?!R'c5X:B+7C[UrQuebD7%QYk]Q=cj27&N;n@c'>sU(YQ6):64=Q@s%/1ddR0F,O5qR)r>Y,cePFg#YCR2'hd.ktpG#"A)IFIojasn4:aU1"3QF'\UEBh>$JpnAH3M\[/=UgY9j*MZmNt.:a9UO3e*0/U'\WR*tZAM(<(6E2I$HQ8#\g&^X6q-KR\sh&l29k6H+E6hO6Hqe)&LF+>I#BX>r<hG5)U4;E2R0M&SRV8N*k_Mk!e,&(n>")K^`V$b5WobbM/ktD%>+,!pd`6>i;]VVQKL^O?B)&I7Q@OlBt@u,I:':cNY1Q3*OK[iYD"H+;&>^%"7",$bUBV8:UW=X(aI3.-d`)s*`Q@hi:rr:Ra5Pf0su?/+2s$0,1jJ6PJ$^a_#&&tBEtnY@I#_m03,6%HZOJ^Ig<cH<qg.M<VH@W9J*_%5e,*s[M;)!bsHTB%D1gdW75DAD#(9&<:e?0lYXbNg?ZMVPG2_<jMO>-5P^e1&'"ptE083jT+nttphN'JWJh$6MkrbtB$0q<"6^h[?$Is$Cg/g9L@PP;:C*@agEnR/`iUlS8f[5PH8n#,lBbKS3TIBiNm6&u42k@c]E,YC=edqF=^BCplg%#uUB?&t>P.DJ`%1QTFs&(N7(YqcUVD^/Ime814lb\n'tEm[8c18)5iP;4=Rm%=4GUEsL%F-O9('H?g`!o'O*l4G^D(A&c3`i%c*`oB5H6`;ObPRn[0]ij$Fb5;`p\F+Y4O`H,!G?YH5sUc6<(q:Xjr;7[qD25GM%q6c6]=(h!m*r]&:pHhZp]5Pr.;Q++lF.a+07i.J(G8jTP`g2<7OP,nA)-NCbdZg(XJq&&[6PLuM_DV8.P'5:VlH:eFg;U4Z5s3i+?(TnBqX;[i[62\MZRr)BVL5go>e\*mZgh&^(cG.nLJUL4PMV#WIQ);0OeW\E.GKoZ-C@P*=.~>endstream
 endobj
 26 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 27 0 R >>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2025
+>>
+stream
+GauI8D,]1K&BE]".<_)JS'VNiQ628Df:)f<m<+0?[#g]iiJh:sM2H0GA@Wl@rcVj#?trAmkm\:s'M5o?rV!F[EFFMbY5KB;!9Z-tH1-@.@($'eGC5c`_RnL;^B`'*%D`p9*rb`NTU,nO*>N&@nW\S?Y]t6Y"adiRS:M2\k2E[(HA^a['79s?'[=-Lb@i+hWsi7b=q/R8i9H]g7r`0l-V!<Y)u3bRE&798EV9E<#CgWONaVPiAoGc.00e)19krEm+.NYO`mZ#H4$dEuf0#f%48U*u^(dKL:_Aa4admAG')kbh$uf^`S<l])?1u18f>ml;H$9U.EGR3FN5KA-Z&)[&CWu3,2R^XN`sp[gNFB9(>C222I@)u;flL8Gm]h(R@.:)%1Q^i6$6?fC4HU>7ioFMn%`tc\LKCJe.G(%pP[H)f$5Nr_h*?NsL/8_T,Tnn)VLU\AQ.Ze/k*s92b$WmlNQAT[Q&TVt+1DH<*al6Z@"j'5NNL$cQW`h[W)t^OIhF6Tpa;b]0h9uPf*kr(*V37,O=He5*V;Jq_a1=\.!j>H9WQ'2b!0VMVL:kRlbuIMILQmHPe*.>"h4]os/84Ld%N`Y`oY%jCLYSOM[V<p\0KbTd,0N?Z+O`kh<r0Ri4!Dn_"q`&hhr;#\d'nVoJp<".4ATAh8Z-,DpT$7=M@[&d2SIT`;TG9!/$oq9#o1o%Xc4FA=4pR85L[o+43>a8j)[`SLdUiGnt="29;"bd8'2A.LiJY^FZAuTT`B*d\#&?OXE7(BW=+M35hPI[*4M/=XUl]pfG78mm@QP)<=AW_NH8Jg"gsVPY8/J4N'TDM+%i8/dnur]meU'YO>7j(/c_/W0X]B[`Q"T2h8XHO)b%(p`6Ms/urjG!UMg!S,dVX-[Z,/[i`]!)lFIk%g`SKG.c0g$n9*OCDeACQ=<GX_9*"s+?cCl%'FM[Sms;bnQdF(4Z413SSjH-\E9c@\Q60`K9YQ7/bqJU="4qFDI,9&U].?DijT\&o%<8=e!n&QRk*qN;M->`>('Na3GFM!b.C4aL0iL;_shp[]CGL*Ie]$`k$"LD(d:^uXH8SR#stiZck/iI=T+b*CoM_)LZfp3%QD$A2(p9@X3)'VO>W=`-r-^nG-h?aJBB-*[NeT"PEXXn.SH53p-D^?1\DU%>XZ4U"DieC9)Eo\UD9AP-nlP#K`0]JYfHSrquMj;HYugKjkBc4jb@E"rED,oh1WDD5e,2N_RHWtN3g[GgHuBE6WOHT'[J,rB(_@/I&7A,B9&1QHVXcr9rG`i&@a7879nd0DX\QGW)C[9>d!c-9&++YD>IpBga<GHMkmRsgN@%68K%8f']t1!,R#j[,<Rl37Mjms-'h8mdiu3_gJ"F`F1a+6m'0Sf_IEUHa;FLugH\(M890Smi(Y0`B<LahA1+@P-W,+/YPM7Y[_P/YZ;"Ta-L[rkHeh.:7#F<1'\L661)A9V<e.V9TCn;C(kPnkC2.Lp(F#@Rc-'R3X&F2/kOt44Y8Y`(o.Us1I8TL0>3l\N%K0GN4"E\.r=^+o4,2%1NG#oR2b0F=`8"Eb`\M8OK1%V$RfG9$k#'b($/4f8qb2(ZFRR=:[,n&Em?<Tp^A6tfH@aSi^pa#\jPdM&'QUV@aTBuO*iiNr49nfb.7nP@'>Y,^_cJk2%H+qSbuN>O?u&n<H"HIZes%(o7:P/qNHQ5P*=UYnVRV)IV^YR>N3tOeGp/s=]pPr9m$Z+ApF'''l8`Y18<[/H_S+0PN)2)[l"K[s7=X.TqM2b+rF&^C;/\mT#=QKZ=Il]a,p&a0/u(JtW1lY&";50dpn8QL$e5llFDelXcN<elcp!;fXSjE;&U(e9:ApZp_W*jrV88\pj;>'b=t]?bMqNTf&TEc>+h`/#.m+mMe<Bm#;^XgH6@.0jU8UcNTSsjks"EEKEno'p@K)(62ki_M/u4M"]TZWX6?%nfoeB_A>fL_``n:1oIM""CJh)s69ukKNfr*/_mr"/i@p1Mk%ii7pNk"+`Sd6]1BTB.7LSPY;Ha"2Dp^b$IFk$~>endstream
 endobj
 27 0 obj
-<< /Length 4333 >>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2091
+>>
 stream
-0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 736.0 Td (R-45  Text alternatives  \(WCAG 1.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 720.0 Td (Image: dot.jpg \(the starter\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 705.0 Td (No alt attribute. Dot deserves better; she is staff.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 690.0 Td (Fix: Add alt text:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 675.0 Td (<img src="/images/dot.jpg" alt="Dot, the sourdough starter, bubbling in her jar">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 649.0 Td (R-46  Headings & Structure  \(WCAG 1.3.1 / 2.4.6\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 633.0 Td (Two h1 headings on one page \('Our story' and 'The bakery today'\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 618.0 Td (A page gets one top-level heading. Two h1s read as two pages stitched together.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 603.0 Td (Fix: Demote the second one:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 588.0 Td (<h2>The bakery today</h2>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 562.0 Td (R-47  Links  \(WCAG 2.4.4\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 546.0 Td (Link text: 'read more', pointing to /menu) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 531.0 Td ('Read more' about what? Out of context it could go anywhere. It goes to the menu.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 516.0 Td (Fix: Change the text to name the destination: 'See today's menu'.) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 489.0 Td (R-48  Navigation & Landmarks  \(WCAG 2.4.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 473.0 Td (No skip link) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 458.0 Td (Same as R-15: no way past the menu for keyboard visitors.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 443.0 Td (Fix: Add a skip link as the first thing in the body, styled to appear when it receives keyboard) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 428.0 Td (focus. It lives in the shared header template, so this one repair covers every page.) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 413.0 Td (<a class="skip-link" href="#content">Skip to main content</a>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 387.0 Td (R-49  Navigation & Landmarks  \(WCAG 2.4.3\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 371.0 Td (The Contact link carries tabindex='3') Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 356.0 Td (A positive tabindex rewires the tab order by hand. Keyboard visitors meet this link out of) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 341.0 Td (sequence, before things that come earlier on the page.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 326.0 Td (Fix: Remove the tabindex. The natural order is the right order:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 311.0 Td (<a href="/contact">Talk to us</a>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 285.0 Td (R-50  Navigation & Landmarks  \(WCAG 4.1.2\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 269.0 Td (The map iframe has no title) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 254.0 Td (An unnamed frame is announced as 'frame' with no purpose. Visitors cannot tell it is the map) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 239.0 Td (without entering it.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 224.0 Td (Fix: Give the frame a title that says what it shows:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 209.0 Td (<iframe title="Map: Marigold &amp; Rye Bakery, 214 Blue Lakes Blvd, Twin Falls" src="...">) Tj ET
-BT /F2 13 Tf 0.250 0.820 0.950 rg 48.0 175.0 Td (Contact \(/contact\)) Tj ET
-0.100 0.240 0.180 rg 48.0 167.0 516.0 1.0 re f
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 147.0 Td (R-51  Text alternatives  \(WCAG 1.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 131.0 Td (Image: counter.jpg) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 116.0 Td (No alt attribute.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 101.0 Td (Fix: Add alt text:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 86.0 Td (<img src="/images/counter.jpg" alt="The bakery counter with the day's loaves on display">) Tj ET
-BT /F1 8.5 Tf 0.550 0.650 0.600 rg 48 28 Td (Circuit Research - Rapid Audit + Recode Report (SAMPLE) - marigoldandrye.example.com - page 11 of 14) Tj ET
-endstream
+Gaua?D/\/e&BE\k;]K%ME4]4,ojk[=2P`dj%HtA[0ie_()d8s\/s</i<)S5Ch3!S)[>n_7)2c5<U'L76r;H(M%*&(_luu>-]U?[b.0J_MHjM@r6C<7QGOpH:&%jWT_&LDqIYAH6Y7=2%</gQHAj4]GQELc^iLR%j1C@RM#<49+_f=@U.NGeq(=CK!V`le(PBer(GrEW;KS.23Hk_Ou,JT@BgdkG^&+G.:Bu0+N%@=uYDbo5BmtDgpI/+E;s1nOIRJH(d"3+8PJ2[eNS)S'9,MTj(GS+(h(I"_VAS^,kUB5iq/'):I%2ZYg^bqXC=S*M("h/j_("WX`-D1o]"%uY3[9,!pY>_rn=rLCVYKt"/Z@d^Ep7R,;o#kf.8Q4OdQD0LPdSeZI3*BR=/FBEj8lpe@bpjMY(^7RP"L$cB'.$2%S!XJ,,P:pYQ7?UU#JV2tR4cSODDad":M7>[OYXaO;1fHLQ#e0h#"A,u:o1rn.kYU.e;^Ca#lH$Y?&=$F`:4U`!me.34*ErXHEi1EO3i1O)P3SgcpJ:7cF#hWOD@>HRK6s,=<7uZ,cW\q1]qs^0CJ"T4G[;m34c0(_d-s]4Q;k)5@f(N\+H/rj)&F]W87F_r`f#8YEX4ns/a?(-ffRf`0$dDqo'*OCmt`IS#:J\."gF(!$k7568)$g,c8CScmk9*J]H]i.Q-WQ/t0e,$"8iN&lk#:r@#sM&[f1b60=+/7$<muq.S]_n,$`X:B[5.hSV.9BHsKZiBsoL<,Hkogq_'(#Xs`'j3_$9p0lBuEHjFS;90]NT&7fZ_*q60;3#B=Pt$rSEXZY=/kYS5RS5RCF_mkqKaf?*>n\*Qmssbi9f-;U`&eo4c>$?-K6t,Y6)5$s.q=?"eee8<h>1G,)cEh3F_bp&Ndff"D)C!Sj;I8s\8-(c^"lm71hrLPU0o(.pmA]0+t&A?+t!/%I0B?25GF5/Iel$h,#;S#SbcPJ23aKQlo&,ZAQ^1$0C5*n?lbW6S1%BKNp-UjcH1GE5#\&Gh/@?RAeJFFaNUYN`Xa)opWp#XEl1PL1SHBTQlApL>`,6^0M".4@gf$gV(K']Qh#+(5NOM1g3'+K>W,j5hFh]FGm8$>`$k3:!VsEuLXmEo`Rd;["2Wr,)o5si&&H*]"Gbs-]=%q=*@BtiGad2MlRp,-/j2PkS152On$h$m@<far;7L?s'pU1GWaGTgoQLl.rs'_UT+sc[].Sp\:Hst2(V%1?)r+$[8Ml2!dhp"bd(!:B4j0eJ/Xp4sVT:WS'jZ*<7P"0BHjS-j%0CAm]aglV)H[7pB52^WobR`spcSomK'+H0qQiiYVXpDaB]*e4PjJQdZp15_CsSYVo6F6:>SD?T%@_)di),X1CWi^i?SIBGNYMP[IJOO\D&6I-C68lTGF&T=a`^5.rq(Q7Cd3C2PYI2'Eqk`[T>mZKDbK&<\5*Hm+(-krfV:!XGM'UeiU*D+l:N\R.%thlMoHSBCR;s4i!!D\.u7Nd5>gr\)mT)Pl@#lcf</N"l<Yge2AO`.;<J(VW!m"Rc2Hr7`7fhWd'iCp[dW3eWL>TYnrr9]UUT&OMA*TR6mmh`&@EH''/?5lCR*Y?%:_1(?pO;u2Jq1$M&9:Zr('c0rg:oQBltNF_L$PQW,:VH":tLKJfH'CZtcUX(.&sFJq67SZ=jU9)6Y>.=TWrh_C!S?[+g#H`]tLSgckn&l1*\LY6Q$/*"SRHko/34*GKejf2[qPD[./bG["iod6=7PdM(?0IMjm?)/9Z5VubN%g:ehO"?7-hEd2(nU5CE:fYSlX#2[kpf"PudFtm$,D:(Nk97&Tt*E7&eQq,1XKumoh24pq4&UGpq\HV?NrmIKmO5=t>,77;HHA2;V'T.4T<%aLmBlXX8[SsQg;R<i7U"iLgW,%%Nm+9H6mI(P\_nN]IYOj;Pp'_"A'qjTZ7-WpE]q4orh=9WVD<V3GY]/<:m6s![9V9lR[.\4GoWdSgYO=Cc_T!88&'$j:@p71IXfR]j2rn4W_<WA!&Y/GbVJstZGksqCOJl.:&%rB=fIp#!3;`1T6hL]lPjfER$+Pib8pK>'Vfd6o*5#tBR8#r?+o]JZi8?gmo2F<~>endstream
 endobj
 28 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 29 0 R >>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2060
+>>
+stream
+Gau0D?#SIU'Re<2\8[#9lXIi_LLYQ"J?3O@!c?O9`qGQ3>,!Q+P3>bB;X`6+OHSEFF]GnC&NI!Cl10:nF7,kBNUb'Es0s3JI6f7DN0mD!PZ[.'[!5:u(J"KHH"/`UD`e?q00CPo3\&ri'0LV&o19<^T,kVcPH;/0KllSb0T.g@A\5'PZlg,edjO<B0kNB9B!=CeiY0-f%512eP[<sXa=DR/k=QO*>n-gZEV:b70CY^:T73NR#?j6rm_/X:j70M0fK0PaS)SKMZTd:@_i(TD0&X#5T!hr7c_\\rH6N\KF5k_m7B+_R957LFV9,Z8`+u,W<NL7M"D+kqFNFnVCTWo5..AG6.#plaA2;QHS6FZRQh-DDd*MNKcfluPgn*)tkFJ):fq&f[?;i,a.8i]8DrReX8+=UW<U!RtH76sZD9-PE@Qna.%S.qYY9f@;]==?:m:'Sd[n\kX>tuHD7aiFRRXIE7-=NMZNQ0o'A260A`U+.OlV*T'%bR^_.-k=ko_1\TZ#Lk+A%V'`T_tCWq'Ol_:*(-o7^T+80lKq@?JJ&AIIn)p2'VU!24F3bZuGpHb_7,0r,0_Ii;r$H^0I96b&ZV@rhU1/7"m%)i[ZWS]1TUbY:8U;92Q;QP)hAd,bgg`]11Dh4_9V_-Y5`kI7gmsW/A!uG:e%`F@AieV(sgP[fKXQ8)_Ae*Y64-#@;,TTkgo9.]sGGc?A+07TRrf"GSQ[5hRQc<$;Z8[Bcr.I=FI2`Jq+u>cPAo7HM?[DW'M;a:E3SY&*<&a$D)cOk+flEP#@le957(b]G=V'_GJj$W3jlV@qZ$/WhgIh959<8bclW6Z/'HF]'EmRAqDKV)#E"2RM[Y>NA##b&b_48EYU=Mk#+s)Ld^GB"`WaKHEIgM!^E$E4/464YlD5h^@9gBa3B1^#LX$N)qdKU[K%9]"&SO%cA7pIBgY=96%RE)MJgD!4<Q0>*nlR!``3g_NVPDH;qjG[mZUMl3cri./MZo$\<mt3:3_NOhh#gf9R5_--J7e=`ZZp%UZ9kOaR5X^O,B,;]pidX8u2\>d'SW.@i<:!coYuE<G?U4f/nc@J"63Ii(>YS%&a+F,<G5SQc-2C+$+#n.B%;@Gu(4\7s,ETGX[R8i%REb/@i^7,5jcN82B,a\j&!Eu0@oZU9%1)!hDblS6/-5/$&:ElF"iq,9,91+B`IhVm5pc<3*OK5!Q?^P+FMbB5%4DA$q&#`F^K7A3[RBn5.NW\,bg:8hE[pM7IU"3fo0Ot6bZ.Wu)ANMGkA%_S?O%AJ<VmH,:8-UutfQqCXeYZb[M1MU'84pGUXGsaO)?42e0/OQ!o*jg`W]Kn#jJYt!#dAgLj=LL.lc*W%*HPLQ*93Ka&MuZM]&_KD&I;N1&0Y6C[L+t([ZF_IB"Je+4i?M$&SDp&?eU1b'1U<tt[,'\49:Z:s_Ia?^_7X,man>$Q+pdm:A3hp+[u)qiBB/cfeoV3lDSW%]<C<bP`E/GFfH)F<fq_.4$>:SH)WJ:>\cg808p3@VI?!"\p13oGErE!<OMFl4$h(uZF_omL(&Y'+VK.kG)O++2Yn5qqnmGVWAMaN4eoL0-8u8m\@\%WuZP_N')moTTnd)o6'T.TUUH;6@].S7")'>LMLQu=;Q&[R`8XnH!A=M;(:$m=9F'-R_N7K+-EqBQ'pe"u;HV,(ndA4pm6n:<u2O-t)Ar^;=I7On>)ra(e%9O-sLA`7;H<%A,BUT#q2N`Z9A5W2;T'kB]gl!8Hg-a&A:'@idlj"YH(O6C^9-0l,K3T=FEAoIYibS1KV:ab'^q&eC]WgWa8RmrJOr!`-$]?&ndLsd7(+iT^T/Blk)9h!1TniW_kREL_g:Fi5-nk3GTUW1&LA0-''4<BTY??V_bl87feY]@#(Xd<Y-k;?(W-X_GZZh?As)OO:j,cF3Ic1&FN3QEI]EfQQm&*R?c,d7daOp+=+/83la2Y$K+-(b9qaZU_(K/:2[/C%0j#YJ!6l15&'0<0-/H:YJYlY*U#40IuC3Y$tk2#?i./X?\8Y`[i=&?pN+1_?PaGY%C)`:-kWML@$n&.O_rrZ9L$/5~>endstream
 endobj
 29 0 obj
-<< /Length 4369 >>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2097
+>>
 stream
-0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 736.0 Td (R-52  Labels & Forms  \(WCAG 1.3.1 / 3.3.2\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 720.0 Td (Field: email \(input #cemail\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 705.0 Td (Placeholder only, no label. The name field above it has a proper label; this one was missed.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 690.0 Td (Fix: Add a label tied to the field:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 675.0 Td (<label for="cemail">Email address</label>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 649.0 Td (R-53  Labels & Forms  \(WCAG 1.3.5\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 633.0 Td (Field #cemail asks for an email with no autocomplete hint) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 618.0 Td (Same problem as R-38, on the contact form.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 603.0 Td (Fix: Add the hint:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 588.0 Td (<input type="email" id="cemail" name="email" autocomplete="email">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 562.0 Td (R-54  Links  \(WCAG 2.4.4\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 546.0 Td (Link text: 'click here', pointing to /order) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 531.0 Td (Same problem as R-10: the text says nothing about catering or ordering.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 516.0 Td (Fix: Change the text to name the destination: 'Order catering'.) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 489.0 Td (R-55  Page basics  \(WCAG 3.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 473.0 Td (No language set on the page \(the html tag has no lang\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 458.0 Td (Without a declared language, screen readers guess, and can read English with the wrong) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 443.0 Td (pronunciation rules from the first word.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 428.0 Td (Fix: Declare the language on the html tag:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 413.0 Td (<html lang="en">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 387.0 Td (R-56  Page basics  \(WCAG 4.1.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 371.0 Td (The id 'content' is used twice \(the content div and the address paragraph\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 356.0 Td (Same problem as R-13 on the homepage: a duplicated id. The skip link and any tool looking for) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 341.0 Td ('content' will find the first one only.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 326.0 Td (Fix: Remove the id from the paragraph. Only the main content wrapper keeps it:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 311.0 Td (<p>214 Blue Lakes Blvd, Twin Falls...</p>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 285.0 Td (R-57  Navigation & Landmarks  \(WCAG 1.3.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 269.0 Td (No main landmark \(the content sits in a plain div\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 254.0 Td (This is the only audited page with no <main>. Screen-reader users jump by landmarks; on this page) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 239.0 Td (there is no main region to jump to.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 224.0 Td (Fix: Change the wrapper element from a div to a main:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 209.0 Td (<main id="content">...</main>) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 183.0 Td (R-58  Navigation & Landmarks  \(WCAG 2.4.1\)) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 167.0 Td (No skip link) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 152.0 Td (Same as R-15: no way past the menu for keyboard visitors.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 137.0 Td (Fix: Add a skip link as the first thing in the body, styled to appear when it receives keyboard) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 122.0 Td (focus. It lives in the shared header template, so this one repair covers every page.) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 107.0 Td (<a class="skip-link" href="#content">Skip to main content</a>) Tj ET
-BT /F1 8.5 Tf 0.550 0.650 0.600 rg 48 28 Td (Circuit Research - Rapid Audit + Recode Report (SAMPLE) - marigoldandrye.example.com - page 12 of 14) Tj ET
-endstream
+Gatn'>BAg_&r#6A/%UtFPUC7qi_:6XHFH#Cj(rICEj8WdMdIS>&eU<1"+p71hsY90;J_\Sp-u2&=V=7,NQ0QT#7>1(J"cb/<CH9lFESBs(sue]@1jimpd?2?7t2K^j)@?$GS9%41*s7jWngSegcM&sA0e:k48K,)L4,\.6IR>P[qJ.DiGL&c>#CZ-f4S.sKcpsBbgH$0L0'8Xl1k*3RF$GZaAookl!(a(VTWe2@;_-Uqf)?oKg?]3F@K,h"I%SamqD5Q/\^7QIsE*TADW(R9G7bFGYR?`K-sNMo-!/1h#,4jH.<.F]Qhe&KN)c_d5CnrC;cR9\W*?IVp8+S[Ft$c&p6tI@8TR!ME>N1A9BN[`S5TYl(;3RgU_j8DGEiM0?`_g!F`q6KT:tp7<V*pU*Y^gpu*!`.@V&-a4'7NO<tgg^i]9j#*Q/:i(ADXVgll^>==B@[5-3u,D&-%*-F$iZi"h$!Jii<$-e'Y,9TSj>-oO4+0Oqi,4b4&oP`&sl<F.4c^s"k[BNPqN9@=b(6U$jmQpSCB`%FPeL>oEoj,1`PG(ZVJ204q8fj%pr*mtmCQ=KK)p)G^W6qWR5RC#VZV&f>]BT1^9dH%9Zh.'"q_.dPTCe#FXP>*NMiV/3doqCdblda(!W?DM:p)Ym7,LZ?G<\W*3^9.K%u$t6Sj!r6`i_bl)fgdMW.e6_p;sh,o$<2/?%Dk;KcnE_W(<iN!=C`[+2tos]?$XRT-+Q-0MaD0LG;@Jj$Rk]USd`[2,l=_2k2S#aRs87Sl;cU6#7YkXkbQRXgFc`\QNZUEk5>SJuH)pH&H#AhuLf8FY@gWgS7;Bl4DB9)&F9FXD6@oeG850lF/45p5s#,.1@Vj2,e:$-Ik93geD7SZ`[k_d5,-+oaYFYAVDi%M3V-\TN*kGYS&07gWBo2Oc<0A'lbm$92KB0E@O)@QZ.,Xp^,)8dC'i9:<b5cAjh?8X,G@aY#K0uHD6EYS3^\^&kH)Ra&@[+Y7Sc3gfFj)r/agD^S2G%iDN2nl!`=+QMUc)+u8I5bChU-F\F>dS]`Z&//#5:7dSM@n:R+a<FG<hN:^YTOgJP-Q5bE4jT5>SH.hODX/*+o-9&%">2.1a3a$*'D(/>*dW<^i$W^W!._mYOL<q"?(QhA=K=&Kqi\boTHb#]BRlKa?^-Q*f,KbJdb,<(SF^]^ITG'lU2^nrlr`SA"nL=;B;;O&(?2OX(T>Z)-%hAX]9/-i;PWstYJWFH!"(-n>eB5#d(Jn+f5)`u#l*@1hjrG-Cl)nJa7:#3h6oqBjA`0`$H?`8pi.mfITJ5:-IdJ:K&`G1s/^&/>4G:3LKSS`'R<`J.1eu3\+NEsDE/_P54iDeiU7\ioX]B7AB7"m@BFFdc%^I%ODnp8*">5Rid:^jsdq=6sdI:8qde-)XHY7(h-jgW6?Zm(#gd,c5QhU:^c3)Gb.oDW"Lg$!JN.N/h]`RO[h$8+n7/L/_l!H<`>?/@"hU^fs@/G$(o@EHuY<24f?eH6Q&s0@7jLp"d<"*->=j_#FLgOf_LC2a_cCUFA%t8HJ"QtJ@86BZWZEqHk*PK;bb^$/8qD5tG?uL$9;q9TcGc#`RmFe8FO#W/XdA*I?J'lGqZg:n7?>@;,"c^`+$h(KK%G&q`'3pbAn7tB0U#;6BjPLlY[&MdB^GEfQImL95"-7P*8s]958[u5B_lLA"C4;AWn$hcLk>GirJ7:K2:dQZTa<_))h4Z@-bij\?G0iIp)f*0\`omU;\U4@jo<gZjI_\[CC0R):65mSS1!U_d(C7t+>BoW/H0U$Wcea1U5;:mD`Q4tMWJC941,&2<2Xd&nE)41Lc#C6)c#@\/RdgBHkqJ9/Eo<B@9g+)I"gBY-654PQl.-W+c>$J4VN_i[6e0b[28S+SPa+IS`j:l2PO1:8m].6q/j;glGKB<I*7cfP;>:@,k_dr/)Jo#:0N._,2HQZc$]hX&D0ue%@D@-n.70EkX3V*M@+Jsu*(9ad[u[C"Ni,1-N$I\s4K7?Ob%)N'i``cMCh*^?d^<af:7#7Hk.fkAVK7U'7N:4AD_=9Sr95HEkS2Unq\L)RZ]Th:,'YF8-A7<F(X>#_F2I.g>j1C$+Uu/]~>endstream
 endobj
 30 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 31 0 R >>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2454
+>>
+stream
+Gatm<CNJ5g(B*Z.EQ=L';7[Mf^@]Q[B,ikeG1KAc>;Q6;0+\GHW(;LJJ<n_\s*O2<-q\Log(S$1Be2Ge?g!r+!?VO@caVe'!UtOBDm"NX".1[UO1Ya12t17!pAZpei"*XC$q'rM7\H&[V1!-8c]0=Q-k;.Wc@3_[rFX;6Jl**=ZLmhnhj]Sp'@X!q`c!H(N<63di;;)?9K%7,I=2&aPUd4;^#,tFrsOC5rnP8;%C=r#p&fU5lVi/Jak#;s!cO$idGt[^rks_c8IT]+J%%nh*Z4liVJmU[6'@.:"W:C3IU,2b7;50#"=)lb<%1mf`sN<AP4P1[^bjj?rP91A`pGOSfg\=X9h''+\Z?5cb]$!8V:p[PZYSMWY;<]9q"`jBYJt`;*iEtBZ#[s1ra?oq76hYeXt_nJKIgF(T590bJ*G*3rXjn!\/NC85Tkg-%/l_Q/WpkTU$$e%1I)6*PCW."6B7J6aggI;A8+tAdI6rRrL'&t#K)jh0rhI+r;JSO-;6m/AsgjhB8WVS65Q:.`Hd;>@@1.+bF33pd=Qn6.43g*L(EB$(HR1+Y%LJ4Psih=d`T-pKWPlc3p.Cs8f%,_Ki$L=)Ssp/-\$(jNdc)d=gMt>RNu`+1[T3,Shsh=YSqg'#p__oBKLgN2^HinQI?cX%<eE=DnC,;=sES,c?X^'Y5P9Ql7n+7UJi9r49j3sH&0JfBb6hDW^Z2p8sY3uLAh=LU"5#\ZPLXuX3H&``<-[okSd)mL%%H#/%/EYaq23U`%5`)g7gEf"Xb3^$0$)]$AnV@U*h"D7sZI2a@SkC&1][f0bTBijbbm5+k7AMY=5$-FrS19Lh0.sau>kVNl0=sI*2oni,FXsCoPor`IgtML:pVA;7<H/j37q]EQ*4"6'uPoqqhG@eNU]oJKM`*]]O1N<i?&fo7ur>Ao%&.RcV*R4I<VGbAXDIYer]FNbB%IESe5I44gs;396-3`s=l7#I/AsohY4g9FI_@:#5Q\kD0`[O#aFU`n#oNGn8;1[G7'#DeqW]Kbak#=<a99S/t%\+;JK+&deTeP6=9]FXd[\[KTc57aZ.[9?SDVVhK!Vc:WQC8NnjBFoV3IW*m>R*R\jHab4i<)k&b-GhI>Epla'\c.]mHA1&t'piK^+bm@UMEtef#QfSLZ>(R5=lX;1;U[U@<hr[5#n'7E.SKI"k.GUOrjK#F(7D+*WilB@fT#TFG&3i.RJdD.B$sQGM=rpHG;/<U+R%_N':#ff%7<uj2F3.Ag%g!%\Q0s<-3-p..*PKX*lnZNaZ/78-?3>-[ZZ$Ss>c&I1T$/OZ`eL-R5V`N/%#69?O<+]E&#b(s&.=oUg4Q",Y"Ubm0G#CA4e:9B/9@UD]KkTuRa7d>+a"l\>u'>MMqnC_bOKphg"Dp_pcCa3!R=_L^H8@CoI2Z\O=@ngGQ-kUq!TV`7NV3"6T2.b:a(dY;'CmM@on<1[gl(r+W^DN`c5?S/K]mE`5%[MPH2<@&\@AjPH2NVS%`Z@j6SLE9g5Tc*5RaZRKf8t:huB#5V@T?;<>X]"S;lVpH[[$73K[]`L9qdAt];,]"K?ZY.1\N;oH_.1L2L]ZEuBH:S\-nJ3P;/0!4KV7lqP>BQ]<X;O_V>d>:gZU6r"qTYYkp/;'_US*S`Lpi&rLZc[i_j1`fuY`ne>&sF*CN-5!JU8juKiR_Z0Ig>><r[H!l:T/!?^D88B6RjOAc8[3=T_Ycg*r@#HhN2f%2j<"V#HG_T2F`u8e`M&0nTlLI"N.%5WnQf_qp_h=-V@%KEAhG#\NMsoPcU4>SW#)2.GXCc>B`Z6OjSnnk198*7b1Q,h-a[OT^<qPcm8$W\J;<WUki7*ZXI.qh)RIRNFnp4kR*b-Uo$k;Q:c+?YgIF<]o!?TWM^\4IdfLUn2UtI/)"r$Ba.25F+6coF#@EDVJI\Ca,cm1V?_-g<20-*fr9+4C(9mGk5O-r(06LK0QPr+]^j`pO[a8up\Jp8d+h;<W#jj5?X:tQP@OISO1nn,qh"mOA1hY/PLca,4)[VqBNb.cH@Mi2i<q-i_8jlZG+a]9l_8L!9o[$Sjs2MIHpY@SCl,8%I3cPN=gD3\/'.qaMAFT?l0'*VO>^ShQ826mTd[XVfTG/0B>CN-:9^^/f.I:6BZiRZkL'"Q-TtH5bFNi'kG]f,dZ%%L#<j)!-DJ;KSDu.c;SQ.O8I%C(/F/8Jo<`eVEG!D*R+(Z]F-6\2Bm;_o8CE8gCAEJu']?MNlURI.Gn\E1+;>?G;(*-KnmZ*HX'ek<o*Ug$*65aMP3Wa&SRaRQ]c,2V&@[POC@2S9CfQ8IQkmU9\\572,/W_sB;h$8dD1[&UI4l7JPoV1-E;V51rn!j)=Rln2]drF^el0%d(9o?WDVntYsC.!*r"WZ<QNT]OtueKhFJoXl]tUM&M<E'J,+K`_,:?tF@!u7kLG<6r/orKaLq`2Dr3h]_j7)-Ha1B>hqZ:CcN~>endstream
 endobj
 31 0 obj
-<< /Length 4544 >>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 4322
+>>
 stream
-0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
-BT /F2 13 Tf 0.250 0.820 0.950 rg 48.0 730.0 Td (Hand-check findings \(all pages\)) Tj ET
-0.100 0.240 0.180 rg 48.0 722.0 516.0 1.0 re f
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 702.0 Td (Found by the human pass: a keyboard walk of all five pages, a screen-reader pass over the homepage) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 687.0 Td (and the order form, contrast measurements, and a 400% zoom pass. None of these are in the score) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 672.0 Td (math.) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 653.0 Td (H-01  Focus visible  \(WCAG 2.4.7\)  -  All 5 pages) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 637.0 Td (Keyboard focus is invisible site-wide) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 622.0 Td (The stylesheet removes the focus outline on links and buttons \(outline: none\) and puts nothing in) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 607.0 Td (its place. Tabbing through any page, there is no visible way to tell where you are. The scan) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 592.0 Td (cannot see this; it lives in the CSS, and it is the single most disorienting finding in this) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 577.0 Td (audit.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 562.0 Td (Fix: Remove the blanket outline: none, and give focus a visible style:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 547.0 Td (:focus-visible { outline: 3px solid #1a6fd4; outline-offset: 2px; }) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 521.0 Td (H-02  Colour and contrast  \(WCAG 1.4.3\)  -  /menu) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 505.0 Td (Price column text measures about 2.1 to 1 against its background) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 490.0 Td (The prices are set in pale gold on cream. Measured by hand, the contrast is roughly 2.1:1. Normal) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 475.0 Td (text needs 4.5:1. On the page your customers read to decide what to buy, the numbers are the) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 460.0 Td (faintest thing on it.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 445.0 Td (Fix: Darken the price colour to at least 4.5:1 against the cream. A deep brown such as #6b5310) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 430.0 Td (measures about 6.8:1 and keeps the look.) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 403.0 Td (H-03  Errors and forms  \(WCAG 3.3.1 / 4.1.3\)  -  /order) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 387.0 Td (A failed order submit is announced to nobody) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 372.0 Td (Submitting the order form with an empty email paints the field red and jumps focus to the top of) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 357.0 Td (the page. Nothing is announced: no alert, no summary, and the error is not tied to the field. A) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 342.0 Td (screen-reader visitor hears the page restart and has to go hunting for what went wrong.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 327.0 Td (Fix: Put the error message in an alert container, tie it to the field, and keep focus where the) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 312.0 Td (visitor is working:) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 297.0 Td (<p class="error" role="alert" id="email-error">Enter an email address so we can confirm your order.</p>) Tj ET
-BT /F1 9 Tf 0.250 0.820 0.950 rg 62.0 283.0 Td (<input type="email" id="email" aria-describedby="email-error" aria-invalid="true">) Tj ET
-BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 257.0 Td (H-04  Layout and zoom  \(WCAG 1.4.10\)  -  /menu) Tj ET
-BT /F2 10.5 Tf 1.000 0.770 0.300 rg 48.0 241.0 Td (At 400% zoom the price table scrolls sideways) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 226.0 Td (Zoomed to 400% \(a 320px-wide view\), the price table keeps its desktop width and forces horizontal) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 211.0 Td (scrolling. Everything else on the page reflows; the table does not.) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 196.0 Td (Fix: Let the table reflow on narrow screens: stack each row as a block, or rebuild the price list) Tj ET
-BT /F1 10.5 Tf 0.930 0.980 0.950 rg 48.0 181.0 Td (as a definition list. The scan cannot judge layout; this one is eyes-only.) Tj ET
-BT /F1 8.5 Tf 0.550 0.650 0.600 rg 48 28 Td (Circuit Research - Rapid Audit + Recode Report (SAMPLE) - marigoldandrye.example.com - page 13 of 14) Tj ET
-endstream
+GatU7D0+IO&cV3*ET9W&PZ3;:'!G'ZWG9V]40Itl9[e+]"XHkj+qe8`d'E6.].X^iREs;Q23&qo+5H8OZS-Mm!0IZR?R3DLCZk[OFcW+_/fM@dV2O=UG12fGI/;d1#=03'/dTo4rJED_^4/u&W0FI0MQps1]DVB=O*"qibaHC%)c(-N*aR.&,,_&dLQ\*>VjVY.8aG"tO_@HkkK3<m3-"+ugU*M%l\2reg3)T8Sc&EHlj#HU-:-]6\N#Csah)KHa?=:lKl=_GdpLr'>IO=IcYZ7[I'=oT?'*N2<ZKaIM1\4@+VI-@]JJcq?'a$`0:Z]rh0-60H<7@oFgJ45K_18)Rp!)-EGl$JX89NqQ[Tdg0"C5I?d]MKf:2boIaag);c\%uad&3X?S-0O3,*))G5g+\HIL::q6jcZHstoK>]V>92s#B.\5uD>A:==j4XPM\\ajTeb+H94H<ms<V_TW\oZStLW1/76['.uESN26_F5=M%^)j\rA5>Bg?.IEFV(^S@B*76\f9^>-dk=?KomPkdgKKCUpYGMJm+o(QkuZWhmt7A99.+'VQl3))8/WApa(oniXSV_E^"N++5-KCdZ,p"j_%;LZ]W$78KPsX,ESr7Vq^a.2=5IkM5[5s*,sC:tF:aSd9m]=S5/).jA-8KKP<uspj%bgA;@Zr^0?L9Ij[%$a"lk7q(_6f2:Au^M:,["(._G-GLZ6iOf/>/ZrBkSfTrSqSk6)_QW^Hc_J'RAO!\&uI.9J2<'YVe7%>DjI8PX),<g9gIc$!/i-^)Oh[9F:cD>*/#@QD_a\!'&>CfPC5L,U&9ppK;E6W^]r3EgZ"e8"+^Z^\S@.pUUHaq^!%gT>u#8*l6]8tSbop`=9(FtZK4<QjItVHMf"[4%\s(2>p8qg*V5YU#.A>T?ULGI-/F@JI7qQND'*3G!7l>BqjpB!n@DW##BD]]n4$kpgNW1?dOckpGG0o5SkH=&AbjlZ_6V*_aJZdd9r1U(0]P\`1Ut_k[Z4>G(f</Xs3FS]bq/.&Rsjh"_34hIp!^X,bnI^#*TX=3Ym^SMij_[qNErZD1\OM=3s)oTGQThp\X'Y]Y([a`]g(bO2X1Fu[6W^76hsbGceRDRO<B=/WDNd(%c;=tTGm>?+t4="X>]<EFV!e2m^L%,>sHn_s?*0&P.+YTPi)P#4mWoq82Ugku#hmm^$b\iJ'V,R#'WN1i'8#O]Sd8V/c^P4cD?8;4FCT:\j6o_FESmd-jL0;e1%Ml6!nl`#7%qVUHP8$*0J?s'k4@-k$&qraREM][[ZaI98jl0ld.4e*eC-c$m,qsC50jPE_UF`->[RUP<jX?Ll1DAQ;KFWh./]+^JpgTFTFN9/PS.=H>]]O!L$<cml2gMXN]W5ETnGK657e,6q'F11SDk';GBgP%R^T2D$#[qcbLdcrbuOfcMRAR<fJ_#M<s7kUVn]H[A.>A=dXCe8VeDjm;_)bt\QgQpPMD3'q1,r^_WdShS(M\9rdaBZ9C(iHn,.-&oZf9-$hdH70d/][:Bl8[1THP:g.%uk>dkms8mC>N%b5/h)]UP[@FqQ*mf&_!?:W,^jEe,#S\%hm%ka9IqP.%+f4j12p&^Zh]':d0qd5@;tN)1EgDGt'rtUJ8V<=jO+ZPfOh4AD?q!;=gR!r6OGf,29[$-bIJRYCF-&YKm/(F`42@DiQ9='QK5k[s^rEk]W,!!D&8h7FP5FU9^T*MfM`JDVG;r)3sBV^S,hue?fA()d66e],W,(;q:.cs&3PjFg?pFPL(mpFUm2b=rVrmXu@leP0+K2Z<ju5ZtaM[jkNcE;XQ\kDpSFUk2lF&orFFoN+h89?IMB2(*t_DiE)9]3h1./Qds6>B\V:j:7u`JqmP4WQ;_,%lJ"4q]B!_q1f7TTmP>*TTmW+A"h2@P189g%:]E][eFSkLF1EW!akWJWfl"]UZ9.,ho7kui]'Pc]db<P:jNrhi>V2E1=q*'_OalFMVgN8Gn2YF1k?0i6dGa8Y1m6%h&NWp\>JFn+IZN:uhBPr=VW@&^CuAc0cuc=CU<8CBf99--i-qO1go^E)BqdLZ_tSi9I`@s#?*u%g&tftc>T!%5f]DUpXL>Hb]`)VI]J%Rf]Y9aSZYQ)-6%%RA)ilA_+5!A03NGBDgA.$9ET&u?U!Au=RSU&FQA`=YQ(5+D[ggplotkcBn>`66cfVSXmAa;8/!)=Pq@,jYV5Q6IHlE$,/=LFT5kt+BM+'FO.LQe>\pU$2h47M'XnXia#@RoqSJC7b`M[I:X>rFUO54'cVpk?I5':6lg1e/q$Qe2onooJpHcoV]/p)b2U,3gSqnA(MlUIET$C:X:FYqNDVErq&a19B;M&(tFUS]c/#`X%8.G^"VSK.:d$Ml,W/<*R,0:MCYTtg9dV;7B+71i[ad^hB'+2+>5cPXdG?Aq9^&fM>M5;>!T/0HZaLf4sZ@ag,Y2iU?U#*:.nFOU]"l&)`;;N]ZYKqULOIg9I,Kh4`J:$cPM'P$)UdKg/2-CNMHTHRJE)FB#u#mg_iF1QpH"PpYIY](]sVE.+%eM/>K%O%YZ6:r>QPWf@!TkU2U$_]+,7qk^c8@c\lCZ677@NpNjfFTWjKeb$9eY.AH'EBsbLVOIt6XY_t+V<]"LCbF,SD$N()2bg.+eUMGjHtlLL4G4+Jd=pVH!sg%)nSH_*;&1A+_6BMKJ\,`)Bt!1fE>)nbYVj^b"X*+a:QEd9g`JY-o%,,U'aI1iek"Z6jhD]gZTh4eC>"_"!Y*"8MLhs,:#qoOXOW`[^8kiTNpah,/Q3*PSa[[3paWuFp.nO%hOhC^^+!D6th((jb]g?UB3#*7O\!BaXt-#$m6anNeoKtBN-+;RZ'fF)c0uEKk7XZ/.<pg6>2qq`gRDM8m*^kX:`l[+;-H'0ZS^6nd%fIMh#&Q#g%?$"nEMU_Tj'f"6>V(5VBbQ\`<sVLKa_V.Nopn@>(Zo,/bgm$Z?T=P^nSZJPA$RQ<_?D;sIjXOr-NZ16:-."GB;K.$5&Q+qZ"*#SEmG,+1<Xe-\YPCQ,&*6mTUQ5>3j;$>VQe0LpqW:mWh[$pp0]KMX6e\TE+UjORS)Rg;kX&Me;*+lr]-9qOin8iI#Hl9Ia8#:%G26t0XYWEY0TGJj!q)Bk,N-S9U]bp>LQ,+P/?&G?P]ZR?47;&GNbZ.(dq9,[oC#3o%1_)RZ/Z%m@r(!$c!9b+@-Wj/U&+L#T8_DFN2edX1n>fK<Cknin5,"+^bg(-Sl6]3celm:b]!>LiK9gJm(/5?%F:'!<W#SA4L=9Cr:O"c`!ZRJ&a2Pp]\b(8qUBPmJeU1o,hBjD9IFs&!q+G<>hb;2eLnd1GqdNVZs&S2k("/-:c8e`=3,so/D&.h\^6F:YT7$frfk]m4REX"sgHmo-ur>HM=+ZE?Ldt!fG1"KJQ0CUNUO@V"J_Nbp.24QoQj4T]3@g*$VjkjMhE?AZ]L[V%`TE'M+;V=#<!0dkf&>A?nS9"]T67bT89+096Q=lL!#mWp491s/]O:X`HJr#Q=d\;<2OG)&412FaGaEUNk&<J6"&P3CaE+2'mf-Wro9><Fe&PX0sB[T-k[q=ZrJb%%5OrHG=!>(t3!0PcA=VCd&Kr%@og@>e6(l>@L_?!&8BnT#pBMj6fW3Go-XrC2Lfc:R'_<6Zm=qJJ<!!+MMN,T@oKSfcQ'2-#n"sU=K?P48$)DpZTTgdBCH`9;`O@BF?Te+U<rBn,-m%I[a*6=Br+HQ%T<8U68iRt'p"*kB!%eLkd_;YNs*QUW6L(+KF9d@_i#j=E(Lr_/#K]jF/K]l-&KZ(k9]n_:Q]c@9=`3MB^7S!oALu,jt889oTpU)->cTGS`ZR-)<$nu?#d%EZmJqagG)FC7J+;,V<oQDNIoPPsCEm(cD(nj5_L^";4WQC)'%7>sU'UB%mTFhn'!<iT>an:[LFne=ShY"+e<(2=*"Tks&>bVD(&fNKf)"PPJ="==qiD+FO3!*PVS/U#:q3pG@qk$.DSZdDO3Y;F6I/TVjE/1eejN^+[G=`,P?)Gr';Ps4c.[^O[S9KbJEJ/uOe0c7?Lbh#3N2D]\"QCCr+j9SQ=Q0PKJAN:$Tn,N#"A'nAT?Hu$Y)MB!?HJPk4gSL&C;"iOdDW/fHJ<euq:4RtTB-#h>Q&G'n]AA+h6Xfphhqd<4R2@nFEms\?C\rpVm82#+$sP&iokh<4f^2^mq[=UGVhMb9MG4Vh]""Wr1Y5shT_,T3rE7VO,$NOB"Q*fK-YG&b!166_WHI_@;u*#m%1mf(^G>P:&+O5ZMNKfAiI<mrkMkHO9_!BZ!d=o7%`e3pB]A^>J4rUMm?Zr2a6^QjUHe"q-\K//rKG;TP2"$Q$`!b#g,^k~>endstream
 endobj
 32 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 33 0 R >>
-endobj
-33 0 obj
-<< /Length 23386 >>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 430
+>>
 stream
-0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
-BT /F2 11.5 Tf 0.240 1.000 0.660 rg 48.0 736.0 Td (WHAT THIS AUDIT DID NOT COVER) Tj ET
-0.240 1.000 0.660 rg 48.0 730.0 516.0 1.4 re f
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 709.0 Td (- Pages beyond the five audited here \(the Full Audit covers the whole site, up to 25 pages) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 694.0 Td (included\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 679.0 Td (- The contents of PDF documents, including the catering menu PDF linked from /menu) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 664.0 Td (- Caption quality \(the hand check confirmed a captions track is missing; writing captions is) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 649.0 Td (production work, quoted in the fix line\)) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 634.0 Td (- Anything behind a login, including any wholesale ordering area) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 619.0 Td (- How the site behaves in every assistive-technology and browser combination \(the hand check used) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 604.0 Td (one screen reader and one browser, the common pairing\)) Tj ET
-BT /F2 11.5 Tf 0.240 1.000 0.660 rg 48.0 579.0 Td (YOUR NEXT STEP) Tj ET
-0.240 1.000 0.660 rg 48.0 573.0 516.0 1.4 re f
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 552.0 Td (Every Rapid Audit carries a personal code for 15% off the Full Audit, valid 30 days. In this) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 537.0 Td (sample the code is a placeholder: SAMPLE-ONLY-15. On a real delivery it is a single-customer) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 522.0 Td (Stripe code, printed here, and it takes the Full Audit from $899 to $764.15. The Full Audit covers) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 507.0 Td (the whole site with the same treatment: summary, score math, category breakdown, and a fix line) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 492.0 Td (for every failure found.) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 477.0 Td (Either way, this report is yours. Take it to any developer or studio. We build the rails, you) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 462.0 Td (build the website.) Tj ET
-BT /F2 11.5 Tf 0.240 1.000 0.660 rg 48.0 439.0 Td (ABOUT THIS REPORT) Tj ET
-0.240 1.000 0.660 rg 48.0 433.0 516.0 1.4 re f
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 412.0 Td (Circuit Research. Technology translated into plain English. Accessibility audits and recode) Tj ET
-BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 397.0 Td (reports for business owners, written so the person paying for the work can read them.) Tj ET
-BT /F1 10 Tf 0.740 0.840 0.790 rg 48.0 382.0 Td (Web: circuit-research.com - Reports: reports@circuit-research.com - Scanner:) Tj ET
-BT /F1 10 Tf 0.740 0.840 0.790 rg 48.0 368.0 Td (circuit-research.com/web-accessibility-site-scanner.html) Tj ET
-1.000 1.000 1.000 rg 48.0 256.0 92.0 92.0 re f
-0.020 0.080 0.060 rg 48.0 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 51.2 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 63.9 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 76.6 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 79.7 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 89.2 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 98.8 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 105.1 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 108.3 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 117.8 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 121.0 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 127.3 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 130.5 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 133.7 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 136.8 344.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 341.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 341.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 341.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 79.7 341.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 341.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 341.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 117.8 341.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 136.8 341.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 338.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 338.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 338.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 338.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 338.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 76.6 338.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 89.2 338.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 338.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 105.1 338.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 117.8 338.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 338.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 127.3 338.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 130.5 338.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 136.8 338.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 76.6 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 79.7 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 86.1 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 89.2 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 95.6 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 98.8 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 101.9 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 117.8 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 127.3 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 130.5 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 136.8 335.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 332.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 332.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 332.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 332.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 332.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 79.7 332.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 89.2 332.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 332.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 95.6 332.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 98.8 332.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 108.3 332.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 117.8 332.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 332.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 127.3 332.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 130.5 332.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 136.8 332.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 329.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 329.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 76.6 329.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 329.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 86.1 329.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 89.2 329.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 329.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 98.8 329.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 108.3 329.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 329.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 117.8 329.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 136.8 329.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 51.2 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 63.9 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 79.7 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 86.1 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 98.8 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 105.1 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 117.8 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 121.0 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 127.3 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 130.5 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 133.7 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 136.8 325.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 322.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 76.6 322.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 322.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 322.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 101.9 322.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 322.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 63.9 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 70.2 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 76.6 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 79.7 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 86.1 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 89.2 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 95.6 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 98.8 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 101.9 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 108.3 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 117.8 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 127.3 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 133.7 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 136.8 319.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 51.2 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 70.2 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 86.1 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 89.2 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 98.8 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 101.9 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 105.1 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 108.3 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 117.8 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 121.0 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 136.8 316.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 313.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 313.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 313.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 63.9 313.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 313.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 70.2 313.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 313.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 76.6 313.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 313.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 86.1 313.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 89.2 313.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 105.1 313.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 114.6 313.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 313.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 130.5 313.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 133.7 313.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 309.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 309.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 70.2 309.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 309.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 86.1 309.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 95.6 309.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 108.3 309.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 309.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 114.6 309.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 117.8 309.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 136.8 309.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 51.2 306.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 306.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 306.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 306.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 306.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 306.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 101.9 306.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 127.3 306.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 130.5 306.8 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 303.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 303.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 70.2 303.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 76.6 303.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 303.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 95.6 303.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 101.9 303.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 108.3 303.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 117.8 303.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 130.5 303.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 133.7 303.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 136.8 303.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 51.2 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 86.1 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 89.2 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 98.8 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 101.9 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 108.3 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 130.5 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 133.7 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 136.8 300.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 297.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 297.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 63.9 297.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 70.2 297.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 297.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 86.1 297.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 297.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 108.3 297.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 297.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 133.7 297.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 294.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 51.2 294.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 294.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 63.9 294.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 294.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 70.2 294.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 294.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 86.1 294.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 294.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 95.6 294.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 98.8 294.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 105.1 294.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 114.6 294.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 294.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 127.3 294.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 133.7 294.1 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 290.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 290.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 63.9 290.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 290.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 79.7 290.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 290.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 290.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 95.6 290.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 101.9 290.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 290.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 114.6 290.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 121.0 290.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 127.3 290.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 130.5 290.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 133.7 290.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 287.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 287.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 287.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 63.9 287.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 287.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 70.2 287.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 86.1 287.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 89.2 287.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 287.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 95.6 287.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 98.8 287.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 101.9 287.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 287.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 121.0 287.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 287.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 130.5 287.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 284.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 284.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 63.9 284.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 76.6 284.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 284.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 86.1 284.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 89.2 284.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 284.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 101.9 284.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 105.1 284.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 121.0 284.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 284.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 130.5 284.6 3.4 3.4 re f
-0.020 0.080 0.060 rg 51.2 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 76.6 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 89.2 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 95.6 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 98.8 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 101.9 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 105.1 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 108.3 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 114.6 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 117.8 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 121.0 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 127.3 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 130.5 281.4 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 278.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 278.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 98.8 278.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 101.9 278.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 105.1 278.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 278.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 278.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 127.3 278.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 130.5 278.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 133.7 278.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 136.8 278.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 51.2 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 63.9 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 98.8 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 101.9 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 105.1 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 108.3 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 117.8 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 127.3 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 133.7 275.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 271.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 271.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 271.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 76.6 271.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 79.7 271.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 271.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 86.1 271.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 89.2 271.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 271.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 105.1 271.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 271.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 271.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 127.3 271.9 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 268.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 268.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 268.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 268.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 268.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 95.6 268.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 98.8 268.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 101.9 268.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 105.1 268.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 268.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 114.6 268.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 117.8 268.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 121.0 268.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 268.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 130.5 268.7 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 265.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 265.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 265.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 265.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 265.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 265.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 76.6 265.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 265.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 86.1 265.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 95.6 265.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 98.8 265.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 121.0 265.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 124.1 265.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 127.3 265.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 136.8 265.5 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 262.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 262.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 262.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 262.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 262.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 262.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 76.6 262.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 262.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 262.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 101.9 262.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 105.1 262.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 108.3 262.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 121.0 262.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 130.5 262.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 136.8 262.3 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 259.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 259.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 79.7 259.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 86.1 259.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 89.2 259.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 259.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 95.6 259.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 108.3 259.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 259.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 117.8 259.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 121.0 259.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 127.3 259.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 133.7 259.2 3.4 3.4 re f
-0.020 0.080 0.060 rg 48.0 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 51.2 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 54.3 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 57.5 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 60.7 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 63.9 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 67.0 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 73.4 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 76.6 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 79.7 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 82.9 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 86.1 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 92.4 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 98.8 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 105.1 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 108.3 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 111.4 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 114.6 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 121.0 256.0 3.4 3.4 re f
-0.020 0.080 0.060 rg 133.7 256.0 3.4 3.4 re f
-BT /F2 11.5 Tf 0.930 0.980 0.950 rg 156.0 336.0 Td (Free 2-3 minute self-check quiz) Tj ET
-BT /F1 10 Tf 0.740 0.840 0.790 rg 156.0 320.0 Td (Scan the code, or visit circuit-research.com/quiz.html) Tj ET
-BT /F1 10 Tf 0.740 0.840 0.790 rg 156.0 304.0 Td (Fifteen plain-English questions about your own site.) Tj ET
-BT /F1 9.5 Tf 0.550 0.650 0.600 rg 48.0 238.0 Td (This score is based on automated checks plus a human pass over the five pages named above. It is) Tj ET
-BT /F1 9.5 Tf 0.550 0.650 0.600 rg 48.0 225.0 Td (information, not a compliance certification and not legal advice.) Tj ET
-BT /F1 8.5 Tf 0.550 0.650 0.600 rg 48 28 Td (Circuit Research - Rapid Audit + Recode Report (SAMPLE) - marigoldandrye.example.com - page 14 of 14) Tj ET
-endstream
+Gar>Bb>,r/&A70VjqqDODY%P&"bD=0&s"$CC`Tu>,^-DU$N?W><"K\Ji],e_SXkU*`_4Uhl@GuSQa[TJJU.QhM]DCQDX-:-&Xb0nZ?"&k?GZ(D40qQ!<pKq%`pP[/@\c-[/94]p<./9n"[j6#aCH%].kF=jT^HIKFZcu!1<QJ:CBB*.gmSaX$G(epTP8L2NVoJRXkj/7D@.Mn;bn/2K`H>D*b3A<R=jY&]ah9r1PN8B'=\uk94N1kF"?;;3NO/c-`Gp!T-@:<+$)biBdi@=ZSQ@9JS[,042%O%e/XFqiePNF4n8C32L8RJ]k(Ym%/!C)1<[Y:Wg6b!0oP\XGVtm$cT5b1Wl5.5BeTuS;o@4">YqTNr#2(InX@1.*Zjcg?;DEjP;dj?2*@l<dR&Er>LA$CEA;&;J$7m((4X=nndVR"OT,~>endstream
 endobj
 xref
-0 34
+0 33
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000206 00000 n 
-0000000276 00000 n 
-0000000351 00000 n 
-0000000429 00000 n 
-0000000575 00000 n 
-0000004424 00000 n 
-0000004570 00000 n 
-0000011419 00000 n 
-0000011567 00000 n 
-0000015195 00000 n 
-0000015343 00000 n 
-0000019797 00000 n 
-0000019945 00000 n 
-0000024586 00000 n 
-0000024734 00000 n 
-0000029294 00000 n 
-0000029442 00000 n 
-0000032815 00000 n 
-0000032963 00000 n 
-0000037251 00000 n 
-0000037399 00000 n 
-0000041785 00000 n 
-0000041933 00000 n 
-0000046157 00000 n 
-0000046305 00000 n 
-0000050691 00000 n 
-0000050839 00000 n 
-0000055261 00000 n 
-0000055409 00000 n 
-0000060006 00000 n 
-0000060154 00000 n 
+0000000061 00000 n 
+0000000122 00000 n 
+0000000229 00000 n 
+0000000341 00000 n 
+0000000424 00000 n 
+0000000529 00000 n 
+0000000762 00000 n 
+0000000957 00000 n 
+0000001152 00000 n 
+0000001347 00000 n 
+0000001543 00000 n 
+0000001739 00000 n 
+0000001935 00000 n 
+0000002131 00000 n 
+0000002327 00000 n 
+0000002523 00000 n 
+0000002719 00000 n 
+0000002915 00000 n 
+0000002985 00000 n 
+0000003318 00000 n 
+0000003456 00000 n 
+0000006404 00000 n 
+0000008653 00000 n 
+0000011152 00000 n 
+0000013459 00000 n 
+0000015973 00000 n 
+0000018090 00000 n 
+0000020273 00000 n 
+0000022425 00000 n 
+0000024614 00000 n 
+0000027160 00000 n 
+0000031574 00000 n 
 trailer
-<< /Size 34 /Root 1 0 R >>
+<<
+/ID 
+[<961550f3251ad46eb01f8f5718c3a11e><961550f3251ad46eb01f8f5718c3a11e>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 19 0 R
+/Root 18 0 R
+/Size 33
+>>
 startxref
-83594
+32095
 %%EOF
