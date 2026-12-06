@@ -1,0 +1,211 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4825 >>
+stream
+0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
+0.008 0.035 0.026 rg 0.0 704.0 612.0 88.0 re f
+0.240 1.000 0.660 rg 61.0 746.0 m 61.0 751.0 57.0 755.0 52.0 755.0 c 47.0 755.0 43.0 751.0 43.0 746.0 c 43.0 741.0 47.0 737.0 52.0 737.0 c 57.0 737.0 61.0 741.0 61.0 746.0 c f
+BT /F2 19 Tf 0.930 0.980 0.950 rg 72.0 739.0 Td (CIRCUIT RESEARCH) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 72.0 720.0 Td (Web Accessibility Site Scanner  -  SAMPLE \(fictional site\)) Tj ET
+BT /F2 11 Tf 0.250 0.820 0.950 rg 452.0 739.0 Td (SCAN REPORT) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 438.0 720.0 Td (December 5, 2026) Tj ET
+BT /F2 16 Tf 0.930 0.980 0.950 rg 48.0 664.0 Td (Your website accessibility score:) Tj ET
+BT /F2 56 Tf 0.588 0.943 0.297 rg 48.0 596.0 Td (61) Tj ET
+BT /F2 20 Tf 0.740 0.840 0.790 rg 140.0 596.0 Td (/ 100) Tj ET
+1.000 0.770 0.300 rg 239.0 598.0 m 325.0 598.0 l 332.2 598.0 338.0 603.8 338.0 611.0 c 338.0 611.0 l 338.0 618.2 332.2 624.0 325.0 624.0 c 239.0 624.0 l 231.8 624.0 226.0 618.2 226.0 611.0 c 226.0 611.0 l 226.0 603.8 231.8 598.0 239.0 598.0 c f
+BT /F2 12.5 Tf 0.020 0.150 0.180 rg 241.0 606.0 Td (Vulnerable) Tj ET
+BT /F3 10 Tf 0.740 0.840 0.790 rg 354.0 625.0 Td (Many checks failed. A large share of) Tj ET
+BT /F3 10 Tf 0.740 0.840 0.790 rg 354.0 612.0 Td (visitors with disabilities will hit) Tj ET
+BT /F3 10 Tf 0.740 0.840 0.790 rg 354.0 599.0 Td (barriers here.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 568.0 Td (87 unique objects were scanned across 5 pages over 6s with 0 of 8 checks passed.) Tj ET
+BT /F1 9.5 Tf 0.550 0.650 0.600 rg 48.0 553.0 Td (Site scanned: marigoldandrye.example.com \(marigoldandrye.example.com, marigoldandrye.example.com/menu,) Tj ET
+BT /F1 9.5 Tf 0.550 0.650 0.600 rg 48.0 540.0 Td (marigoldandrye.example.com/order, marigoldandrye.example.com/our-story, marigoldandrye.example.com/contact\)) Tj ET
+BT /F2 11.5 Tf 0.240 1.000 0.660 rg 48.0 510.0 Td (WHAT THE SCAN FOUND) Tj ET
+0.240 1.000 0.660 rg 48.0 504.0 516.0 1.4 re f
+BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 483.0 Td (Text alternatives) Tj ET
+BT /F1 11 Tf 1.000 0.420 0.340 rg 512.5 483.0 Td (14 issues) Tj ET
+BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 464.0 Td (Headings & Structure) Tj ET
+BT /F1 11 Tf 1.000 0.420 0.340 rg 518.0 464.0 Td (9 issues) Tj ET
+BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 445.0 Td (Labels & Forms) Tj ET
+BT /F1 11 Tf 1.000 0.420 0.340 rg 512.5 445.0 Td (12 issues) Tj ET
+BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 426.0 Td (Links) Tj ET
+BT /F1 11 Tf 1.000 0.420 0.340 rg 518.0 426.0 Td (5 issues) Tj ET
+BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 407.0 Td (Page basics) Tj ET
+BT /F1 11 Tf 1.000 0.420 0.340 rg 518.0 407.0 Td (6 issues) Tj ET
+BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 388.0 Td (Navigation & Landmarks) Tj ET
+BT /F1 11 Tf 1.000 0.420 0.340 rg 518.0 388.0 Td (8 issues) Tj ET
+BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 369.0 Td (Media) Tj ET
+BT /F1 11 Tf 0.240 1.000 0.660 rg 518.0 369.0 Td (2 issues) Tj ET
+BT /F2 11 Tf 0.930 0.980 0.950 rg 48.0 350.0 Td (Tap targets) Tj ET
+BT /F1 11 Tf 0.240 1.000 0.660 rg 518.0 350.0 Td (2 issues) Tj ET
+BT /F2 11.5 Tf 0.240 1.000 0.660 rg 48.0 319.0 Td (SCORE SUMMARY) Tj ET
+0.240 1.000 0.660 rg 48.0 313.0 516.0 1.4 re f
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 292.0 Td (marigoldandrye.example.com scored 61 out of 100 \(Vulnerable\). The scan checked 5 pages and found) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 277.0 Td (58 issues across 8 of the 8 areas it tests. The biggest problem area is Text alternatives: 14) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 262.0 Td (issues, 24% of everything found. For example: an image with no alt text \(storefront.jpg\); alt text) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 247.0 Td (that just says 'IMG_2041.jpg' \(IMG_2041.jpg\).) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 225.0 Td (Labels & Forms is next, with 12 issues, including an unlabeled input field \(name: q\). Your) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 210.0 Td (strongest page is /order at 72 out of 100, and your homepage needs the most work at 39.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 188.0 Td (Barriers like these rarely produce complaints. They produce exits: visitors who quietly leave and) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 173.0 Td (buy somewhere else. An automated scan also covers only part of the picture. What a machine cannot) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 158.0 Td (judge, like keyboard flow and screen-reader behavior, takes a human pass, and that is what the) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 143.0 Td (full audit adds.) Tj ET
+BT /F2 11.5 Tf 0.240 1.000 0.660 rg 48.0 114.0 Td (WHAT THIS MEANS, AREA BY AREA) Tj ET
+0.240 1.000 0.660 rg 48.0 108.0 516.0 1.4 re f
+BT /F2 12 Tf 0.930 0.980 0.950 rg 48.0 87.0 Td (Text alternatives \(14 issues\)) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 5040 >>
+stream
+0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 736.0 Td (What the scan found: 4 image\(s\) with no alt attribute; 1 image\(s\) whose alt text says nothing \(a) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 721.0 Td (filename, or a word like 'image'\). Seen on: marigoldandrye.example.com,) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 706.0 Td (marigoldandrye.example.com/menu, marigoldandrye.example.com/our-story,) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 691.0 Td (marigoldandrye.example.com/contact.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 676.0 Td (For example: an image with no alt text \(storefront.jpg\); alt text that just says 'IMG_2041.jpg') Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 661.0 Td (\(IMG_2041.jpg\).) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 646.0 Td (Images with no text alternative are silent to a screen reader, so visitors who cannot see them get) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 631.0 Td (nothing where your pictures should be speaking.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 616.0 Td (The shape of the fix: this usually traces back to how images get added in your editor or template.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 601.0 Td (Once the pattern is repaired, new images tend to stay repaired too.) Tj ET
+BT /F2 12 Tf 0.930 0.980 0.950 rg 48.0 576.0 Td (Labels & Forms \(12 issues\)) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 559.0 Td (What the scan found: 1 field\(s\) with no label a screen reader can find. Seen on:) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 544.0 Td (marigoldandrye.example.com, marigoldandrye.example.com/order, marigoldandrye.example.com/contact.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 529.0 Td (For example: an unlabeled input field \(name: q\); an unlabeled input field \(#name\).) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 514.0 Td (Form fields with no label a machine can find turn checkout, booking, and contact forms into) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 499.0 Td (guesswork for anyone using assistive technology.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 484.0 Td (The shape of the fix: this usually lives in the form builder or one shared form template, so it is) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 469.0 Td (often one repair that covers every form on the site.) Tj ET
+BT /F2 12 Tf 0.930 0.980 0.950 rg 48.0 444.0 Td (Headings & Structure \(9 issues\)) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 427.0 Td (What the scan found: 1 data table\(s\) with no header cells. Seen on: marigoldandrye.example.com,) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 412.0 Td (marigoldandrye.example.com/menu, marigoldandrye.example.com/order,) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 397.0 Td (marigoldandrye.example.com/our-story.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 382.0 Td (For example: a heading jump from h1 to h3; a heading jump from h2 to h5.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 367.0 Td (Headings are the map that screen-reader and keyboard visitors navigate by. A broken map leaves) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 352.0 Td (them wandering the page in order, top to bottom, every time.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 337.0 Td (The shape of the fix: this usually traces back to one template pattern, so a single repair often) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 322.0 Td (clears it on every page at once.) Tj ET
+BT /F2 12 Tf 0.930 0.980 0.950 rg 48.0 297.0 Td (Navigation & Landmarks \(8 issues\)) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 280.0 Td (For example: no skip link; tabindex='3' forcing a custom tab order.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 265.0 Td (Without landmarks and a skip link, keyboard and screen-reader visitors have to slog through your) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 250.0 Td (full menu on every single page.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 235.0 Td (The shape of the fix: these live in your site's shared header and layout, so one template repair) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 220.0 Td (usually covers the whole site.) Tj ET
+BT /F2 12 Tf 0.930 0.980 0.950 rg 48.0 195.0 Td (Page basics \(6 issues\)) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 178.0 Td (For example: the id 'special' used more than once; a page title shared with another scanned page:) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 163.0 Td ('Marigold &amp; Rye Bakery - Fresh Bread Daily'.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 148.0 Td (Missing page language and titles break the tools that read pages aloud, starting from the very) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 133.0 Td (first word.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 118.0 Td (The shape of the fix: these live in your page template or site settings, so they are typically one) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 103.0 Td (small change that repairs every page at once.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 4380 >>
+stream
+0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
+BT /F2 12 Tf 0.930 0.980 0.950 rg 48.0 736.0 Td (Links \(5 issues\)) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 719.0 Td (For example: 'click here' used as link text; a link with no text \(to /order\).) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 704.0 Td (Links that say nothing about where they go leave screen-reader users clicking blind.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 689.0 Td (The shape of the fix: this is usually an editing habit, not a rebuild. Link text that says where) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 674.0 Td (the link goes. Old links need one pass, new ones just need the habit.) Tj ET
+BT /F2 12 Tf 0.930 0.980 0.950 rg 48.0 649.0 Td (Media \(2 issues\)) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 632.0 Td (What the scan found: 1 video\(s\) with no captions track in the markup; 1 video\(s\) set to autoplay) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 617.0 Td (with no controls in the markup. Seen on: marigoldandrye.example.com.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 602.0 Td (For example: a video with no captions track; a video set to autoplay with no controls.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 587.0 Td (Video with no captions shuts deaf visitors out of everything the video says.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 572.0 Td (The shape of the fix: captions need to be created for the videos found. It is production work, not) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 557.0 Td (code: caption files written and added to each video.) Tj ET
+BT /F2 12 Tf 0.930 0.980 0.950 rg 48.0 532.0 Td (Tap targets \(2 issues\)) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 515.0 Td (What the scan found: Checked from inline styles only. Seen on: marigoldandrye.example.com.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 500.0 Td (For example: a link styled only 18px tall.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 485.0 Td (Tap targets that are too small shut out visitors with limited hand control, and frustrate) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 470.0 Td (everybody else on a phone.) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 455.0 Td (The shape of the fix: this usually lives in your stylesheet's spacing for menus and buttons, so) Tj ET
+BT /F1 10.5 Tf 0.740 0.840 0.790 rg 48.0 440.0 Td (one adjustment often repairs targets across the site.) Tj ET
+BT /F2 11.5 Tf 0.240 1.000 0.660 rg 48.0 415.0 Td (FIX THESE FIRST) Tj ET
+0.240 1.000 0.660 rg 48.0 409.0 516.0 1.4 re f
+BT /F1 11 Tf 0.930 0.980 0.950 rg 48.0 388.0 Td (1. Text alternatives, 14 issues) Tj ET
+BT /F1 11 Tf 0.930 0.980 0.950 rg 48.0 371.0 Td (2. Labels & Forms, 12 issues) Tj ET
+BT /F1 11 Tf 0.930 0.980 0.950 rg 48.0 354.0 Td (3. Headings & Structure, 9 issues) Tj ET
+0.045 0.130 0.090 rg 58.0 274.0 m 554.0 274.0 l 559.5 274.0 564.0 278.5 564.0 284.0 c 564.0 333.0 l 564.0 338.5 559.5 343.0 554.0 343.0 c 58.0 343.0 l 52.5 343.0 48.0 338.5 48.0 333.0 c 48.0 284.0 l 48.0 278.5 52.5 274.0 58.0 274.0 c f
+BT /F1 10.5 Tf 0.930 0.980 0.950 rg 64.0 331.0 Td (Quick win, doable today: open a flagged page and, for each image, ask, 'If I could not see) Tj ET
+BT /F1 10.5 Tf 0.930 0.980 0.950 rg 64.0 316.0 Td (this, what would I need to be told?' That sentence is the text alternative the image is) Tj ET
+BT /F1 10.5 Tf 0.930 0.980 0.950 rg 64.0 301.0 Td (missing.) Tj ET
+BT /F2 11.5 Tf 0.240 1.000 0.660 rg 48.0 254.0 Td (WHAT AN AUTOMATED SCAN CANNOT CHECK) Tj ET
+0.240 1.000 0.660 rg 48.0 248.0 516.0 1.4 re f
+BT /F1 9 Tf 0.740 0.840 0.790 rg 48.0 227.0 Td (- Keyboard flow and focus order) Tj ET
+BT /F1 9 Tf 0.740 0.840 0.790 rg 306.0 227.0 Td (- Real contrast ratios across your stylesheets) Tj ET
+BT /F1 9 Tf 0.740 0.840 0.790 rg 48.0 212.0 Td (- Screen-reader behavior) Tj ET
+BT /F1 9 Tf 0.740 0.840 0.790 rg 306.0 212.0 Td (- Caption quality \(presence of a captions track is all a scan can see\)) Tj ET
+BT /F1 9 Tf 0.740 0.840 0.790 rg 48.0 197.0 Td (- Motion and pause controls in practice) Tj ET
+BT /F1 9 Tf 0.740 0.840 0.790 rg 306.0 197.0 Td (- Layout at 400% zoom) Tj ET
+BT /F1 9 Tf 0.740 0.840 0.790 rg 48.0 182.0 Td (- Error handling on live form submits) Tj ET
+BT /F1 9 Tf 0.740 0.840 0.790 rg 306.0 182.0 Td (- Anything behind a login) Tj ET
+BT /F1 9 Tf 0.740 0.840 0.790 rg 48.0 167.0 Td (- The contents of PDF documents) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 1229 >>
+stream
+0.016 0.063 0.047 rg 0.0 0.0 612.0 792.0 re f
+0.045 0.130 0.090 rg 58.0 680.0 m 554.0 680.0 l 559.5 680.0 564.0 684.5 564.0 690.0 c 564.0 752.0 l 564.0 757.5 559.5 762.0 554.0 762.0 c 58.0 762.0 l 52.5 762.0 48.0 757.5 48.0 752.0 c 48.0 690.0 l 48.0 684.5 52.5 680.0 58.0 680.0 c f
+BT /F2 12 Tf 0.930 0.980 0.950 rg 64.0 744.0 Td (Want every failure paired with its fix?) Tj ET
+BT /F1 10 Tf 0.740 0.840 0.790 rg 64.0 724.0 Td (Rapid Audit + Recode Report, $199: the 5 scanned pages, hand-verified, with a fix for every) Tj ET
+BT /F1 10 Tf 0.740 0.840 0.790 rg 64.0 710.0 Td (failure. Full Audit + Recode Report, from $899: your whole site \(up to 25 pages included, $25) Tj ET
+BT /F1 10 Tf 0.740 0.840 0.790 rg 64.0 696.0 Td (per page beyond that\), the complete fix list. Either report is yours to take to any developer.) Tj ET
+0.100 0.240 0.180 rg 48.0 654.0 516.0 1.0 re f
+BT /F2 10 Tf 0.930 0.980 0.950 rg 48.0 636.0 Td (Circuit Research. Technology translated into plain English.) Tj ET
+BT /F1 9.5 Tf 0.740 0.840 0.790 rg 48.0 622.0 Td (Free 2-3 minute quiz: circuit-research.com/quiz.html) Tj ET
+BT /F1 9 Tf 0.550 0.650 0.600 rg 48.0 609.0 Td (This score is based on automated checks only. It is not a final verdict.) Tj ET
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000135 00000 n 
+0000000205 00000 n 
+0000000280 00000 n 
+0000000358 00000 n 
+0000000504 00000 n 
+0000005381 00000 n 
+0000005527 00000 n 
+0000010619 00000 n 
+0000010767 00000 n 
+0000015200 00000 n 
+0000015348 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+16630
+%%EOF
