@@ -407,7 +407,7 @@
   var STRIPE_LINKS = { rapid: "", full: "" };
 
   var BAND_TIPS = {
-    "Strong": "Few barriers found by automated checks. A strong starting point, not a compliance guarantee.",
+    "Strong": "Few barriers found by automated checks. A strong starting point, but automated checks only see part of the picture.",
     "Mixed": "Some checks passed and some failed. The barriers found are real, and they are fixable.",
     "Vulnerable": "Many checks failed. A large share of visitors with disabilities will hit barriers here.",
     "Critical": "Most checks failed. Many visitors with disabilities likely cannot use this site today."
@@ -449,7 +449,10 @@
       window.turnstile.render('#turnstile-box', {
         sitekey: TURNSTILE_SITE_KEY,
         theme: "dark",
-        callback: function(t){ tsToken = t; }
+        callback: function(t){ tsToken = t; },
+        "expired-callback": function(){ tsToken = ""; if (window.turnstile) { try { window.turnstile.reset(); } catch(e){} } },
+        "error-callback": function(){ tsToken = ""; },
+        "timeout-callback": function(){ tsToken = ""; if (window.turnstile) { try { window.turnstile.reset(); } catch(e){} } }
       });
     };
     document.head.appendChild(sc);
@@ -529,15 +532,20 @@
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ url: url, email: email, turnstileToken: tsToken })
-    }).then(function(r){ return r.json(); }).then(function(j){
+    }).then(function(r){ return r.json().catch(function(){ throw new Error("badjson"); }); }).then(function(j){
       btn.disabled = false;
+      if (window.turnstile) { try { window.turnstile.reset(); } catch(e){} }
+      tsToken = "";
       if (!j.ok) { stopProgress(); var mapped = mapServerError(j.error || ""); showBtnErr(mapped.label, j.error || "Something went wrong. Try again.", mapped.field === "url" ? [document.getElementById('scan-url')] : (mapped.field === "email" ? [document.getElementById('scan-email')] : [])); return; }
       finishProgress();
       render(j, Math.max(1, Math.round((Date.now() - t0) / 1000)));
-    }).catch(function(){
+    }).catch(function(err){
       btn.disabled = false;
+      if (window.turnstile) { try { window.turnstile.reset(); } catch(e){} }
+      tsToken = "";
       stopProgress();
-      showBtnErr("NO CONNECTION, RETRY?", "The scanner could not be reached. Try again in a moment.", []);
+      if (err && err.message === "badjson") { showBtnErr("SERVER ERROR, RETRY?", "The scanner answered, but not with a result. Try again in a moment.", []); }
+      else { showBtnErr("NO CONNECTION, RETRY?", "The scanner could not be reached. Try again in a moment.", []); }
     });
   });
 
@@ -553,6 +561,7 @@
   function clearBtnErr(){
     if (errTimer) { clearTimeout(errTimer); errTimer = null; }
     btn.classList.remove('error');
+    status.textContent = "";
     if (!btn.classList.contains('scanning') && !btn.classList.contains('done')) btnLabel.textContent = "SCAN NOW";
     var fe = form.querySelectorAll('.field-error');
     for (var i = 0; i < fe.length; i++) fe[i].classList.remove('field-error');
