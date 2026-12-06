@@ -268,7 +268,7 @@
       <section class="card" id="whitepaper" aria-labelledby="wp-h">
         <h2 id="wp-h">Whitepapers Made Simple</h2>
         <p>This tool is in development.</p>
-        <div class="devbar" aria-hidden="true"><span class="devbar-fill"></span><span class="devbar-txt">Developing<span class="dots"><span>.</span><span>.</span><span>.</span></span></span></div>
+        <div class="devbar" aria-hidden="true"><span class="devbar-fill"></span><span class="devbar-txt">Developing<span class="dots"><span>.</span><span>.</span><span>.</span></span></div>
       </section>
 
 
@@ -562,6 +562,8 @@
     if (errTimer) { clearTimeout(errTimer); errTimer = null; }
     btn.classList.remove('error');
     status.textContent = "";
+    errBox.textContent = "";
+    errBox.hidden = true;
     if (!btn.classList.contains('scanning') && !btn.classList.contains('done')) btnLabel.textContent = "SCAN NOW";
     var fe = form.querySelectorAll('.field-error');
     for (var i = 0; i < fe.length; i++) fe[i].classList.remove('field-error');
@@ -571,6 +573,8 @@
     btn.classList.add('error');
     btnLabel.textContent = label;
     status.textContent = plain;
+    errBox.textContent = plain;
+    errBox.hidden = false;
     (fields || []).forEach(function(el){ if (el) el.classList.add('field-error'); });
     errTimer = setTimeout(clearBtnErr, 6000);
   }
