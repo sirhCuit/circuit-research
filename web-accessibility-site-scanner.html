@@ -5,9 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Web Accessibility Site Scanner · Circuit Research</title>
 <meta name="description" content="Free web accessibility score for your website in about 10 seconds, with a plain-English PDF report by email. 37 automated checks across 8 areas, from Circuit Research.">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Circuit Research">
+<meta property="og:title" content="Web Accessibility Site Scanner · Circuit Research">
+<meta property="og:description" content="Free web accessibility score for your website in about 10 seconds, with a plain-English PDF report by email. 37 automated checks across 8 areas.">
+<meta property="og:url" content="https://circuit-research.com/web-accessibility-site-scanner.html">
+<meta property="og:image" content="https://circuit-research.com/hero-art.webp">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1280">
+<meta property="og:image:alt" content="Circuit Research hero art">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Web Accessibility Site Scanner · Circuit Research">
+<meta name="twitter:description" content="Free web accessibility score for your website in about 10 seconds, with a plain-English PDF report by email. 37 automated checks across 8 areas.">
+<meta name="twitter:image" content="https://circuit-research.com/hero-art.webp">
+<meta name="twitter:image:alt" content="Circuit Research hero art">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Chakra+Petch:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Chakra+Petch:wght@700&family=IBM+Plex+Mono:wght@700&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg-deep:#030a08; --bg:#04100c; --card:#071a13; --card-2:#0a241a;
@@ -114,12 +132,12 @@
   @media (max-width:560px){
     .pill .tip{max-width:200px}
     #scan-top td.catname{font-size:1.02rem}
-    .tiers{display:grid; gap:.8rem; margin-top:1rem}
   }
+  .tiers{display:grid; gap:.8rem; margin-top:1rem}
+  .tier{border:1px solid var(--line); border-radius:10px; padding:.9rem 1rem; background:rgba(2,6,4,.55)}
+  .tier .price{font-family:"Atkinson Hyperlegible",sans-serif; font-size:1.25rem; color:var(--amber)}
   @media (min-width:640px){
     .tiers{grid-template-columns:1fr 1fr}
-    .tier{border:1px solid var(--line); border-radius:10px; padding:.9rem 1rem; background:rgba(2,6,4,.55)}
-    .tier .price{font-family:"Atkinson Hyperlegible",sans-serif; font-size:1.25rem; color:var(--amber)}
   }
 
   @media (hover:hover){
@@ -193,6 +211,7 @@
   .teaser p{margin:.2rem 0 0; color:var(--ink-soft,#b9d9c8)}
   a{color:#3fd2f2}
   a:focus-visible, summary:focus-visible{outline:2px solid #3fd2f2; outline-offset:2px}
+  :focus-visible{outline:3px solid var(--focus); outline-offset:2px}
   .faq details{border-top:1px solid rgba(61,255,168,.16); padding:.35rem 0}
   .faq summary{cursor:pointer; font-family:"Lexend",sans-serif; padding:.8rem .2rem; min-height:44px}
   .cta{text-align:left}
@@ -214,6 +233,7 @@
     object-fit:cover; object-position:78% 50%; pointer-events:none;
     animation:kenDrift 26s ease-in-out infinite alternate;
   }
+  @keyframes kenDrift{ from{transform:scale(1) translateX(0)} to{transform:scale(1.09) translateX(-1.6%)} }
 
   .bg-shade{
     position:fixed; inset:0; z-index:0; pointer-events:none;
@@ -300,6 +320,7 @@
   .ccount{font-family:"Lexend",sans-serif; font-size:.72rem; font-weight:600; letter-spacing:.08em; color:#ffc44d; border:1px solid rgba(255,196,77,.55); border-radius:999px; padding:.08rem .5rem; margin-left:.45rem; vertical-align:middle; white-space:nowrap}
   .check .spec{font-size:.88rem; color:var(--ink-soft,#b9d9c8); margin-top:.3rem}
   @media (prefers-reduced-motion: reduce){ .layout, .rail-chev, #rail-body, .wm-text, .brandname{transition:none !important} .rail-chev, .brandname, .wm-text, #rail-body{animation:none !important} }
+  @media (prefers-reduced-motion: reduce){ .cr-logo-ring{animation:none} #scan-btn:not(.scanning):not(.done):not(.error){animation:none} }
 </style>
 </head>
 <body>
@@ -460,7 +481,7 @@
   var STRIPE_LINKS = { rapid: "", full: "" };
 
   var BAND_TIPS = {
-    "Strong": "Few barriers found by automated checks. A strong starting point, not a compliance guarantee.",
+    "Strong": "Few barriers found by automated checks. A strong starting point, but automated checks only see part of the picture.",
     "Mixed": "Some checks passed and some failed. The barriers found are real, and they are fixable.",
     "Vulnerable": "Many checks failed. A large share of visitors with disabilities will hit barriers here.",
     "Critical": "Most checks failed. Many visitors with disabilities likely cannot use this site today."
@@ -502,7 +523,10 @@
       window.turnstile.render('#turnstile-box', {
         sitekey: TURNSTILE_SITE_KEY,
         theme: "dark",
-        callback: function(t){ tsToken = t; }
+        callback: function(t){ tsToken = t; },
+        "expired-callback": function(){ tsToken = ""; if (window.turnstile) { try { window.turnstile.reset(); } catch(e){} } },
+        "error-callback": function(){ tsToken = ""; },
+        "timeout-callback": function(){ tsToken = ""; if (window.turnstile) { try { window.turnstile.reset(); } catch(e){} } }
       });
     };
     document.head.appendChild(sc);
@@ -582,15 +606,20 @@
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ url: url, email: email, turnstileToken: tsToken })
-    }).then(function(r){ return r.json(); }).then(function(j){
+    }).then(function(r){ return r.json().catch(function(){ throw new Error("badjson"); }); }).then(function(j){
       btn.disabled = false;
+      if (window.turnstile) { try { window.turnstile.reset(); } catch(e){} }
+      tsToken = "";
       if (!j.ok) { stopProgress(); var mapped = mapServerError(j.error || ""); showBtnErr(mapped.label, j.error || "Something went wrong. Try again.", mapped.field === "url" ? [document.getElementById('scan-url')] : (mapped.field === "email" ? [document.getElementById('scan-email')] : [])); return; }
       finishProgress();
       render(j, Math.max(1, Math.round((Date.now() - t0) / 1000)));
-    }).catch(function(){
+    }).catch(function(err){
       btn.disabled = false;
+      if (window.turnstile) { try { window.turnstile.reset(); } catch(e){} }
+      tsToken = "";
       stopProgress();
-      showBtnErr("NO CONNECTION, RETRY?", "The scanner could not be reached. Try again in a moment.", []);
+      if (err && err.message === "badjson") { showBtnErr("SERVER ERROR, RETRY?", "The scanner answered, but not with a result. Try again in a moment.", []); }
+      else { showBtnErr("NO CONNECTION, RETRY?", "The scanner could not be reached. Try again in a moment.", []); }
     });
   });
 
@@ -606,6 +635,7 @@
   function clearBtnErr(){
     if (errTimer) { clearTimeout(errTimer); errTimer = null; }
     btn.classList.remove('error');
+    status.textContent = "";
     if (!btn.classList.contains('scanning') && !btn.classList.contains('done')) btnLabel.textContent = "SCAN NOW";
     var fe = form.querySelectorAll('.field-error');
     for (var i = 0; i < fe.length; i++) fe[i].classList.remove('field-error');
