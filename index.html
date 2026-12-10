@@ -94,22 +94,19 @@
         transition: filter .25s ease;
       }
       .quiz-banner:hover, .quiz-banner:focus-visible { filter: brightness(1.13) saturate(1.12); }
-      .qb-metal { color: #ffffff; }
-      .qb-link { color: #ffffff; text-decoration: none; }
-      .qb-link:hover, .qb-link:focus-visible { text-decoration: underline; }
+      .qb-text {
+        color: #ffffff; text-decoration: none;
+        text-shadow:
+          0 1px 2px rgba(4, 16, 12, .9),
+          0 2px 8px rgba(4, 16, 12, .6),
+          0 0 14px rgba(255, 255, 255, .85),
+          0 0 30px rgba(255, 255, 255, .4);
+      }
       .qb-track { display: flex; width: max-content; animation: marquee 42s linear infinite; }
-      .quiz-banner:hover .qb-track, .quiz-banner:focus-visible .qb-track { animation-play-state: paused; }
       .qb-set { display: flex; align-items: center; gap: 110px; padding-right: 110px; white-space: nowrap; }
-      .qb-orb {
-        flex: none; width: 9px; height: 9px; border-radius: 50%;
-        background: #ffffff;
-        box-shadow: 0 0 8px 2px rgba(255, 255, 255, .8), 0 0 18px 6px rgba(255, 255, 255, .35);
-        animation: orbPulse 2.6s ease-in-out infinite;
-      }
-      @keyframes orbPulse {
-        0%, 100% { box-shadow: 0 0 6px 1px rgba(255, 255, 255, .65), 0 0 14px 4px rgba(255, 255, 255, .28); }
-        50% { box-shadow: 0 0 10px 3px rgba(255, 255, 255, .95), 0 0 22px 8px rgba(255, 255, 255, .45); }
-      }
+      .qb-logo { flex: none; width: 1.15em; height: 1.15em; }
+      .qb-logo-ring { transform-box: view-box; transform-origin: 24px 24px; animation: crSpin 18s linear infinite; }
+      @keyframes crSpin { to { transform: rotate(360deg); } }
       .quiz-banner:focus-visible { outline: 3px solid #ffffff; outline-offset: -6px; box-shadow: inset 0 0 0 3px #030712; border-radius: 0; }
 
       .wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
@@ -150,6 +147,8 @@
       }
       nav.main-nav a:hover { color: var(--ink); }
       nav.main-nav a:hover::after { transform: scaleX(1); }
+      nav.main-nav a:not(.nav-pp):not(.nav-scanner):not(.wordmark) { color: #3fd2f2; }
+      nav.main-nav a:not(.nav-pp):not(.nav-scanner):not(.wordmark):hover { color: #3dffa8; }
       nav.main-nav a.nav-pp {
         background: linear-gradient(90deg, #3dffa8, #a8ffd6, #3fd2f2, #1e90d6, #0e7a5f, #b9d9c8, #3dffa8);
         background-size: 200% 100%;
@@ -163,6 +162,16 @@
         -webkit-background-clip: text; background-clip: text;
         color: transparent; -webkit-text-fill-color: transparent;
         animation: ppFlow 5s linear infinite;
+      }
+      nav.main-nav a.nav-pp::before, nav.main-nav a.nav-scanner::before {
+        content: ""; position: absolute; inset: 0; border-radius: 999px; padding: 1px;
+        background: linear-gradient(90deg, #3dffa8, #a8ffd6, #3fd2f2, #1e90d6, #0e7a5f, #b9d9c8, #3dffa8);
+        background-size: 200% 100%;
+        -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+        -webkit-mask-composite: xor;
+        mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+        mask-composite: exclude;
+        animation: ppFlow 5s linear infinite; pointer-events: none;
       }
       @keyframes ppFlow { from { background-position: 200% 0; } to { background-position: 0% 0; } }
 
@@ -658,6 +667,7 @@
         .qb-track { animation: none; flex-wrap: wrap; width: auto; }
         .qb-set[aria-hidden="true"] { display: none; }
         nav.main-nav a.nav-pp, nav.main-nav a.nav-scanner { animation: none; }
+        .qb-logo-ring { animation: none; }
         .quiz-banner { animation: none; }
       }
     </style>
@@ -666,26 +676,26 @@
 
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <div class="quiz-banner" role="region" aria-label="Announcements">
+    <a class="quiz-banner" href="/web-accessibility-site-scanner.html" aria-label="Free Accessibility Scanner: scan your site in 10 seconds">
       <span class="qb-track">
         <span class="qb-set">
-          <a class="qb-link" href="/web-accessibility-site-scanner.html">Run the free Accessibility Scanner, 10 seconds, plain-English PDF report.</a>
-          <span class="qb-orb" aria-hidden="true"></span>
-          <a class="qb-link" href="/web-accessibility-site-scanner.html">Is your site turning visitors away? Scan it free in 10 seconds.</a>
-          <span class="qb-orb" aria-hidden="true"></span>
-          <a class="qb-link" href="/web-accessibility-site-scanner.html">Free Accessibility Scanner, plain-English results in 10 seconds.</a>
-          <span class="qb-orb" aria-hidden="true"></span>
+          <span class="qb-text">Scan your site with our FREE accessibility scanner to see your site score instantly.</span>
+          <svg class="qb-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g class="qb-logo-ring"><circle cx="24" cy="24" r="20" fill="none" stroke="#3dffa8" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="52 26 14 34"/><circle cx="24" cy="4" r="3" fill="#3fd2f2"/><circle cx="42" cy="31" r="2.4" fill="#3dffa8"/><circle cx="7" cy="33" r="2.4" fill="#ffc44d"/></g><g fill="none" stroke="#eafff3" stroke-width="2.2"><rect x="17" y="17" width="14" height="14" rx="3.5"/><path d="M24 14v3M24 31v3M14 24h3M31 24h3"/></g><circle cx="24" cy="24" r="2.6" fill="#3dffa8"/></svg>
+          <span class="qb-text">Is your site silently turning visitors away? Click here to find out in 10 seconds.</span>
+          <svg class="qb-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g class="qb-logo-ring"><circle cx="24" cy="24" r="20" fill="none" stroke="#3dffa8" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="52 26 14 34"/><circle cx="24" cy="4" r="3" fill="#3fd2f2"/><circle cx="42" cy="31" r="2.4" fill="#3dffa8"/><circle cx="7" cy="33" r="2.4" fill="#ffc44d"/></g><g fill="none" stroke="#eafff3" stroke-width="2.2"><rect x="17" y="17" width="14" height="14" rx="3.5"/><path d="M24 14v3M24 31v3M14 24h3M31 24h3"/></g><circle cx="24" cy="24" r="2.6" fill="#3dffa8"/></svg>
+          <span class="qb-text">Free Accessibility Scanner, plain-English results in 10 seconds.</span>
+          <svg class="qb-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g class="qb-logo-ring"><circle cx="24" cy="24" r="20" fill="none" stroke="#3dffa8" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="52 26 14 34"/><circle cx="24" cy="4" r="3" fill="#3fd2f2"/><circle cx="42" cy="31" r="2.4" fill="#3dffa8"/><circle cx="7" cy="33" r="2.4" fill="#ffc44d"/></g><g fill="none" stroke="#eafff3" stroke-width="2.2"><rect x="17" y="17" width="14" height="14" rx="3.5"/><path d="M24 14v3M24 31v3M14 24h3M31 24h3"/></g><circle cx="24" cy="24" r="2.6" fill="#3dffa8"/></svg>
         </span>
         <span class="qb-set" aria-hidden="true">
-          <a class="qb-link" href="/web-accessibility-site-scanner.html" tabindex="-1">Run the free Accessibility Scanner, 10 seconds, plain-English PDF report.</a>
-          <span class="qb-orb" aria-hidden="true"></span>
-          <a class="qb-link" href="/web-accessibility-site-scanner.html" tabindex="-1">Is your site turning visitors away? Scan it free in 10 seconds.</a>
-          <span class="qb-orb" aria-hidden="true"></span>
-          <a class="qb-link" href="/web-accessibility-site-scanner.html" tabindex="-1">Free Accessibility Scanner, plain-English results in 10 seconds.</a>
-          <span class="qb-orb" aria-hidden="true"></span>
+          <span class="qb-text">Scan your site with our FREE accessibility scanner to see your site score instantly.</span>
+          <svg class="qb-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g class="qb-logo-ring"><circle cx="24" cy="24" r="20" fill="none" stroke="#3dffa8" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="52 26 14 34"/><circle cx="24" cy="4" r="3" fill="#3fd2f2"/><circle cx="42" cy="31" r="2.4" fill="#3dffa8"/><circle cx="7" cy="33" r="2.4" fill="#ffc44d"/></g><g fill="none" stroke="#eafff3" stroke-width="2.2"><rect x="17" y="17" width="14" height="14" rx="3.5"/><path d="M24 14v3M24 31v3M14 24h3M31 24h3"/></g><circle cx="24" cy="24" r="2.6" fill="#3dffa8"/></svg>
+          <span class="qb-text">Is your site silently turning visitors away? Click here to find out in 10 seconds.</span>
+          <svg class="qb-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g class="qb-logo-ring"><circle cx="24" cy="24" r="20" fill="none" stroke="#3dffa8" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="52 26 14 34"/><circle cx="24" cy="4" r="3" fill="#3fd2f2"/><circle cx="42" cy="31" r="2.4" fill="#3dffa8"/><circle cx="7" cy="33" r="2.4" fill="#ffc44d"/></g><g fill="none" stroke="#eafff3" stroke-width="2.2"><rect x="17" y="17" width="14" height="14" rx="3.5"/><path d="M24 14v3M24 31v3M14 24h3M31 24h3"/></g><circle cx="24" cy="24" r="2.6" fill="#3dffa8"/></svg>
+          <span class="qb-text">Free Accessibility Scanner, plain-English results in 10 seconds.</span>
+          <svg class="qb-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g class="qb-logo-ring"><circle cx="24" cy="24" r="20" fill="none" stroke="#3dffa8" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="52 26 14 34"/><circle cx="24" cy="4" r="3" fill="#3fd2f2"/><circle cx="42" cy="31" r="2.4" fill="#3dffa8"/><circle cx="7" cy="33" r="2.4" fill="#ffc44d"/></g><g fill="none" stroke="#eafff3" stroke-width="2.2"><rect x="17" y="17" width="14" height="14" rx="3.5"/><path d="M24 14v3M24 31v3M14 24h3M31 24h3"/></g><circle cx="24" cy="24" r="2.6" fill="#3dffa8"/></svg>
         </span>
       </span>
-    </div>
+    </a>
 
     <header class="topbar">
       <div class="wrap topbar-in">
@@ -716,7 +726,7 @@
           <circle cx="1010" cy="200" r="4" />
         </svg>
         <div class="wrap hero-in">
-          <span class="hero-tag"><span>BLOCKCHAIN</span><span class="tag-sep" aria-hidden="true">◆</span><span>WEB ACCESSIBILITY</span><span class="tag-sep" aria-hidden="true">◆</span><span>AI PROMPTS</span></span>
+          <span class="hero-tag"><span>WEB ACCESSIBILITY DESIGN</span><span class="tag-sep" aria-hidden="true">◆</span><span>DIGITAL AI PRODUCTS</span><span class="tag-sep" aria-hidden="true">◆</span><span>BLOCKCHAIN RESEARCH</span></span>
           <h1 aria-label="Technology translated into plain English. Written custom for those who are &lsquo;bad at technology&rsquo;.">
             <span class="w" style="--i:0" aria-hidden="true">Technology</span>
             <span class="w" style="--i:1" aria-hidden="true">translated</span>
