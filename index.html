@@ -298,6 +298,14 @@
         color: var(--ink-soft); padding: 0 18px; white-space: nowrap;
       }
       .ticker-set i { color: var(--mint); font-style: normal; }
+      .ticker:focus-within .ticker-track { animation-play-state: paused; }
+      .ticker-set a {
+        font-family: "IBM Plex Mono", monospace; font-size: .84rem; letter-spacing: .06em;
+        color: var(--ink-soft); padding: 0 18px; white-space: nowrap;
+        text-decoration: none; text-transform: uppercase;
+      }
+      .ticker-set a:hover { color: var(--mint); text-decoration: underline; text-underline-offset: 3px; }
+      .ticker-set a:focus-visible { color: var(--mint); outline: 2px solid var(--mint); outline-offset: 2px; border-radius: 2px; }
 
       /* ---------- sections ---------- */
       section { padding: clamp(64px, 9vw, 104px) 0; }
@@ -585,7 +593,7 @@
         .hero-ctas .btn { flex: 1 1 100%; justify-content: center; padding: 14px 20px; }
         .hero-meta { margin-top: 28px; gap: 8px 18px; font-size: .78rem; }
         .ticker { padding: 10px 0; }
-        .ticker-set span { font-size: .78rem; padding: 0 14px; }
+        .ticker-set span, .ticker-set a { font-size: .78rem; padding: 0 14px; }
         .ticker-track { animation-duration: 26s; }
 
         /* services: number + title share a row, body copy gets full width */
@@ -657,6 +665,7 @@
         .hero h1 .w, .hero-sub, .hero-ctas, .hero-meta { opacity: 1; transform: none; }
         .ticker-track { animation: none; flex-wrap: wrap; width: auto; }
         .ticker-set[aria-hidden="true"] { display: none; }
+        .ticker-set a { white-space: normal; }
         .qb-track { animation: none; flex-wrap: wrap; width: auto; }
         .qb-set[aria-hidden="true"] { display: none; }
         nav.main-nav a.nav-pp, nav.main-nav a.nav-scanner { animation: none; }
@@ -741,7 +750,7 @@
 
       <!-- ============ TICKER ============ -->
       <div class="ticker" aria-label="Recent research topics">
-        <div class="ticker-track">
+        <div class="ticker-track" id="ticker-track">
           <div class="ticker-set">
             <span>XRPL QUANTUM-SAFE SIGNATURES TESTED ON ALPHANET <i>◆</i></span>
             <span>BITCOIN ABOVE $50,000 — $632M SPOT ETF INFLOWS <i>◆</i></span>
@@ -894,8 +903,8 @@
             <img class="bg" src="/hero-art.webp" alt="" aria-hidden="true" />
             <div class="shade" aria-hidden="true"></div>
             <span class="sec-tag">// OPEN CHANNEL</span>
-            <h2 id="contact-h">Tell me what you&rsquo;re building — I&rsquo;ll make it plain.</h2>
-            <p>Bring the dense document, the tangled protocol, or the site you&rsquo;re quietly worried about. Open to freelance and contract work: protocol deep-dives, ongoing plain-English writing, and WCAG site audits with recode reports. The fastest route is a LinkedIn message.</p>
+            <h2 id="contact-h">Let&rsquo;s start with the site you&rsquo;re worried about.</h2>
+            <p>Most people land here because their site is quietly turning visitors with disabilities away. Start there: an audit, every failure explained, every fix written out for your team. I also build digital AI products and make app tutorials, written and video. Open to freelance and contract work. The fastest route is a LinkedIn message.</p>
             <div class="contact-links">
               <a class="btn-in solid" href="https://www.linkedin.com/in/circuit-research/" target="_blank" rel="noopener">Message on LinkedIn</a>
               <a class="btn-in line" href="https://www.linkedin.com/company/64596971/" target="_blank" rel="noopener">Company page</a>
@@ -975,6 +984,61 @@
           counters.forEach(function (el) { cio.observe(el); });
         }
 
+      })();
+    </script>
+
+    <script>
+      /* Live headline ticker: pulls blockchain headlines from the cr-ticker
+         worker and renders them as links. Static ticker above stays as the
+         fallback if the fetch fails or JS is off. */
+      (function () {
+        var track = document.getElementById("ticker-track");
+        if (!track || !window.fetch) return;
+        var WORKER = "https://cr-ticker.chris-morales0129.workers.dev/";
+        var ctrl = ("AbortController" in window) ? new AbortController() : null;
+        var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 5000) : null;
+        fetch(WORKER, ctrl ? { signal: ctrl.signal } : {})
+          .then(function (r) { if (!r.ok) throw new Error("bad status"); return r.json(); })
+          .then(function (data) {
+            if (timer) clearTimeout(timer);
+            var items = ((data && data.items) || []).filter(function (it) {
+              return it && it.title && /^https?:\/\//.test(it.link || "");
+            });
+            if (!items.length) return;
+            function buildSet(hidden) {
+              var set = document.createElement("div");
+              set.className = "ticker-set";
+              if (hidden) set.setAttribute("aria-hidden", "true");
+              items.forEach(function (item) {
+                var a = document.createElement("a");
+                a.href = item.link;
+                a.target = "_blank";
+                a.rel = "noopener";
+                if (hidden) a.tabIndex = -1;
+                a.textContent = item.title + " ";
+                var sep = document.createElement("i");
+                sep.setAttribute("aria-hidden", "true");
+                sep.textContent = "\u25C6";
+                a.appendChild(sep);
+                set.appendChild(a);
+              });
+              return set;
+            }
+            track.innerHTML = "";
+            track.appendChild(buildSet(false));
+            track.appendChild(buildSet(true));
+            var ticker = track.closest ? track.closest(".ticker") : null;
+            if (ticker) ticker.setAttribute("aria-label", "Latest blockchain headlines. Links open in a new tab.");
+            var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+            if (!reduce && track.children[0]) {
+              var w = track.children[0].scrollWidth;
+              if (w > 0) {
+                var seconds = Math.max(30, Math.min(120, Math.round(w / 55)));
+                track.style.animationDuration = seconds + "s";
+              }
+            }
+          })
+          .catch(function () { /* keep the static fallback ticker */ });
       })();
     </script>
 
