@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="Private working draft. Not the live homepage." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>DRAFT — Homepage funnel workspace — Circuit Research</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #04100c; --bg-deep: #030a08; --surface: #081a14; --surface-2: #0a2019;
+        --ink: #eafff5; --ink-soft: #a9d8c6; --ink-faint: #6f9c8a; --line: #17382c;
+        --mint: #3dffa8; --mint-bright: #6dffc0; --cyan: #3fd2f2; --amber: #ffc44d;
+        --radius: 18px;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0; background: var(--bg); color: var(--ink);
+        font-family: "Atkinson Hyperlegible", system-ui, -apple-system, sans-serif;
+        font-size: 17px; line-height: 1.65; padding-top: 64px;
+      }
+      .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px 96px; }
+      a { color: var(--cyan); }
+
+      /* Toolbar */
+      .toolbar {
+        position: fixed; inset: 0 0 auto 0; z-index: 50; height: 64px;
+        display: flex; align-items: center; gap: 14px; padding: 0 16px;
+        background: rgba(3,10,8,.94); border-bottom: 1px solid var(--line);
+        backdrop-filter: blur(8px); flex-wrap: wrap;
+      }
+      .draft-badge {
+        font-family: "IBM Plex Mono", monospace; font-size: 12px; font-weight: 600;
+        letter-spacing: .12em; color: #04100c; background: var(--amber);
+        padding: 4px 10px; border-radius: 999px; white-space: nowrap;
+      }
+      .toolbar .status { font-family: "IBM Plex Mono", monospace; font-size: 12.5px; color: var(--ink-soft); }
+      .toolbar .spacer { flex: 1; }
+      .tbtn {
+        font-family: "Lexend", sans-serif; font-size: 13.5px; font-weight: 600;
+        color: var(--ink); background: var(--surface-2); border: 1px solid var(--line);
+        border-radius: 10px; padding: 8px 14px; cursor: pointer;
+      }
+      .tbtn:hover { border-color: var(--mint); color: var(--mint-bright); }
+      .tbtn.primary { background: linear-gradient(135deg, var(--mint), var(--cyan)); color: #04100c; border: none; }
+      .sync-panel {
+        display: none; gap: 10px; flex-wrap: wrap; align-items: end;
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 16px; margin: 18px 0 0;
+      }
+      .sync-panel.open { display: flex; }
+      .sync-panel .field { flex: 1 1 240px; margin: 0; }
+      .sync-panel p { flex-basis: 100%; margin: 0; color: var(--ink-soft); font-size: 15px; }
+
+      /* Intro + nav mock */
+      .intro { padding: 34px 0 8px; }
+      .intro h1 { font-family: "Lexend", sans-serif; font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 0 0 10px; }
+      .intro p { color: var(--ink-soft); max-width: 68ch; margin: 0 0 8px; }
+      .navmock {
+        display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
+        border: 1px solid var(--line); border-radius: var(--radius);
+        background: var(--surface); padding: 14px 18px; margin: 22px 0 6px;
+      }
+      .navmock .brand { font-family: "Lexend", sans-serif; font-weight: 700; letter-spacing: .06em; }
+      .navmock .links { display: flex; gap: 16px; flex-wrap: wrap; color: var(--cyan); font-size: 15.5px; }
+      .navmock .spacer { flex: 1; }
+
+      /* Sections */
+      .draft-section {
+        border: 1px solid var(--line); border-radius: var(--radius);
+        background: linear-gradient(180deg, var(--surface), var(--bg-deep));
+        padding: 26px 26px 30px; margin: 26px 0;
+      }
+      .section-head { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; }
+      .section-num { font-family: "IBM Plex Mono", monospace; color: var(--mint); font-weight: 600; }
+      .section-name { font-family: "Lexend", sans-serif; font-size: 21px; margin: 0; }
+      .done { margin-left: auto; font-family: "IBM Plex Mono", monospace; font-size: 13px; color: var(--ink-soft); cursor: pointer; white-space: nowrap; }
+      .done input { accent-color: var(--mint); width: 17px; height: 17px; vertical-align: -3px; }
+      .draft-section.is-done { border-color: rgba(61,255,168,.45); }
+      .draft-section.is-done .section-name { color: var(--mint-bright); }
+
+      .guide {
+        border: 1px dashed rgba(63,210,242,.4); border-radius: 12px;
+        background: rgba(63,210,242,.05); padding: 14px 18px; margin: 14px 0 20px;
+        font-size: 15.5px; color: var(--ink-soft);
+      }
+      .guide p { margin: 0 0 8px; }
+      .guide p:last-child { margin-bottom: 0; }
+      .guide strong { color: var(--ink); }
+      .guide-tag {
+        font-family: "IBM Plex Mono", monospace; font-size: 11px; font-weight: 600;
+        letter-spacing: .14em; color: var(--cyan); text-transform: uppercase;
+      }
+      body.guides-off .guide { display: none; }
+
+      /* Editable fields */
+      .field { margin: 0 0 18px; }
+      .field > label {
+        display: block; font-family: "IBM Plex Mono", monospace; font-size: 11.5px;
+        font-weight: 600; letter-spacing: .13em; text-transform: uppercase;
+        color: var(--cyan); margin-bottom: 5px;
+      }
+      .edit {
+        width: 100%; color: var(--ink); background: rgba(61,255,168,.03);
+        border: 1px dashed transparent; border-radius: 10px; padding: 8px 12px;
+        font: inherit; resize: none; overflow: hidden;
+      }
+      .edit:hover { border-color: var(--line); }
+      .edit:focus { outline: none; border-color: var(--mint); background: var(--surface-2); }
+      .edit::placeholder { color: var(--ink-faint); font-style: italic; }
+      .edit-eyebrow { font-family: "IBM Plex Mono", monospace; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: var(--mint); }
+      .edit-h1 { font-family: "Lexend", sans-serif; font-weight: 700; font-size: clamp(30px, 5.4vw, 46px); line-height: 1.12; }
+      .edit-h2 { font-family: "Lexend", sans-serif; font-weight: 600; font-size: clamp(23px, 3.6vw, 32px); line-height: 1.2; }
+      .edit-h3 { font-family: "Lexend", sans-serif; font-weight: 600; font-size: 20px; line-height: 1.3; }
+      .edit-cta {
+        width: auto; min-width: 240px; font-family: "Lexend", sans-serif; font-weight: 700;
+        background: linear-gradient(135deg, var(--mint), var(--cyan)); color: #04100c;
+        border-radius: 12px; text-align: center;
+      }
+      .edit-cta-secondary {
+        width: auto; min-width: 240px; font-family: "Lexend", sans-serif; font-weight: 600;
+        background: transparent; color: var(--cyan); border: 1px solid var(--cyan);
+        border-radius: 12px; text-align: center;
+      }
+      .edit-micro { font-size: 14.5px; color: var(--ink-soft); }
+      .edit-stat { font-family: "Lexend", sans-serif; font-weight: 700; font-size: 34px; color: var(--mint); }
+      .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+      @media (max-width: 700px) { .grid-2 { grid-template-columns: 1fr; } .edit-cta, .edit-cta-secondary { width: 100%; } }
+      .sample-box {
+        border: 1px solid var(--line); border-radius: 14px; background: var(--bg-deep);
+        padding: 18px; margin: 0 0 18px;
+      }
+      .sample-box .sample-tag { font-family: "IBM Plex Mono", monospace; font-size: 11px; letter-spacing: .14em; color: var(--amber); text-transform: uppercase; margin-bottom: 10px; }
+      .foot-note { color: var(--ink-faint); font-size: 14.5px; text-align: center; margin-top: 40px; }
+      @media (max-width: 760px) {
+        body { padding-top: 0; }
+        .toolbar { position: sticky; top: 0; height: auto; padding: 10px 12px; row-gap: 8px; }
+        .draft-section { padding: 20px 16px 24px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar" role="region" aria-label="Draft tools">
+      <span class="draft-badge">DRAFT — NOT THE LIVE PAGE</span>
+      <span class="status" id="save-status">Loading your saved words…</span>
+      <span class="status" id="progress"></span>
+      <span class="spacer"></span>
+      <button class="tbtn" id="toggle-guides" type="button">Hide guides</button>
+      <button class="tbtn" id="toggle-sync" type="button">Website saving</button>
+      <button class="tbtn primary" id="export-copy" type="button">Export copy</button>
+    </div>
+
+    <main class="wrap">
+      <div class="sync-panel" id="sync-panel">
+        <p><strong>Save on the website (optional).</strong> Fields already save in this browser as you type. To also save them on the website, so they follow you across devices and Flux can read them directly, deploy the small <em>cr-draft-save</em> worker, then paste its URL and your save key here once. They are stored only in this browser.</p>
+        <div class="field">
+          <label for="sync-url">Worker URL</label>
+          <input class="edit" id="sync-url" type="url" placeholder="https://cr-draft-save.…workers.dev" autocomplete="off" />
+        </div>
+        <div class="field">
+          <label for="sync-key">Save key</label>
+          <input class="edit" id="sync-key" type="password" placeholder="Your save key" autocomplete="off" />
+        </div>
+        <button class="tbtn" id="sync-now" type="button">Sync now</button>
+        <span class="status" id="sync-status"></span>
+      </div>
+
+      <div class="intro">
+        <h1>Homepage funnel draft</h1>
+        <p>This is your homepage rebuilt in the research order, with every piece of copy as a field you write in directly. Fields start with your current words wherever they carry over. New sections start with a prompt. Blue guide boxes explain each section's job and offer heading options; they are not page copy, and the Hide guides button previews the clean page.</p>
+        <p>Write a section, tick Done, walk away whenever. Everything saves as you type. When the copy is locked, Flux stages it onto the real homepage in small batches for spacing checks.</p>
+      </div>
+
+      <!-- 00 NAV -->
+      <section class="draft-section" id="s-nav" aria-label="Navigation">
+        <div class="section-head"><span class="section-num">00</span><h2 class="section-name">Nav</h2>
+          <label class="done"><input type="checkbox" data-done="nav" /> Done</label></div>
+        <aside class="guide">
+          <p class="guide-tag">Guide — not page copy</p>
+          <p><strong>Job:</strong> route people, and offer one primary action. Research: one filled button only (the scanner). Prompt Products drops from a filled pill to a plain text link, so the two stop splitting the click.</p>
+          <p><strong>Links:</strong> Accessibility Audit · Scanner · AI Products · Research · About · Contact. Edit the button words below if you want different CTA copy; keep the same wording everywhere the scanner button repeats.</p>
+        </aside>
+        <div class="navmock" aria-hidden="true">
+          <span class="brand">CIRCUIT RESEARCH</span>
+          <span class="links"><span>Accessibility Audit</span><span>Scanner</span><span>AI Products</span><span>Research</span><span>About</span><span>Contact</span></span>
+          <span class="spacer"></span>
+        </div>
+        <div class="field">
+          <label for="f-nav-cta">Nav button (the one filled button)</label>
+          <input class="edit edit-cta" id="f-nav-cta" data-field="nav_cta" type="text" value="Run the free scanner" />
+        </div>
+      </section>
+
+      <!-- 01 HERO -->
+      <section class="draft-section" id="s-hero" aria-label="Hero">
+        <div class="section-head"><span class="section-num">01</span><h2 class="section-name">Hero</h2>
+          <label class="done"><input type="checkbox" data-done="hero" /> Done</label></div>
+        <aside class="guide">
+          <p class="guide-tag">Guide — not page copy</p>
+          <p><strong>Job:</strong> five-second clarity. What this is, who it is for, what to do next. One primary CTA, one quiet secondary. The current hero speaks to research buyers (dense documents, XRPL first) and offers four actions; research says aim it at the owner worried about accessibility.</p>
+          <p><strong>H1 options from research:</strong> (a) “Find out if your website is turning customers away.” (b) “Web accessibility audits, explained in plain English.” (c) Keep “Technology translated into plain English.” as the brand promise, only if the subhead names the audit, the audience, and the outcome.</p>
+          <p><strong>Subhead should carry:</strong> solo founder, manual WCAG audit, a recode report your developer can act on, audit-only honesty. <strong>Secondary:</strong> “See a sample recode report” beats LinkedIn or services links here; the quiz moves down beside the scanner.</p>
+        </aside>
+        <div class="field">
+          <label for="f-hero-eyebrow">Eyebrow pill</label>
+          <input class="edit edit-eyebrow" id="f-hero-eyebrow" data-field="hero_eyebrow" type="text" value="WEB ACCESSIBILITY DESIGN ◆ DIGITAL AI PRODUCTS ◆ BLOCKCHAIN RESEARCH" />
+        </div>
+        <div class="field">
+          <label for="f-hero-h1">H1</label>
+          <textarea class="edit edit-h1" id="f-hero-h1" data-field="hero_h1" rows="2">Technology translated into plain English.</textarea>
+        </div>
+        <div class="field">
+          <label for="f-hero-sub">Subhead</label>
+          <textarea class="edit" id="f-hero-sub" data-field="hero_sub" rows="4">Whitepapers, protocol docs, regulatory filings — I read the dense stuff so you don’t have to, then write the version a busy person actually finishes. Digestible deep-dives, written to be easily comprehended: sources cited, caveats named, every point understandable on the first read.</textarea>
+        </div>
+        <div class="grid-2">
+          <div class="field">
+            <label for="f-hero-cta">Primary CTA</label>
+            <input class="edit edit-cta" id="f-hero-cta" data-field="hero_cta" type="text" value="Run the free scanner" />
+          </div>
+          <div class="field">
+            <label for="f-hero-cta2">Secondary link</label>
+            <input class="edit edit-cta-secondary" id="f-hero-cta2" data-field="hero_cta2" type="text" value="Take the accessibility self-check" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-hero-micro">Microcopy under the primary CTA</label>
+          <input class="edit edit-micro" id="f-hero-micro" data-field="hero_micro" type="text" placeholder="Prompt: time, cost, what arrives, no sales call. Example shape: 10 seconds · score + top issues on screen · full PDF by email · no sales call." />
+        </div>
+        <div class="field">
+          <label for="f-hero-proof">Small proof line</label>
+          <input class="edit edit-micro" id="f-hero-proof" data-field="hero_proof" type="text" value="XRPL &amp; protocol research · WCAG accessibility · Technical writing" />
+        </div>
+      </section>
+
+      <!-- 02 SCANNER -->
+      <section class="draft-section" id="s-scanner" aria-label="Free scanner">
+        <div class="section-head"><span class="section-num">02</span><h2 class="section-name">Free scanner</h2>
+          <label class="done"><input type="checkbox" data-done="scanner" /> Done</label></div>
+        <aside class="guide">
+          <p class="guide-tag">Guide — not page copy</p>
+          <p><strong>Job:</strong> lead capture. The scanner is the homepage's most wanted action, so it gets a real section, not just a banner. Show a sample result before asking for an email. Gate the full PDF, not the score. Fields stay URL plus email only.</p>
+          <p><strong>Heading options:</strong> “Check your site in 10 seconds” · “Get your accessibility score” · “Start with a free scan.”</p>
+          <p><strong>Sample output:</strong> your mock-site sample scored 41/100, Vulnerable, once you approve showing it. Until then, write what a sample would show. <strong>Limits caveat:</strong> automated scanning finds only part of WCAG (Deque: 57% of issues by volume, findings for 16 of 50 criteria). Saying so plainly is what makes the manual audit make sense.</p>
+        </aside>
+        <div class="field">
+          <label for="f-scanner-eyebrow">Eyebrow</label>
+          <input class="edit edit-eyebrow" id="f-scanner-eyebrow" data-field="scanner_eyebrow" type="text" value="// FREE SCANNER" />
+        </div>
+        <div class="field">
+          <label for="f-scanner-h2">Heading</label>
+          <textarea class="edit edit-h2" id="f-scanner-h2" data-field="scanner_h2" rows="2" placeholder="Pick or write a heading. Options in the guide above."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-scanner-intro">Intro</label>
+          <textarea class="edit" id="f-scanner-intro" data-field="scanner_intro" rows="3">Scan your site with our FREE accessibility scanner to see your site score instantly. Is your site silently turning visitors away? Click here to find out in 10 seconds.</textarea>
+        </div>
+        <div class="sample-box">
+          <p class="sample-tag">Sample result — what visitors see before entering an email</p>
+          <div class="grid-2">
+            <div class="field">
+              <label for="f-sample-score">Sample score</label>
+              <input class="edit edit-stat" id="f-sample-score" data-field="sample_score" type="text" placeholder="41/100" />
+            </div>
+            <div class="field">
+              <label for="f-sample-band">Risk band</label>
+              <input class="edit edit-h3" id="f-sample-band" data-field="sample_band" type="text" placeholder="Vulnerable" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-sample-issues">Top issue categories shown</label>
+            <textarea class="edit" id="f-sample-issues" data-field="sample_issues" rows="3" placeholder="Prompt: the top 3 categories a sample result shows, in plain English."></textarea>
+          </div>
+          <div class="field">
+            <label for="f-sample-example">One example failure, plain English</label>
+            <textarea class="edit" id="f-sample-example" data-field="sample_example" rows="3" placeholder="Prompt: one real failure explained the way the report explains it. Specific beats general."></textarea>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-scanner-email">What the email contains + follow-up expectations</label>
+          <textarea class="edit" id="f-scanner-email" data-field="scanner_email" rows="3" placeholder="Prompt: exactly what arrives, what follow-up to expect and when, and that it stops. Naming the sequence stops leads feeling ambushed."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-scanner-limits">Scanner limits caveat</label>
+          <textarea class="edit" id="f-scanner-limits" data-field="scanner_limits" rows="3" placeholder="Prompt: what an automated scan cannot check, and why a manual audit exists. Honest limits are a trust asset here."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-scanner-quiz">Quiz as the quiet alternative</label>
+          <textarea class="edit" id="f-scanner-quiz" data-field="scanner_quiz" rows="4">Prefer to check by hand? The accessibility self-check: fifteen short questions about the barriers your visitors actually hit — each with a tiny live demo, so you feel the problem instead of reading a paragraph about it. Answer honestly: yes, not sure, or no. At the end you get graded like school — A+ through F — plus the broad areas behind the grade. About 2–3 minutes.</textarea>
+        </div>
+      </section>
+
+      <!-- 03 WHY IT MATTERS -->
+      <section class="draft-section" id="s-why" aria-label="Why it matters">
+        <div class="section-head"><span class="section-num">03</span><h2 class="section-name">Why it matters</h2>
+          <label class="done"><input type="checkbox" data-done="why" /> Done</label></div>
+        <aside class="guide">
+          <p class="guide-tag">Guide — not page copy</p>
+          <p><strong>Job:</strong> education and stakes, paired with a doable remedy. Research on fear appeals: risk facts work when a clear, easy next step sits beside them; fear alone makes people avoid. Lost customers first, law second. Never guarantee compliance or lawsuit immunity.</p>
+          <p><strong>Heading options:</strong> “Most sites fail basic checks. Here's what that costs.” · “Barriers your visitors hit first.”</p>
+          <p><strong>Starter stats below need your verification against the primary source before publishing.</strong> WebAIM Million 2025: 94.8% of top 1M homepages had detectable WCAG failures, average 51 errors per page, automated homepage checks only. Lawsuits: thousands of federal website-accessibility suits filed in 2025; trackers disagree on totals because scopes differ, so present a sourced range, not a threat. Overlay widgets: the FTC fined accessiBe $1M in April 2025 over unsupported compliance claims, a sourced “a widget is not a fix” point.</p>
+        </aside>
+        <div class="field">
+          <label for="f-why-eyebrow">Eyebrow</label>
+          <input class="edit edit-eyebrow" id="f-why-eyebrow" data-field="why_eyebrow" type="text" value="// WHY IT MATTERS" />
+        </div>
+        <div class="field">
+          <label for="f-why-h2">Heading</label>
+          <textarea class="edit edit-h2" id="f-why-h2" data-field="why_h2" rows="2" placeholder="Pick or write a heading. Options in the guide above."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-why-intro">Intro — the visitor's experience first</label>
+          <textarea class="edit" id="f-why-intro" data-field="why_intro" rows="4" placeholder="Prompt: what a keyboard, screen-reader, or magnifier visitor hits on a typical site, and what that costs the owner in sales and trust. Your audit card already has a strong opening line for this."></textarea>
+        </div>
+        <div class="grid-2">
+          <div class="sample-box">
+            <p class="sample-tag">Stat 1 — verify before publishing</p>
+            <div class="field">
+              <label for="f-why-stat1-num">Number</label>
+              <input class="edit edit-stat" id="f-why-stat1-num" data-field="why_stat1_num" type="text" value="94.8%" />
+            </div>
+            <div class="field">
+              <label for="f-why-stat1">What it means</label>
+              <textarea class="edit" id="f-why-stat1" data-field="why_stat1" rows="3">Of the top 1M homepages had detectable WCAG failures, averaging 51 errors per page.</textarea>
+            </div>
+            <div class="field">
+              <label for="f-why-stat1-src">Source line</label>
+              <input class="edit edit-micro" id="f-why-stat1-src" data-field="why_stat1_src" type="text" value="SOURCE: WEBAIM MILLION 2025 — AUTOMATED HOMEPAGE CHECKS ONLY" />
+            </div>
+          </div>
+          <div class="sample-box">
+            <p class="sample-tag">Stat 2 — verify before publishing</p>
+            <div class="field">
+              <label for="f-why-stat2-num">Number</label>
+              <input class="edit edit-stat" id="f-why-stat2-num" data-field="why_stat2_num" type="text" placeholder="Thousands" />
+            </div>
+            <div class="field">
+              <label for="f-why-stat2">What it means</label>
+              <textarea class="edit" id="f-why-stat2" data-field="why_stat2" rows="3" placeholder="Prompt: website-accessibility lawsuits filed, mostly e-commerce, many against smaller companies. Sourced range, no threat."></textarea>
+            </div>
+            <div class="field">
+              <label for="f-why-stat2-src">Source line</label>
+              <input class="edit edit-micro" id="f-why-stat2-src" data-field="why_stat2_src" type="text" placeholder="SOURCE: name the tracker, year, and scope" />
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-why-remedy">The remedy, beside the risk</label>
+          <textarea class="edit" id="f-why-remedy" data-field="why_remedy" rows="3" placeholder="Prompt: the doable first step. Scan free in 10 seconds, then a fixed-quote audit if the score worries you. Include the overlay-widget warning here if you want it."></textarea>
+        </div>
+      </section>
+
+      <!-- 04 THE AUDIT -->
+      <section class="draft-section" id="s-audit" aria-label="The audit">
+        <div class="section-head"><span class="section-num">04</span><h2 class="section-name">The audit / recode report</h2>
+          <label class="done"><input type="checkbox" data-done="audit" /> Done</label></div>
+        <aside class="guide">
+          <p class="guide-tag">Guide — not page copy</p>
+          <p><strong>Job:</strong> consideration. This is the centrepiece the current page buries as card three. Name the deliverable, show a sample page, state scope and method, draw the audit-only boundary, say who it is for and not for. Specificity converts; superlatives do not.</p>
+          <p><strong>Heading options:</strong> “A recode report your developer can actually use” · “Every failure, paired with its fix” (your own phrase, used as the starter below).</p>
+          <p><strong>Method to name:</strong> automated checks plus manual keyboard and screen-reader testing, WCAG version and level, pages and flows sampled. <strong>Risk reversal without false guarantees:</strong> fixed scope and quote, sample page before committing, findings rewritten until a developer can act on them, optional retest after fixes.</p>
+        </aside>
+        <div class="field">
+          <label for="f-audit-eyebrow">Eyebrow</label>
+          <input class="edit edit-eyebrow" id="f-audit-eyebrow" data-field="audit_eyebrow" type="text" value="// THE AUDIT" />
+        </div>
+        <div class="field">
+          <label for="f-audit-h2">Heading</label>
+          <textarea class="edit edit-h2" id="f-audit-h2" data-field="audit_h2" rows="2">Every failure, paired with its fix.</textarea>
+        </div>
+        <div class="field">
+          <label for="f-audit-body">What it is</label>
+          <textarea class="edit" id="f-audit-body" data-field="audit_body" rows="6">Is your site accessible — or does it quietly fail the visitors who arrive with a keyboard, a screen reader, or a magnifier? Most owners have never checked. Their customers check every day, and the answer decides real sales. I audit your site against WCAG and hand you a well-written report you can actually understand: every failure explained in plain English, never spec jargon.
+
+Qualified business owners can order the full recode report: every failure paired with its documented fix, ready to hand to any web development studio to carry out. We build the rails, you build the website.</textarea>
+        </div>
+        <div class="field">
+          <label for="f-audit-deliverable">What you receive</label>
+          <textarea class="edit" id="f-audit-deliverable" data-field="audit_deliverable" rows="5" placeholder="Prompt: the deliverable contents, one per line. Score and summary, category breakdown, numbered fix ledger grouped by page, what would move your grade, printable report."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-audit-scope">Scope and method</label>
+          <textarea class="edit" id="f-audit-scope" data-field="audit_scope" rows="4" placeholder="Prompt: WCAG version and level, homepage plus top pages, automated checks plus manual keyboard and screen-reader testing. Name what is not covered."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-audit-boundary">Audit-only boundary</label>
+          <textarea class="edit" id="f-audit-boundary" data-field="audit_boundary" rows="3" placeholder="Prompt: you audit, any studio implements. Why that separation protects the owner."></textarea>
+        </div>
+        <div class="grid-2">
+          <div class="field">
+            <label for="f-audit-fit">Who it is for</label>
+            <textarea class="edit" id="f-audit-fit" data-field="audit_fit" rows="4" placeholder="Prompt: qualified owners, sites that sell or book or take enquiries, owners who want the full picture before paying for fixes."></textarea>
+          </div>
+          <div class="field">
+            <label for="f-audit-notfit">Who it is not for</label>
+            <textarea class="edit" id="f-audit-notfit" data-field="audit_notfit" rows="4" placeholder="Prompt: anyone wanting a compliance guarantee, a one-click widget, or the fixes built for them. Honest not-fit lines build trust."></textarea>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-audit-sample">Sample report link text</label>
+          <input class="edit edit-cta-secondary" id="f-audit-sample" data-field="audit_sample" type="text" value="See a sample recode report" />
+        </div>
+      </section>
+
+      <!-- 05 HOW IT WORKS -->
+      <section class="draft-section" id="s-how" aria-label="How it works">
+        <div class="section-head"><span class="section-num">05</span><h2 class="section-name">How it works</h2>
+          <label class="done"><input type="checkbox" data-done="how" /> Done</label></div>
+        <aside class="guide">
+          <p class="guide-tag">Guide — not page copy</p>
+          <p><strong>Job:</strong> reduce anxiety with a literal plan. The current “How it works” is method habits; those move to Proof below. Here buyers need steps, timeline, what you need from them, and what happens after they enquire.</p>
+          <p><strong>Heading options:</strong> “Three steps, no sales theatre” · “What happens next.” Step titles below are research starters; make them yours.</p>
+        </aside>
+        <div class="field">
+          <label for="f-how-eyebrow">Eyebrow</label>
+          <input class="edit edit-eyebrow" id="f-how-eyebrow" data-field="how_eyebrow" type="text" value="// HOW IT WORKS" />
+        </div>
+        <div class="field">
+          <label for="f-how-h2">Heading</label>
+          <textarea class="edit edit-h2" id="f-how-h2" data-field="how_h2" rows="2" placeholder="Pick or write a heading. Options in the guide above."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-how-step1-title">Step 1 title</label>
+          <input class="edit edit-h3" id="f-how-step1-title" data-field="how_step1_title" type="text" value="1. Scan free, or just ask" />
+        </div>
+        <div class="field">
+          <label for="f-how-step1">Step 1 body</label>
+          <textarea class="edit" id="f-how-step1" data-field="how_step1" rows="3" placeholder="Prompt: run the scanner or send your URL and what you are worried about. Response time you commit to."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-how-step2-title">Step 2 title</label>
+          <input class="edit edit-h3" id="f-how-step2-title" data-field="how_step2_title" type="text" value="2. Fixed quote and scope" />
+        </div>
+        <div class="field">
+          <label for="f-how-step2">Step 2 body</label>
+          <textarea class="edit" id="f-how-step2" data-field="how_step2" rows="3" placeholder="Prompt: pages and flows in scope, fixed price before any work, what you need from the owner, turnaround."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-how-step3-title">Step 3 title</label>
+          <input class="edit edit-h3" id="f-how-step3-title" data-field="how_step3_title" type="text" value="3. Report and walkthrough" />
+        </div>
+        <div class="field">
+          <label for="f-how-step3">Step 3 body</label>
+          <textarea class="edit" id="f-how-step3" data-field="how_step3" rows="3" placeholder="Prompt: recode report delivered, walkthrough of priorities, hand it to any studio, optional retest after fixes."></textarea>
+        </div>
+      </section>
+
+      <!-- 06 PROOF + FOUNDER -->
+      <section class="draft-section" id="s-proof" aria-label="Proof and founder">
+        <div class="section-head"><span class="section-num">06</span><h2 class="section-name">Proof + founder</h2>
+          <label class="done"><input type="checkbox" data-done="proof" /> Done</label></div>
+        <aside class="guide">
+          <p class="guide-tag">Guide — not page copy</p>
+          <p><strong>Job:</strong> trust, placed next to the decision it supports. Your four method habits live here now, with the founder bio. A handful of specific, attributable proofs beats generic praise; if testimonials are thin, work samples, dated research, and methodology carry the weight. Never invented logos or counts.</p>
+          <p><strong>Heading options:</strong> “One founder. Words and code in the same head.” · “Why trust a one-person audit?”</p>
+        </aside>
+        <div class="field">
+          <label for="f-proof-eyebrow">Eyebrow</label>
+          <input class="edit edit-eyebrow" id="f-proof-eyebrow" data-field="proof_eyebrow" type="text" value="// PROOF" />
+        </div>
+        <div class="field">
+          <label for="f-proof-h2">Heading</label>
+          <textarea class="edit edit-h2" id="f-proof-h2" data-field="proof_h2" rows="2">The method, and the person running it</textarea>
+        </div>
+        <div class="field">
+          <label for="f-proof-intro">Intro</label>
+          <textarea class="edit" id="f-proof-intro" data-field="proof_intro" rows="2">Four habits, one founder — no account managers, no handoffs, no game of telephone between you and the work.</textarea>
+        </div>
+        <div class="grid-2">
+          <div class="field">
+            <label for="f-habit1">Habit 1</label>
+            <textarea class="edit" id="f-habit1" data-field="habit1" rows="4">Clear from the first line. If the first line doesn’t earn the second, nothing else matters. Every piece opens with the most interesting true thing in it — stated plainly, so it’s understood at a glance.</textarea>
+          </div>
+          <div class="field">
+            <label for="f-habit2">Habit 2</label>
+            <textarea class="edit" id="f-habit2" data-field="habit2" rows="4">Sources cited, caveats named. Every claim traces to a source you can check, and the honest limits of the data get said out loud — a wallet is not a player.</textarea>
+          </div>
+          <div class="field">
+            <label for="f-habit3">Habit 3</label>
+            <textarea class="edit" id="f-habit3" data-field="habit3" rows="4">Ends with a question. Research should start conversations, not close them. Most pieces close by asking the reader the thing the data can’t answer.</textarea>
+          </div>
+          <div class="field">
+            <label for="f-habit4">Habit 4</label>
+            <textarea class="edit" id="f-habit4" data-field="habit4" rows="4">Built to be read by everyone. The accessibility work and the writing work are the same work: structure, clarity, and respect for the person on the other end.</textarea>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-founder">Founder bio</label>
+          <textarea class="edit" id="f-founder" data-field="founder" rows="6">Chris “sirhC” Morales, founder of Circuit Research. Background: English major, UI/UX developer. Words and code in the same head — an unfair advantage, and this whole practice runs on it. Circuit Research grew out of a LinkedIn feed that kept outperforming: protocol breakdowns, regulatory explainers, and an accessibility coding guide, all written the same way — plainly, and easy to comprehend.
+
+The proof is in the feed. If it reads clear there, imagine what it does for your project.</textarea>
+        </div>
+        <div class="field">
+          <label for="f-proof-quote">Quote</label>
+          <input class="edit edit-h3" id="f-proof-quote" data-field="proof_quote" type="text" value="“Complex tech, translated — that’s the whole job.”" />
+        </div>
+        <div class="field">
+          <label for="f-testimonials">Testimonials or substitute proof</label>
+          <textarea class="edit" id="f-testimonials" data-field="testimonials" rows="4" placeholder="Prompt: real, specific, attributable quotes only. Until then, point to the sample report, dated research, and CV and live demos."></textarea>
+        </div>
+      </section>
+
+      <!-- 07 PRICING & FIT -->
+      <section class="draft-section" id="s-pricing" aria-label="Pricing and fit">
+        <div class="section-head"><span class="section-num">07</span><h2 class="section-name">Pricing &amp; fit</h2>
+          <label class="done"><input type="checkbox" data-done="pricing" /> Done</label></div>
+        <aside class="guide">
+          <p class="guide-tag">Guide — not page copy</p>
+          <p><strong>Job:</strong> qualify. Research is fairly united that showing something beats a total black box, which filters in poor fits and out busy good ones. Ranked options: fixed packages, then a range, then “starting at” only if real clients pay it, then cost drivers plus when a firm quote arrives. Your call, and your numbers; none are invented here.</p>
+          <p><strong>Heading options:</strong> “What an audit costs, and what moves the price” · “Honest pricing, fixed quote.”</p>
+        </aside>
+        <div class="field">
+          <label for="f-pricing-eyebrow">Eyebrow</label>
+          <input class="edit edit-eyebrow" id="f-pricing-eyebrow" data-field="pricing_eyebrow" type="text" value="// PRICING" />
+        </div>
+        <div class="field">
+          <label for="f-pricing-h2">Heading</label>
+          <textarea class="edit edit-h2" id="f-pricing-h2" data-field="pricing_h2" rows="2" placeholder="Pick or write a heading. Options in the guide above."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-pricing-range">Range or starting point</label>
+          <textarea class="edit" id="f-pricing-range" data-field="pricing_range" rows="3" placeholder="Prompt: most small-business audits fall between $X and $Y, in your real numbers, or leave blank and lean on cost drivers plus fixed quote."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-pricing-drivers">What moves the price</label>
+          <textarea class="edit" id="f-pricing-drivers" data-field="pricing_drivers" rows="4" placeholder="Prompt: templates and page count, flows like checkout and forms, PDFs and video, retest. One per line."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-pricing-included">Included / not included</label>
+          <textarea class="edit" id="f-pricing-included" data-field="pricing_included" rows="4" placeholder="Prompt: what every audit includes, and what it never includes (the fixes themselves, compliance guarantees)."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-pricing-quote">Fixed-quote promise</label>
+          <textarea class="edit" id="f-pricing-quote" data-field="pricing_quote" rows="2" placeholder="Prompt: you get a fixed quote before any work, and the scanner report is free either way."></textarea>
+        </div>
+      </section>
+
+      <!-- 08 FAQ -->
+      <section class="draft-section" id="s-faq" aria-label="FAQ">
+        <div class="section-head"><span class="section-num">08</span><h2 class="section-name">FAQ</h2>
+          <label class="done"><input type="checkbox" data-done="faq" /> Done</label></div>
+        <aside class="guide">
+          <p class="guide-tag">Guide — not page copy</p>
+          <p><strong>Job:</strong> objection handling, placed near the decision. Questions below are research starters from what audit buyers actually ask. Edit, cut, or add. Answers stay plain and honest, including the limits.</p>
+          <p><strong>Heading option:</strong> “Questions owners ask before an audit.”</p>
+        </aside>
+        <div class="field">
+          <label for="f-faq-eyebrow">Eyebrow</label>
+          <input class="edit edit-eyebrow" id="f-faq-eyebrow" data-field="faq_eyebrow" type="text" value="// FAQ" />
+        </div>
+        <div class="field">
+          <label for="f-faq-h2">Heading</label>
+          <textarea class="edit edit-h2" id="f-faq-h2" data-field="faq_h2" rows="2" placeholder="Pick or write a heading. Option in the guide above."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-faq1-q">Question 1</label>
+          <input class="edit edit-h3" id="f-faq1-q" data-field="faq1_q" type="text" value="What does the free scanner check that a full audit doesn't, and the other way round?" />
+        </div>
+        <div class="field">
+          <label for="f-faq1-a">Answer 1</label>
+          <textarea class="edit" id="f-faq1-a" data-field="faq1_a" rows="3" placeholder="Your answer."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-faq2-q">Question 2</label>
+          <input class="edit edit-h3" id="f-faq2-q" data-field="faq2_q" type="text" value="You only audit. Who fixes the site?" />
+        </div>
+        <div class="field">
+          <label for="f-faq2-a">Answer 2</label>
+          <textarea class="edit" id="f-faq2-a" data-field="faq2_a" rows="3" placeholder="Your answer."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-faq3-q">Question 3</label>
+          <input class="edit edit-h3" id="f-faq3-q" data-field="faq3_q" type="text" value="Is an overlay widget enough?" />
+        </div>
+        <div class="field">
+          <label for="f-faq3-a">Answer 3</label>
+          <textarea class="edit" id="f-faq3-a" data-field="faq3_a" rows="3" placeholder="Your answer. The FTC accessiBe order is your sourced proof point."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-faq4-q">Question 4</label>
+          <input class="edit edit-h3" id="f-faq4-q" data-field="faq4_q" type="text" value="How long does an audit take, and what do you need from me?" />
+        </div>
+        <div class="field">
+          <label for="f-faq4-a">Answer 4</label>
+          <textarea class="edit" id="f-faq4-a" data-field="faq4_a" rows="3" placeholder="Your answer."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-faq5-q">Question 5</label>
+          <input class="edit edit-h3" id="f-faq5-q" data-field="faq5_q" type="text" value="Will this make us compliant, or protect us from lawsuits?" />
+        </div>
+        <div class="field">
+          <label for="f-faq5-a">Answer 5</label>
+          <textarea class="edit" id="f-faq5-a" data-field="faq5_a" rows="3" placeholder="Your answer. Honest limits: a clear, prioritised, developer-ready account of failures and fixes, never a guarantee."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-faq6-q">Question 6</label>
+          <input class="edit edit-h3" id="f-faq6-q" data-field="faq6_q" type="text" value="We're small. Is an audit worth it?" />
+        </div>
+        <div class="field">
+          <label for="f-faq6-a">Answer 6</label>
+          <textarea class="edit" id="f-faq6-a" data-field="faq6_a" rows="3" placeholder="Your answer."></textarea>
+        </div>
+      </section>
+
+      <!-- 09 OTHER WORK -->
+      <section class="draft-section" id="s-other" aria-label="Other work">
+        <div class="section-head"><span class="section-num">09</span><h2 class="section-name">Other work</h2>
+          <label class="done"><input type="checkbox" data-done="other" /> Done</label></div>
+        <aside class="guide">
+          <p class="guide-tag">Guide — not page copy</p>
+          <p><strong>Job:</strong> secondary routing. AI products and research/tutorials get one unequal card each, text links, no filled buttons, full stories on their own pages. A coming-soon offer stops occupying prime funnel space, and blockchain stats stop delaying the audit decision. Roughly 60 to 70 percent of homepage attention belongs to audits and the scanner.</p>
+          <p><strong>Heading option:</strong> “Also from Circuit Research.” The live headline ticker can sit with the research card down here, below the main funnel, where motion stops competing with the scanner CTA.</p>
+        </aside>
+        <div class="field">
+          <label for="f-other-eyebrow">Eyebrow</label>
+          <input class="edit edit-eyebrow" id="f-other-eyebrow" data-field="other_eyebrow" type="text" value="// OTHER WORK" />
+        </div>
+        <div class="field">
+          <label for="f-other-h2">Heading</label>
+          <textarea class="edit edit-h2" id="f-other-h2" data-field="other_h2" rows="2" placeholder="Pick or write a heading. Option in the guide above."></textarea>
+        </div>
+        <div class="field">
+          <label for="f-ai-title">AI products card title</label>
+          <input class="edit edit-h3" id="f-ai-title" data-field="ai_title" type="text" value="We don’t sell prompts. We sell Prompt Products." />
+        </div>
+        <div class="field">
+          <label for="f-ai-body">AI products card body</label>
+          <textarea class="edit" id="f-ai-body" data-field="ai_body" rows="6">Circuit Research is building a product shelf for small business owners who want the results of AI without becoming prompt engineers. Plain-English systems that produce finished work: posts, quotes, replies, and paperwork, in your voice, in minutes.
+
+Each Prompt Product is a complete flow, not a list: a setup that teaches the AI your business and your voice, then a guided chain that ends with finished writing. It starts with a free sample, The About Page, Done. The flagship pack follows with five full flows at $39, and the bundle ties it all together at $49.</textarea>
+        </div>
+        <div class="field">
+          <label for="f-ai-link">AI products link text</label>
+          <input class="edit edit-cta-secondary" id="f-ai-link" data-field="ai_link" type="text" value="Get the free sample" />
+        </div>
+        <div class="field">
+          <label for="f-research-title">Research and tutorials card title</label>
+          <input class="edit edit-h3" id="f-research-title" data-field="research_title" type="text" value="Blockchain research and app tutorials" />
+        </div>
+        <div class="field">
+          <label for="f-research-body">Research and tutorials card body</label>
+          <textarea class="edit" id="f-research-body" data-field="research_body" rows="7">Protocol deep-dives: one protocol, read end to end — whitepaper, docs, tokenomics, governance, and yes, the footnotes. You get the digestible breakdown: what it actually does, where the risk hides, and what the marketing deck politely leaves out.
+
+Plain-English writing and app tutorials for teams whose readers are busy and allergic to fluff: industry analysis, explainers, and walkthroughs people actually finish. Skeptical? Good — don’t take my word for any of this. The feed is the portfolio: every post a real piece of research, written in plain English, published where anyone can read it, check it, and argue with it.</textarea>
+        </div>
+        <div class="field">
+          <label for="f-research-link">Research link text</label>
+          <input class="edit edit-cta-secondary" id="f-research-link" data-field="research_link" type="text" value="Read the research" />
+        </div>
+      </section>
+
+      <!-- 10 CONTACT -->
+      <section class="draft-section" id="s-contact" aria-label="Contact">
+        <div class="section-head"><span class="section-num">10</span><h2 class="section-name">Contact</h2>
+          <label class="done"><input type="checkbox" data-done="contact" /> Done</label></div>
+        <aside class="guide">
+          <p class="guide-tag">Guide — not page copy</p>
+          <p><strong>Job:</strong> the sale, plus a soft landing for the not-ready. Your heading is a Keep. What changes: one primary enquiry path that qualifies (site URL, what you are worried about, timeline) with a response-time expectation, LinkedIn and Threads secondary, and the scanner CTA repeated for visitors who are not ready to enquire.</p>
+        </aside>
+        <div class="field">
+          <label for="f-contact-eyebrow">Eyebrow</label>
+          <input class="edit edit-eyebrow" id="f-contact-eyebrow" data-field="contact_eyebrow" type="text" value="// OPEN CHANNEL" />
+        </div>
+        <div class="field">
+          <label for="f-contact-h2">Heading</label>
+          <textarea class="edit edit-h2" id="f-contact-h2" data-field="contact_h2" rows="2">Tell me what you’re building — I’ll make it plain.</textarea>
+        </div>
+        <div class="field">
+          <label for="f-contact-body">Body</label>
+          <textarea class="edit" id="f-contact-body" data-field="contact_body" rows="4">Bring the dense document, the tangled protocol, or the site you’re quietly worried about. Open to freelance and contract work: protocol deep-dives, ongoing plain-English writing, and WCAG site audits with recode reports. The fastest route is a LinkedIn message.</textarea>
+        </div>
+        <div class="field">
+          <label for="f-contact-prompt">Enquiry prompt — what to send</label>
+          <textarea class="edit" id="f-contact-prompt" data-field="contact_prompt" rows="3" placeholder="Prompt: send your site URL, what you are worried about, and your timeline. Response time you commit to."></textarea>
+        </div>
+        <div class="grid-2">
+          <div class="field">
+            <label for="f-contact-cta">Primary contact CTA</label>
+            <input class="edit edit-cta" id="f-contact-cta" data-field="contact_cta" type="text" value="Message on LinkedIn" />
+          </div>
+          <div class="field">
+            <label for="f-contact-cta2">Not-ready CTA (scanner repeat)</label>
+            <input class="edit edit-cta-secondary" id="f-contact-cta2" data-field="contact_cta2" type="text" value="Run the free scanner" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-contact-channels">Secondary channels line</label>
+          <input class="edit edit-micro" id="f-contact-channels" data-field="contact_channels" type="text" value="hello@circuit-research.com · Company page · Threads — @circuit_research" />
+        </div>
+      </section>
+
+      <!-- 11 FOOTER -->
+      <section class="draft-section" id="s-footer" aria-label="Footer">
+        <div class="section-head"><span class="section-num">11</span><h2 class="section-name">Footer</h2>
+          <label class="done"><input type="checkbox" data-done="footer" /> Done</label></div>
+        <aside class="guide">
+          <p class="guide-tag">Guide — not page copy</p>
+          <p><strong>Job:</strong> orientation. Contact, privacy and terms, CV and demos, back to top, and an accessibility statement. Practice what you audit: the statement says how this site handles accessibility and how to report a barrier.</p>
+        </aside>
+        <div class="field">
+          <label for="f-footer-line">Footer line</label>
+          <input class="edit" id="f-footer-line" data-field="footer_line" type="text" value="© 2026 Circuit Research — blockchain research in plain English." />
+        </div>
+        <div class="field">
+          <label for="f-footer-a11y">Accessibility statement</label>
+          <textarea class="edit" id="f-footer-a11y" data-field="footer_a11y" rows="3" placeholder="Prompt: how this site approaches accessibility, known limits, and how to report a barrier you hit."></textarea>
+        </div>
+      </section>
+
+      <p class="foot-note">Draft workspace. Nothing here is live until you say run it, section by section.<br />
+      <button class="tbtn" id="reset-draft" type="button">Reset to starting copy</button></p>
+    </main>
+
+    <script>
+      (function () {
+        "use strict";
+        var STORE_KEY = "cr-homepage-draft-v1";
+        var fields = Array.prototype.slice.call(document.querySelectorAll("[data-field]"));
+        var dones = Array.prototype.slice.call(document.querySelectorAll("[data-done]"));
+        var statusEl = document.getElementById("save-status");
+        var progressEl = document.getElementById("progress");
+        var syncStatusEl = document.getElementById("sync-status");
+        var state = { values: {}, done: {}, sync: { url: "", key: "" }, updatedAt: 0 };
+        var saveTimer = null, syncTimer = null;
+
+        function loadLocal() {
+          try {
+            var raw = localStorage.getItem(STORE_KEY);
+            if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === "object") state = parsed; }
+          } catch (e) { /* storage unavailable; fields still work for the session */ }
+          if (!state.values) state.values = {};
+          if (!state.done) state.done = {};
+          if (!state.sync) state.sync = { url: "", key: "" };
+        }
+        function persistLocal() {
+          try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {}
+        }
+        function autosize(el) {
+          if (el.tagName !== "TEXTAREA") return;
+          el.style.height = "auto";
+          el.style.height = Math.max(el.scrollHeight, 44) + "px";
+        }
+        function applyState() {
+          fields.forEach(function (el) {
+            var name = el.getAttribute("data-field");
+            if (Object.prototype.hasOwnProperty.call(state.values, name)) el.value = state.values[name];
+            autosize(el);
+          });
+          dones.forEach(function (box) {
+            var name = box.getAttribute("data-done");
+            box.checked = !!state.done[name];
+            var section = box.closest(".draft-section");
+            if (section) section.classList.toggle("is-done", box.checked);
+          });
+          document.getElementById("sync-url").value = state.sync.url || "";
+          document.getElementById("sync-key").value = state.sync.key || "";
+          updateProgress();
+        }
+        function updateProgress() {
+          var doneCount = dones.filter(function (b) { return b.checked; }).length;
+          progressEl.textContent = doneCount + " of " + dones.length + " sections done";
+        }
+        function timeNow() {
+          var d = new Date();
+          return d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+        }
+        function collect() {
+          fields.forEach(function (el) { state.values[el.getAttribute("data-field")] = el.value; });
+          dones.forEach(function (box) { state.done[box.getAttribute("data-done")] = box.checked; });
+          state.sync.url = document.getElementById("sync-url").value.trim().replace(/\/+$/, "");
+          state.sync.key = document.getElementById("sync-key").value;
+          state.updatedAt = Date.now();
+        }
+        function scheduleSave() {
+          statusEl.textContent = "Saving…";
+          clearTimeout(saveTimer);
+          saveTimer = setTimeout(function () {
+            collect(); persistLocal();
+            statusEl.textContent = "Saved in this browser · " + timeNow();
+            scheduleSync();
+          }, 400);
+        }
+        function scheduleSync() {
+          if (!state.sync.url || !state.sync.key) return;
+          clearTimeout(syncTimer);
+          syncTimer = setTimeout(function () { pushSync(false); }, 1200);
+        }
+        function pushSync(manual) {
+          collect(); persistLocal();
+          if (!state.sync.url || !state.sync.key) {
+            if (manual) syncStatusEl.textContent = "Add the worker URL and save key first.";
+            return Promise.resolve(false);
+          }
+          syncStatusEl.textContent = "Syncing to website…";
+          return fetch(state.sync.url + "/draft", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ key: state.sync.key, data: { values: state.values, done: state.done, updatedAt: state.updatedAt } })
+          }).then(function (res) {
+            if (!res.ok) throw new Error("HTTP " + res.status);
+            syncStatusEl.textContent = "Saved on website · " + timeNow();
+            statusEl.textContent = "Saved on website · " + timeNow();
+            return true;
+          }).catch(function (err) {
+            syncStatusEl.textContent = "Website save failed (" + err.message + "). Browser save still holds your words.";
+            return false;
+          });
+        }
+        function pullSync() {
+          if (!state.sync.url || !state.sync.key) return Promise.resolve(false);
+          return fetch(state.sync.url + "/draft?key=" + encodeURIComponent(state.sync.key))
+            .then(function (res) { if (!res.ok) throw new Error("HTTP " + res.status); return res.json(); })
+            .then(function (remote) {
+              if (remote && remote.data && remote.data.updatedAt > (state.updatedAt || 0)) {
+                state.values = remote.data.values || {};
+                state.done = remote.data.done || {};
+                state.updatedAt = remote.data.updatedAt;
+                persistLocal(); applyState();
+                statusEl.textContent = "Loaded your website-saved draft · " + timeNow();
+                return true;
+              }
+              return false;
+            })
+            .catch(function () { return false; });
+        }
+
+        fields.forEach(function (el) {
+          el.addEventListener("input", function () { autosize(el); scheduleSave(); });
+        });
+        dones.forEach(function (box) {
+          box.addEventListener("change", function () {
+            var section = box.closest(".draft-section");
+            if (section) section.classList.toggle("is-done", box.checked);
+            updateProgress(); scheduleSave();
+          });
+        });
+        document.getElementById("sync-url").addEventListener("input", scheduleSave);
+        document.getElementById("sync-key").addEventListener("input", scheduleSave);
+        document.getElementById("sync-now").addEventListener("click", function () {
+          pullSync().then(function (pulled) { if (!pulled) pushSync(true); });
+        });
+        document.getElementById("toggle-sync").addEventListener("click", function () {
+          document.getElementById("sync-panel").classList.toggle("open");
+        });
+        document.getElementById("toggle-guides").addEventListener("click", function () {
+          var off = document.body.classList.toggle("guides-off");
+          this.textContent = off ? "Show guides" : "Hide guides";
+          fields.forEach(autosize);
+        });
+        document.getElementById("reset-draft").addEventListener("click", function () {
+          if (!window.confirm("Reset every field to the starting copy? Your saved words in this browser will be cleared.")) return;
+          try { localStorage.removeItem(STORE_KEY); } catch (e) {}
+          window.location.reload();
+        });
+        document.getElementById("export-copy").addEventListener("click", function () {
+          collect(); persistLocal();
+          var out = ["# Circuit Research — homepage draft copy", "Exported " + new Date().toLocaleString(), ""];
+          document.querySelectorAll(".draft-section").forEach(function (section) {
+            var name = section.querySelector(".section-name");
+            out.push("## " + (name ? name.textContent.trim() : "Section"), "");
+            section.querySelectorAll("[data-field]").forEach(function (el) {
+              var label = section.querySelector('label[for="' + el.id + '"]');
+              out.push("### " + (label ? label.textContent.trim() : el.getAttribute("data-field")), "", el.value.trim() || "(blank)", "");
+            });
+          });
+          var text = out.join("\n");
+          var blob = new Blob([text], { type: "text/markdown" });
+          var a = document.createElement("a");
+          a.href = URL.createObjectURL(blob);
+          a.download = "homepage-draft-copy.md";
+          document.body.appendChild(a); a.click(); a.remove();
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              statusEl.textContent = "Copy exported and copied to clipboard · " + timeNow();
+            }).catch(function () {
+              statusEl.textContent = "Copy exported as a file · " + timeNow();
+            });
+          } else {
+            statusEl.textContent = "Copy exported as a file · " + timeNow();
+          }
+        });
+        window.addEventListener("resize", function () { fields.forEach(autosize); });
+
+        loadLocal();
+        applyState();
+        statusEl.textContent = state.updatedAt
+          ? "Your saved words are loaded. Keep writing."
+          : "Fields save in this browser as you type.";
+        pullSync();
+      })();
+    </script>
+  </body>
+</html>
